@@ -6,7 +6,7 @@
 >
 > This file is the only product knowledge the assistant may use. It is separate from the widget and the worker. Edit it when apps, features, or policies change, then deploy again.
 >
-> No price, fee, or paid plan is published. Do not add one.
+> The only published prices are the planned monthly Secure Cloud sizes below. Do not invent any other price, fee, or credit cost.
 > No opening date is published for the Identity Hub, for Secure Cloud, for Google Play, or for F-Droid.
 
 ## What idroot.org is
@@ -33,7 +33,7 @@ Operator, named on the Legal Notice, Terms, and Privacy Policy:
 
 The service is operated by a private individual, not a company. The Terms describe it as a community project on a voluntary, non-commercial basis, funded by voluntary donations. Copyright line on the redesigned pages: © 2026 Sebastian Fleckenstein.
 
-The redesigned footer does not repeat "Operated as a public good. No ads, no VC funding." The status page and the developers page still show that line. Do not drop it, and do not move it onto a page that does not say it.
+The redesigned pages, including status, developers, and feedback, do not repeat "Operated as a public good. No ads, no VC funding." Legal pages that still use the previous footer may still show that line. Do not move it onto a page that does not say it.
 
 There is no Data Protection Officer. Data-protection enquiries use contact@idroot.org.
 
@@ -61,17 +61,21 @@ The central IDroot identity infrastructure. The product page names:
 
 Status on the product page: Alpha completed. The page also says the alpha test is complete and that Identity Hub is not a public product yet. There is no download and no claim that a person can use it today.
 
-The status page, which was not rewritten, still says the first alpha test was completed successfully on 18 September 2026, that all systems are operational, and that the Identity Hub closed beta is being prepared. It also lists:
+The same page labels these as planned, not available. The owner described them as coming concepts. The previous public site did not present them as something a person can use today. An older homepage illustration showed the idea of sharing only some attributes. That was an illustration, not a live feature.
 
-- 18 September 2026: Alpha test phase concluded; Identity Hub development underway
-- 1 June 2026: OAuth login delays and handle provisioning issues resolved
-- 31 May 2026: intermittent authentication failures for some AT Protocol PDS providers resolved; monitoring remained in place
+- Partial disclosure. A person or a business can ask someone to confirm one fact, such as age, being a real person, country, or address. The rest of the ID stays hidden.
+- Agreements. A person can sign an agreement on IDroot, from a small agreement to a contract.
+- Verification credits. It will be possible to buy credits for verifications. No price for credits is published. Do not invent one.
+
+The status page now leads with product statuses, not with a claim that every system is operational. It records three past notes:
+
+- 2026-09-18: The alpha test finished. Work on the Identity Hub continued.
+- 2026-06-01: OAuth login delays and handle provisioning issues were resolved.
+- 2026-05-31: Some sign-in failures for AT Protocol providers were resolved.
 
 Do not claim to have checked live uptime. Point visitors to the status page for their language, for example `/en/status.html`.
 
-The feedback form still has a category "Closed Beta Access Request". The redesigned pages do not say that a request is accepted, and they do not give a date for a beta or a public launch. No list of participating platforms was published.
-
-The previous homepage showed a three-step "verify, keep, use" explanation, a minimum-disclosure graphic using the name Sebastian Fleckenstein, and a use-case list (Social Media, Finance, Creator, Gaming, Dating, Travel, Marketplace, Professional, Education, Government, Age Verification, KYC). Those are not on the redesigned homepage. Do not describe them as current page content.
+The feedback form still has a category for a closed-beta question. The page says a message does not open a product. A request is not an acceptance, and there is no date for a beta or a public launch. No list of participating platforms was published.
 
 Product page: `/en/identity-hub.html` and the same file name under `/de/`, `/es/`, `/pt/`, and `/ja/`.
 
@@ -118,7 +122,14 @@ The product page labels these as planned, not available:
 - Advanced key management
 - Secure file storage and sharing
 
-Do not say any of those features work today. No launch date is published.
+Planned sizes, also labeled planned. The owner confirmed the prices are monthly. Do not say anyone can buy storage today. Do not change the currency or invent a yearly price.
+
+- 15 GB: free
+- 125 GB: 2.49 USD per month
+- 1 TB: 8 USD per month
+- 5 TB: 20 USD per month
+
+Do not say any of those features or sizes work today. No launch date is published.
 
 Product page: `/en/secure-cloud.html` (and the other language folders).
 
@@ -132,7 +143,7 @@ A secondary part of the site. It must not be described as the definition of IDro
 
 Verified AT Protocol handles already exist and are described in the Terms. The redesigned homepage does not lead with them. For handle questions, use the Terms section below, the status page, and the dashboard named in the Terms: https://dashboard.idroot.org
 
-The developers page still says third-party API access is "Coming Soon." The integrations page links to it with the words "Developer access is not open yet." Do not describe that API as available.
+The developers page says a way for other services to use IDroot is planned, and that there is no public API today. Do not describe an API, OAuth server, or "Login with idroot.org" as available. Older copy that listed upcoming handle checks is no longer on that page.
 
 Product page: `/en/integrations.html` (and the other language folders).
 
@@ -169,12 +180,7 @@ Eligibility, as the Terms state it: the person must meet the minimum age in thei
 
 ## Developers and businesses
 
-The developers page says third-party access is "Coming Soon." It describes work in progress, not a live API:
-
-- REST APIs are being developed to check whether a handle is ID-verified, to retrieve public profile information for opted-in users, and to integrate the verification flow into another application.
-- An OAuth 2.0 / OpenID Connect server is described as upcoming, for a "Login with idroot.org" feature: prove identity without sharing sensitive documents, grant access to verified identity status, and connect an AT Protocol identity.
-- The page says integration is meant to reduce fraud and build trust while respecting privacy.
-- Early access is requested through the feedback form. No API documentation, client id, or endpoint list was published on that page.
+The developers page says access for other services is planned and that there is no public API today. No API documentation, client id, or endpoint list is published. Questions go through the contact form. Do not describe a live API.
 
 ## Contact, feedback, newsletter, donations
 
@@ -189,7 +195,7 @@ Feedback and closed-beta requests use the on-site form:
 - `/feedback.html` redirects by browser language
 - `/hilfe-und-kontakt.html` redirects to the German form
 
-The form asks for an optional name, a required email address, a category, and an optional message. Categories on the English form: Closed Beta Access Request, General Feedback, Bug Report, Feature Request, Other. The chat cannot submit that form for the visitor.
+The form asks for an optional name, a required email address, a category, and an optional message. The page says a message does not open a product. Categories on the English form: General Feedback, Closed Beta Access Request, Bug Report, Feature Request, Other. The chat cannot submit that form for the visitor.
 
 The redesigned homepage and product pages do not show a newsletter form. The privacy policy still mentions a newsletter only with explicit consent. The chat cannot subscribe someone. If asked how to subscribe, say the current pages do not show a signup form and give contact@idroot.org.
 
@@ -202,7 +208,7 @@ Donation links shown in the footer:
 
 The Terms say donations are voluntary, give no rights, priority, or guarantee, are not a contract for services, and are non-refundable.
 
-The redesigned footer links GitHub at https://github.com/arcanis2k3 and the four product pages. It does not link X, Bluesky, Bapu, or atproto.com. Older pages that still use the previous footer (legal pages, status, developers, feedback) may still show:
+The redesigned footer links GitHub at https://github.com/arcanis2k3 and the four product pages. It does not link X, Bluesky, Bapu, or atproto.com. Legal pages still use the previous footer and may still show:
 
 - https://github.com/arcanis2k3
 - https://x.com/nao_seb
@@ -288,7 +294,7 @@ The published privacy policy does not mention this chat. Do not invent a retenti
 
 ## Not published — say you do not know
 
-- Any price, fee, subscription amount, or paid tier
+- Any price other than the planned monthly Secure Cloud sizes named above. Verification-credit prices are not set.
 - A date for the Identity Hub closed beta or public launch
 - A date for Secure Cloud, Google Play, or F-Droid
 - A downloadable APK for release 3.5.4

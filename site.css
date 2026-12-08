@@ -1,26 +1,26 @@
 :root {
-  --bg: #f7f4ee;
-  --paper: #fffdf8;
-  --ink: #1b1a17;
-  --muted: #3f3a33;
-  --quiet: #5c564c;
-  --line: #e4ddd0;
-  --accent: #0e6b62;
-  --accent-dark: #0a4f49;
-  --hub: #e4f3f0;
-  --auth: #e8eef8;
-  --cloud: #f6efe2;
-  --ai: #ece7f6;
-  --ok-bg: #e5f4ec;
-  --ok: #0b4a30;
-  --alpha-bg: #e4eef6;
-  --alpha: #143a5c;
-  --plan-bg: #f8efd8;
-  --plan: #6a3d08;
-  --shadow: 0 14px 36px rgba(28, 25, 21, 0.06);
+  --bg: #f7fafd;
+  --paper: #ffffff;
+  --ink: #0f1923;
+  --muted: #3d5166;
+  --quiet: #5a7390;
+  --line: #ddeaf5;
+  --accent: #006ee0;
+  --accent-bright: #0085ff;
+  --hub: #e8f3ff;
+  --auth: #e8f3ff;
+  --cloud: #eef6ff;
+  --ai: #eef3fb;
+  --ok-bg: #e5f8ef;
+  --ok: #067a45;
+  --alpha-bg: #e8f3ff;
+  --alpha: #0a4f91;
+  --plan-bg: #fff4e5;
+  --plan: #8a4b00;
+  --shadow: 0 12px 32px rgba(15, 25, 35, 0.06);
   --max: 1080px;
-  --sans: Inter, "Segoe UI", system-ui, sans-serif;
-  --serif: "Liberation Serif", Georgia, "Iowan Old Style", Palatino, serif;
+  --sans: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  --serif: "DM Serif Display", Georgia, serif;
 }
 
 *,
@@ -43,7 +43,7 @@ body {
 }
 
 html[lang="ja"] body {
-  font-family: Inter, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, "WenQuanYi Micro Hei", "Droid Sans Fallback", sans-serif;
+  font-family: "DM Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, "WenQuanYi Micro Hei", "Droid Sans Fallback", sans-serif;
 }
 
 img {
@@ -115,9 +115,14 @@ a:hover {
   grid-area: logo;
   color: var(--ink);
   text-decoration: none;
-  font-weight: 600;
-  letter-spacing: -0.04em;
-  font-size: 1.35rem;
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  font-size: 1.45rem;
+}
+
+.logo span {
+  color: var(--accent-bright);
 }
 
 .nav-toggle {
@@ -272,9 +277,9 @@ a:hover {
 h1,
 .statement h2 {
   font-family: var(--serif);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: -0.03em;
-  line-height: 1.05;
+  line-height: 1.08;
 }
 
 html[lang="ja"] h1,
@@ -738,6 +743,109 @@ h1 {
 
   .statement {
     padding: 5.5rem 0 4.5rem;
+  }
+}
+
+.concept-grid,
+.plan-grid {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.concept-card,
+.plan-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 0.7rem 0.85rem 1rem;
+}
+
+.concept-card img,
+.plan-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: var(--hub);
+  border-radius: 14px;
+}
+
+.concept-card h3,
+.plan-card h3 {
+  margin: 0.7rem 0 0.25rem;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+
+.plan-card h3 {
+  font-size: 1.45rem;
+  margin-top: 0.85rem;
+}
+
+.plan-card .price {
+  margin: 0;
+  font-weight: 600;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 36rem;
+  margin-top: 1.4rem;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.75rem 0.9rem;
+}
+
+.form button {
+  align-self: flex-start;
+  border: 0;
+  cursor: pointer;
+}
+
+#form-status {
+  margin-top: 1rem;
+}
+
+.history {
+  margin-top: 2rem;
+}
+
+.history article + article {
+  margin-top: 0.9rem;
+}
+
+.history time {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--quiet);
+}
+
+@media (min-width: 720px) {
+  .concept-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .plan-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 

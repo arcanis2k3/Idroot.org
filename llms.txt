@@ -6,7 +6,7 @@ Current public portfolio:
 
 - Identity Hub — alpha completed, not a public product yet
 - IDroot Authenticator — available as an Android APK, not on Google Play or F-Droid yet: https://github.com/arcanis2k3/Authenticator
-- Secure Cloud — in development; listed features are planned, not available
+- Secure Cloud — in development. Planned monthly sizes: 15 GB free, 125 GB for 2.49 USD, 1 TB for 8 USD, 5 TB for 20 USD. Not available yet.
 - Open Integrations — a secondary path, including AT Protocol handles described in the Terms
 
 Verified AT Protocol handles remain part of the service. The Terms and Privacy Policy describe them. They are not the center of the homepage.

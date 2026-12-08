@@ -11,6 +11,18 @@ const REL_354 = "https://github.com/arcanis2k3/Authenticator/releases/tag/v3.5.4
 const GITHUB = "https://github.com/arcanis2k3";
 const DASHBOARD = "https://dashboard.idroot.org";
 
+// Owner-confirmed monthly prices. Change the wording here if the billing period changes.
+const CLOUD_PERIOD = {
+  en: "/ month",
+  de: "/ Monat",
+  es: "/ mes",
+  pt: "/ mês",
+  ja: "/ 月",
+};
+const CLOUD_PRICE_125 = "2.49 USD";
+const CLOUD_PRICE_1TB = "8 USD";
+const CLOUD_PRICE_5TB = "20 USD";
+
 const LANGS = ["en", "de", "es", "pt", "ja"];
 
 const NAMES = {
@@ -114,6 +126,47 @@ const copy = {
     intNote: "Verified handles on the AT Protocol already exist. The Terms describe them. They are not the center of IDroot.",
     devCta: "Developer access is not open yet",
     dashCta: "Handle dashboard",
+    discloseTitle: "One detail",
+    discloseText: "A person or a business can ask someone to confirm one fact, such as age, being a real person, country, or address. The rest of the ID stays hidden.",
+    agreeTitle: "Agreements",
+    agreeText: "Sign an agreement on IDroot, from a small agreement to a contract.",
+    creditTitle: "Verification credits",
+    creditText: "It will be possible to buy credits for verifications. Prices are not set.",
+    plansTitle: "Planned sizes",
+    freeLabel: "Free",
+    sizesNote: "These sizes and prices are planned. You cannot buy storage yet.",
+    statusTitle: "Status",
+    statusLede: "Where each part of IDroot stands.",
+    statusPast: "Past notes",
+    past1: "The alpha test finished. Work on the Identity Hub continued.",
+    past2: "OAuth login delays and handle provisioning issues were resolved.",
+    past3: "Some sign-in failures for AT Protocol providers were resolved.",
+    devTitle: "Developers",
+    devLede: "A way for other services to use IDroot is planned.",
+    devNote: "There is no public API today.",
+    formTitle: "Contact",
+    formLede: "Send a question or a note.",
+    formNote: "A message does not open a product.",
+    labName: "Name (optional)",
+    labEmail: "Email",
+    labCategory: "Category",
+    labMessage: "Message (optional)",
+    phName: "Your name",
+    phMessage: "Your question",
+    optBeta: "Closed beta question",
+    optGeneral: "General feedback",
+    optBug: "Bug report",
+    optFeature: "Feature request",
+    optOther: "Other",
+    valBeta: "Closed Beta Access Request",
+    valGeneral: "General Feedback",
+    valBug: "Bug Report",
+    valFeature: "Feature Request",
+    valOther: "Other",
+    btnSend: "Send",
+    txtLoading: "Sending...",
+    txtSuccess: "Thank you. Your message has been received.",
+    txtError: "Something went wrong. Please try again later.",
   },
   de: {
     skip: "Zum Inhalt",
@@ -207,6 +260,47 @@ const copy = {
     intNote: "Verifizierte Handles für das AT Protocol gibt es bereits. Die Nutzungsbedingungen beschreiben sie. Sie stehen nicht im Mittelpunkt von IDroot.",
     devCta: "Zugang für Entwickler ist noch nicht offen",
     dashCta: "Handle-Dashboard",
+    discloseTitle: "Ein Detail",
+    discloseText: "Eine Person oder ein Unternehmen kann jemanden bitten, eine einzelne Angabe zu bestätigen, zum Beispiel das Alter, dass es ein echter Mensch ist, das Land oder die Adresse. Der Rest des Ausweises bleibt verborgen.",
+    agreeTitle: "Vereinbarungen",
+    agreeText: "Unterschreibe eine Vereinbarung auf IDroot, von einer kleinen Absprache bis zum Vertrag.",
+    creditTitle: "Verifizierungsguthaben",
+    creditText: "Guthaben für Verifizierungen sollen gekauft werden können. Preise dafür sind nicht festgelegt.",
+    plansTitle: "Geplante Größen",
+    freeLabel: "Kostenlos",
+    sizesNote: "Diese Größen und Preise sind geplant. Speicher kann man noch nicht kaufen.",
+    statusTitle: "Status",
+    statusLede: "Wo jeder Teil von IDroot steht.",
+    statusPast: "Bisher",
+    past1: "Der Alpha-Test war abgeschlossen. Die Arbeit am Identity Hub ging weiter.",
+    past2: "Verzögerungen bei der OAuth-Anmeldung und bei der Handle-Vergabe waren behoben.",
+    past3: "Einige Anmeldefehler bei AT-Protocol-Anbietern waren behoben.",
+    devTitle: "Entwickler",
+    devLede: "Ein Weg für andere Dienste, IDroot zu nutzen, ist geplant.",
+    devNote: "Es gibt heute keine öffentliche API.",
+    formTitle: "Kontakt",
+    formLede: "Schick eine Frage oder eine Nachricht.",
+    formNote: "Eine Nachricht öffnet kein Produkt.",
+    labName: "Name (optional)",
+    labEmail: "E-Mail",
+    labCategory: "Kategorie",
+    labMessage: "Nachricht (optional)",
+    phName: "Dein Name",
+    phMessage: "Deine Frage",
+    optBeta: "Frage zur Closed Beta",
+    optGeneral: "Allgemeines Feedback",
+    optBug: "Fehlerbericht",
+    optFeature: "Funktionswunsch",
+    optOther: "Sonstiges",
+    valBeta: "Closed Beta Access Request",
+    valGeneral: "Allgemeines Feedback",
+    valBug: "Fehlerbericht",
+    valFeature: "Funktionswunsch",
+    valOther: "Sonstiges",
+    btnSend: "Senden",
+    txtLoading: "Wird gesendet...",
+    txtSuccess: "Danke. Deine Nachricht ist angekommen.",
+    txtError: "Etwas ist schiefgelaufen. Bitte versuche es später erneut.",
   },
   es: {
     skip: "Saltar al contenido",
@@ -300,6 +394,47 @@ const copy = {
     intNote: "Los handles verificados en el AT Protocol ya existen. Los términos los describen. No son el centro de IDroot.",
     devCta: "El acceso para desarrolladores todavía no está abierto",
     dashCta: "Panel de handles",
+    discloseTitle: "Un solo dato",
+    discloseText: "Una persona o una empresa puede pedir a alguien que confirme un solo dato, como la edad, que es una persona real, el país o la dirección. El resto del documento queda oculto.",
+    agreeTitle: "Acuerdos",
+    agreeText: "Firma un acuerdo en IDroot, desde un acuerdo pequeño hasta un contrato.",
+    creditTitle: "Créditos de verificación",
+    creditText: "Será posible comprar créditos para verificaciones. Los precios no están definidos.",
+    plansTitle: "Tamaños previstos",
+    freeLabel: "Gratis",
+    sizesNote: "Estos tamaños y precios están previstos. Todavía no puedes comprar almacenamiento.",
+    statusTitle: "Estado",
+    statusLede: "En qué punto está cada parte de IDroot.",
+    statusPast: "Notas anteriores",
+    past1: "La prueba alpha terminó. El trabajo en Identity Hub siguió.",
+    past2: "Los retrasos de inicio de sesión OAuth y de asignación de handles quedaron resueltos.",
+    past3: "Algunos fallos de inicio de sesión con proveedores del AT Protocol quedaron resueltos.",
+    devTitle: "Desarrolladores",
+    devLede: "Una forma de que otros servicios usen IDroot está prevista.",
+    devNote: "Hoy no hay una API pública.",
+    formTitle: "Contacto",
+    formLede: "Envía una pregunta o una nota.",
+    formNote: "Un mensaje no abre un producto.",
+    labName: "Nombre (opcional)",
+    labEmail: "Correo",
+    labCategory: "Categoría",
+    labMessage: "Mensaje (opcional)",
+    phName: "Tu nombre",
+    phMessage: "Tu pregunta",
+    optBeta: "Pregunta sobre la beta cerrada",
+    optGeneral: "Comentarios generales",
+    optBug: "Informe de errores",
+    optFeature: "Solicitud de funciones",
+    optOther: "Otro",
+    valBeta: "Closed Beta Access Request",
+    valGeneral: "Comentarios generales",
+    valBug: "Informe de errores",
+    valFeature: "Solicitud de funciones",
+    valOther: "Otro",
+    btnSend: "Enviar",
+    txtLoading: "Enviando...",
+    txtSuccess: "Gracias. Hemos recibido tu mensaje.",
+    txtError: "Algo ha fallado. Inténtalo más tarde.",
   },
   pt: {
     skip: "Ir para o conteúdo",
@@ -393,6 +528,47 @@ const copy = {
     intNote: "Os handles verificados no AT Protocol já existem. Os termos os descrevem. Eles não são o centro da IDroot.",
     devCta: "O acesso para desenvolvedores ainda não está aberto",
     dashCta: "Painel de handles",
+    discloseTitle: "Um só dado",
+    discloseText: "Uma pessoa ou uma empresa pode pedir que alguém confirme um só dado, como a idade, que é uma pessoa real, o país ou o endereço. O resto do documento fica oculto.",
+    agreeTitle: "Acordos",
+    agreeText: "Assine um acordo na IDroot, de um acordo pequeno a um contrato.",
+    creditTitle: "Créditos de verificação",
+    creditText: "Será possível comprar créditos para verificações. Os preços não estão definidos.",
+    plansTitle: "Tamanhos planejados",
+    freeLabel: "Grátis",
+    sizesNote: "Estes tamanhos e preços são planejados. Você ainda não pode comprar armazenamento.",
+    statusTitle: "Status",
+    statusLede: "Onde cada parte da IDroot está.",
+    statusPast: "Notas anteriores",
+    past1: "O teste alpha terminou. O trabalho no Identity Hub continuou.",
+    past2: "Atrasos no login OAuth e na entrega de handles foram resolvidos.",
+    past3: "Algumas falhas de login com provedores do AT Protocol foram resolvidas.",
+    devTitle: "Desenvolvedores",
+    devLede: "Um modo de outros serviços usarem a IDroot está planejado.",
+    devNote: "Não há uma API pública hoje.",
+    formTitle: "Contato",
+    formLede: "Envie uma pergunta ou uma nota.",
+    formNote: "Uma mensagem não abre um produto.",
+    labName: "Nome (opcional)",
+    labEmail: "E-mail",
+    labCategory: "Categoria",
+    labMessage: "Mensagem (opcional)",
+    phName: "Seu nome",
+    phMessage: "Sua pergunta",
+    optBeta: "Pergunta sobre a beta fechada",
+    optGeneral: "Feedback geral",
+    optBug: "Relato de bug",
+    optFeature: "Solicitação de recurso",
+    optOther: "Outro",
+    valBeta: "Closed Beta Access Request",
+    valGeneral: "Feedback geral",
+    valBug: "Relato de bug",
+    valFeature: "Solicitação de recurso",
+    valOther: "Outro",
+    btnSend: "Enviar",
+    txtLoading: "Enviando...",
+    txtSuccess: "Obrigado. Sua mensagem foi recebida.",
+    txtError: "Algo deu errado. Tente de novo mais tarde.",
   },
   ja: {
     skip: "本文へ",
@@ -486,6 +662,47 @@ const copy = {
     intNote: "AT Protocol の認証済みハンドルは、すでにあります。利用規約に説明があります。IDroot の中心ではありません。",
     devCta: "開発者向けのアクセスは、まだ開いていません",
     dashCta: "ハンドルのダッシュボード",
+    discloseTitle: "一つの項目",
+    discloseText: "人や企業が、相手に一つの事実だけを確認してもらえます。年齢、実在する人であること、国、住所などです。身分証の残りは出ません。",
+    agreeTitle: "合意",
+    agreeText: "IDroot 上で合意に署名できます。小さな合意から契約までです。",
+    creditTitle: "確認クレジット",
+    creditText: "本人確認のためのクレジットを買えるようになります。価格は決まっていません。",
+    plansTitle: "予定の容量",
+    freeLabel: "無料",
+    sizesNote: "この容量と価格は予定です。保管はまだ買えません。",
+    statusTitle: "ステータス",
+    statusLede: "IDroot の各部分が、今どこにあるか。",
+    statusPast: "これまでの記録",
+    past1: "アルファテストは終わりました。Identity Hub の作業は続きました。",
+    past2: "OAuth ログインの遅延と、ハンドルの割り当て問題は解消しました。",
+    past3: "一部の AT Protocol 提供者でのログイン障害は解消しました。",
+    devTitle: "開発者",
+    devLede: "他のサービスが IDroot を使う方法は、予定です。",
+    devNote: "公開 API は、今日はありません。",
+    formTitle: "連絡",
+    formLede: "質問やメモを送ってください。",
+    formNote: "メッセージを送っても、製品は開きません。",
+    labName: "名前（任意）",
+    labEmail: "メール",
+    labCategory: "種類",
+    labMessage: "メッセージ（任意）",
+    phName: "お名前",
+    phMessage: "質問",
+    optBeta: "クローズドベータについての質問",
+    optGeneral: "一般的なフィードバック",
+    optBug: "バグ報告",
+    optFeature: "機能リクエスト",
+    optOther: "その他",
+    valBeta: "Closed Beta Access Request",
+    valGeneral: "General Feedback",
+    valBug: "バグ報告",
+    valFeature: "機能リクエスト",
+    valOther: "その他",
+    btnSend: "送信",
+    txtLoading: "送信中...",
+    txtSuccess: "ありがとうございます。メッセージを受け取りました。",
+    txtError: "問題が起きました。あとでもう一度お試しください。",
   },
 };
 
@@ -539,7 +756,7 @@ function header(lang, page) {
   const authCurrent = page === "authenticator.html" ? ` aria-current="page"` : "";
   return `    <a class="skip" href="#main">${t(lang, "skip")}</a>
     <header class="site-header">
-      <a class="logo" href="/${lang}/index.html">IDroot</a>
+      <a class="logo" href="/${lang}/index.html">idroot<span>.org</span></a>
       <nav class="site-nav" id="site-nav" aria-label="${t(lang, "navLabel")}">
         <a href="/${lang}/index.html#products">${t(lang, "navProducts")}</a>
         <a href="/${lang}/authenticator.html"${authCurrent}>${t(lang, "navAuth")}</a>
@@ -562,6 +779,7 @@ function footer(lang) {
           <ul>
             <li><a href="/${lang}/index.html#about">${t(lang, "aboutLink")}</a></li>
             <li><a href="/${lang}/status.html">${t(lang, "status")}</a></li>
+            <li><a href="/${lang}/developers.html">${t(lang, "devTitle")}</a></li>
           </ul>
         </div>
         <div>
@@ -631,10 +849,13 @@ function shell(lang, file, title, description, body) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${title}</title>
     <meta name="description" content="${description}" />
-    <meta name="theme-color" content="#f7f4ee" />
+    <meta name="theme-color" content="#f7fafd" />
 ${hreflang(file)}
     <link rel="canonical" href="https://idroot.org/${lang}/${file}" />
     <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/site.css" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="shortcut icon" href="/favicon.ico" />
@@ -777,6 +998,29 @@ function hub(lang) {
           </div>
           <img class="illu tile-hub" src="/illustrations/hub.svg" alt="" width="320" height="220" />
         </div>
+        <section class="block">
+          <h2>${t(lang, "planned")}</h2>
+          <div class="concept-grid">
+            <article class="concept-card">
+              <img src="/illustrations/disclosure.svg" alt="" width="320" height="200" />
+              <span class="status status-plan">${t(lang, "planned")}</span>
+              <h3>${t(lang, "discloseTitle")}</h3>
+              <p class="sentence">${t(lang, "discloseText")}</p>
+            </article>
+            <article class="concept-card">
+              <img src="/illustrations/agreement.svg" alt="" width="320" height="200" />
+              <span class="status status-plan">${t(lang, "planned")}</span>
+              <h3>${t(lang, "agreeTitle")}</h3>
+              <p class="sentence">${t(lang, "agreeText")}</p>
+            </article>
+            <article class="concept-card">
+              <img src="/illustrations/credits.svg" alt="" width="320" height="200" />
+              <span class="status status-plan">${t(lang, "planned")}</span>
+              <h3>${t(lang, "creditTitle")}</h3>
+              <p class="sentence">${t(lang, "creditText")}</p>
+            </article>
+          </div>
+        </section>
       </article>`;
 }
 
@@ -800,6 +1044,32 @@ function cloud(lang) {
           </div>
           <img class="illu tile-cloud" src="/illustrations/cloud.svg" alt="" width="320" height="220" />
         </div>
+        <section class="block">
+          <h2>${t(lang, "plansTitle")}</h2>
+          <p class="note">${t(lang, "sizesNote")}</p>
+          <div class="plan-grid">
+            <article class="plan-card">
+              <span class="status status-plan">${t(lang, "planned")}</span>
+              <h3>15 GB</h3>
+              <p class="price">${t(lang, "freeLabel")}</p>
+            </article>
+            <article class="plan-card">
+              <span class="status status-plan">${t(lang, "planned")}</span>
+              <h3>125 GB</h3>
+              <p class="price">${esc(CLOUD_PRICE_125)} ${esc(CLOUD_PERIOD[lang])}</p>
+            </article>
+            <article class="plan-card">
+              <span class="status status-plan">${t(lang, "planned")}</span>
+              <h3>1 TB</h3>
+              <p class="price">${esc(CLOUD_PRICE_1TB)} ${esc(CLOUD_PERIOD[lang])}</p>
+            </article>
+            <article class="plan-card">
+              <span class="status status-plan">${t(lang, "planned")}</span>
+              <h3>5 TB</h3>
+              <p class="price">${esc(CLOUD_PRICE_5TB)} ${esc(CLOUD_PERIOD[lang])}</p>
+            </article>
+          </div>
+        </section>
       </article>`;
 }
 
@@ -829,23 +1099,126 @@ function integrations(lang) {
       </article>`;
 }
 
+function statusPage(lang) {
+  return `      <article class="wrap page">
+        <span class="status status-alpha">${t(lang, "hubStatus")}</span>
+        <h1>${t(lang, "statusTitle")}</h1>
+        <p class="lede">${t(lang, "statusLede")}</p>
+        <div class="concept-grid">
+          <article class="concept-card">
+            <span class="status status-alpha">${t(lang, "hubStatus")}</span>
+            <h3>${t(lang, "hubName")}</h3>
+            <p class="sentence">${t(lang, "hubNote")}</p>
+          </article>
+          <article class="concept-card">
+            <span class="status status-ok">${t(lang, "authStatus")}</span>
+            <h3>${t(lang, "authName")}</h3>
+            <p class="sentence">${t(lang, "authSentence")}</p>
+          </article>
+          <article class="concept-card">
+            <span class="status status-plan">${t(lang, "cloudStatus")}</span>
+            <h3>${t(lang, "cloudName")}</h3>
+            <p class="sentence">${t(lang, "cloudLede")}</p>
+          </article>
+        </div>
+        <section class="history">
+          <h2>${t(lang, "statusPast")}</h2>
+          <article>
+            <time datetime="2026-09-18">2026-09-18</time>
+            <p>${t(lang, "past1")}</p>
+          </article>
+          <article>
+            <time datetime="2026-06-01">2026-06-01</time>
+            <p>${t(lang, "past2")}</p>
+          </article>
+          <article>
+            <time datetime="2026-05-31">2026-05-31</time>
+            <p>${t(lang, "past3")}</p>
+          </article>
+        </section>
+      </article>`;
+}
+
+function developers(lang) {
+  return `      <article class="wrap page">
+        <span class="status status-plan">${t(lang, "planned")}</span>
+        <h1>${t(lang, "devTitle")}</h1>
+        <p class="lede">${t(lang, "devLede")}</p>
+        <p class="note">${t(lang, "devNote")}</p>
+        <div class="hero-actions">
+          <a class="btn btn-quiet" href="${contactPath(lang)}">${t(lang, "contactCta")}</a>
+        </div>
+      </article>`;
+}
+
+function feedback(lang) {
+  const option = (valueKey, labelKey, selected) =>
+    `<option value="${t(lang, valueKey)}"${selected ? " selected" : ""}>${t(lang, labelKey)}</option>`;
+  return `      <article class="wrap page">
+        <h1>${t(lang, "formTitle")}</h1>
+        <p class="lede">${t(lang, "formLede")}</p>
+        <p class="note">${t(lang, "formNote")}</p>
+        <form class="form" id="feedback-form" onsubmit="handleFeedbackSubmit(event)">
+          <div>
+            <label for="name">${t(lang, "labName")}</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="${t(lang, "phName")}" />
+          </div>
+          <div>
+            <label for="email">${t(lang, "labEmail")}</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@email.com" />
+          </div>
+          <div>
+            <label for="category">${t(lang, "labCategory")}</label>
+            <select id="category" name="category">
+              ${option("valGeneral", "optGeneral", true)}
+              ${option("valBeta", "optBeta", false)}
+              ${option("valBug", "optBug", false)}
+              ${option("valFeature", "optFeature", false)}
+              ${option("valOther", "optOther", false)}
+            </select>
+          </div>
+          <div>
+            <label for="message">${t(lang, "labMessage")}</label>
+            <textarea id="message" name="message" rows="5" placeholder="${t(lang, "phMessage")}"></textarea>
+          </div>
+          <button class="btn" type="submit" data-loading-text="${t(lang, "txtLoading")}" data-success-text="${t(lang, "txtSuccess")}" data-error-text="${t(lang, "txtError")}">${t(lang, "btnSend")}</button>
+        </form>
+        <div id="form-status"></div>
+      </article>`;
+}
+
 const pages = [
   ["index.html", "titleHome", "metaHome", home],
   ["authenticator.html", "titleAuth", "metaAuth", authenticator],
   ["identity-hub.html", "titleHub", "metaHub", hub],
   ["secure-cloud.html", "titleCloud", "metaCloud", cloud],
   ["integrations.html", "titleInt", "metaInt", integrations],
+  ["status.html", "statusTitle", "statusLede", statusPage],
+  ["developers.html", "devTitle", "devLede", developers],
+  ["feedback.html", "formTitle", "formLede", feedback],
 ];
 
 for (const lang of LANGS) {
   for (const [file, titleKey, metaKey, render] of pages) {
-    const html = `<!-- Generated by scripts/render-site.mjs. Edit that file, then re-run it. -->\n${shell(lang, file, t(lang, titleKey), t(lang, metaKey), render(lang))}`;
+    const docTitle = ["statusTitle", "devTitle", "formTitle"].includes(titleKey)
+      ? `${t(lang, titleKey)} — IDroot`
+      : t(lang, titleKey);
+    const html = `<!-- Generated by scripts/render-site.mjs. Edit that file, then re-run it. -->\n${shell(lang, file, docTitle, t(lang, metaKey), render(lang))}`;
     writeFileSync(join(root, lang, file), html);
+    if (lang === "de" && file === "feedback.html") {
+      const hilfe = html.replace(
+        '<link rel="canonical" href="https://idroot.org/de/feedback.html" />',
+        '<link rel="canonical" href="https://idroot.org/de/hilfe-und-kontakt.html" />',
+      );
+      writeFileSync(join(root, "de", "hilfe-und-kontakt.html"), hilfe);
+    }
   }
 }
 
 function sitemapBlock() {
-  const files = pages.map(([file]) => file).filter((file) => file !== "index.html");
+  const files = pages
+    .map(([file]) => file)
+    .filter((file) => !["index.html", "status.html", "feedback.html"].includes(file));
   const urls = [];
   for (const file of files) {
     for (const lang of LANGS) {

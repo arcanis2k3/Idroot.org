@@ -518,5 +518,60 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/pt/integrations.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/ja/integrations.html"/>
   </url>
+  <url>
+    <loc>https://idroot.org/en/developers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/de/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/es/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/pt/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/ja/developers.html"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/de/developers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/de/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/es/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/pt/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/ja/developers.html"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/es/developers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/de/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/es/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/pt/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/ja/developers.html"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/pt/developers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/de/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/es/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/pt/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/ja/developers.html"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/ja/developers.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/en/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/de/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/es/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/pt/developers.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/ja/developers.html"/>
+  </url>
   <!-- site-products:end -->
 </urlset>

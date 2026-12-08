@@ -4,6 +4,6 @@
   <circle cx="160" cy="70" r="22" fill="#FFFDF8" stroke="#1B1A17" stroke-width="2.25"/>
   <circle cx="262" cy="70" r="22" fill="#FFFDF8" stroke="#1B1A17" stroke-width="2.25"/>
   <circle cx="58" cy="70" r="5" fill="#8A8175"/>
-  <circle cx="160" cy="70" r="5" fill="#0E6B62"/>
+  <circle cx="160" cy="70" r="5" fill="#0085ff"/>
   <circle cx="262" cy="70" r="5" fill="#8A8175"/>
 </svg>

@@ -6,5 +6,5 @@
   <path d="M140 86h18M164 86h18M140 108h18M164 108h18M140 130h18M164 130h18" stroke="#1B1A17" stroke-width="8" stroke-linecap="round"/>
   <rect x="152" y="154" width="28" height="20" rx="4" stroke="#1B1A17" stroke-width="2.25"/>
   <path d="M158 154v-6a6 6 0 0 1 12 0v6" stroke="#1B1A17" stroke-width="2.25"/>
-  <circle cx="166" cy="164" r="2" fill="#0E6B62"/>
+  <circle cx="166" cy="164" r="2" fill="#0085ff"/>
 </svg>
