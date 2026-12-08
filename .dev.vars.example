@@ -1,0 +1,9 @@
+# Copy to .dev.vars for `npx wrangler dev`. .dev.vars is gitignored.
+# Use a real key from https://console.x.ai/ or the local mock in test/mock-xai.mjs.
+XAI_API_KEY=replace-with-your-key
+
+# Only for the local mock. Leave unset to call https://api.x.ai/v1.
+# XAI_API_BASE=http://127.0.0.1:8788/v1
+
+# Optional. Defaults to grok-4.20-0309-non-reasoning from wrangler.jsonc when unset.
+# XAI_MODEL=grok-4.20-0309-non-reasoning
