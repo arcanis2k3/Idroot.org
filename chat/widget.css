@@ -104,7 +104,7 @@ textarea {
 }
 
 .header-text span {
-  color: #7a9ab0;
+  color: #3d5166;
   font-size: 0.75rem;
 }
 
@@ -160,9 +160,13 @@ textarea {
 }
 
 .msg.user .bubble {
-  background: #0085ff;
+  background: #006ee0;
   color: #fff;
   border-bottom-right-radius: 4px;
+}
+
+.msg.incomplete .bubble {
+  border: 1px dashed #8a4b3a;
 }
 
 .msg.assistant .bubble,
@@ -245,14 +249,14 @@ textarea:focus {
   height: 44px;
   padding: 0 0.95rem;
   border-radius: 999px;
-  background: #0085ff;
+  background: #006ee0;
   color: #fff;
   font-weight: 600;
   font-size: 0.88rem;
 }
 
 .send:hover:not(:disabled) {
-  background: #006ee0;
+  background: #0057b8;
 }
 
 .send:disabled,
@@ -264,13 +268,13 @@ textarea:disabled {
 .disclaimer {
   margin: 0;
   padding: 0 0.9rem 0.8rem;
-  color: #7a9ab0;
+  color: #3d5166;
   font-size: 0.72rem;
   background: #fff;
 }
 
 .disclaimer a {
-  color: #0085ff;
+  color: #0b63c5;
   text-decoration: none;
 }
 

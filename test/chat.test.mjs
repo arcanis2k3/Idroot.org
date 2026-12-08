@@ -236,3 +236,66 @@ test("streaming responses are reduced to text deltas", async () => {
   assert.match(text, /"done":true/);
   assert.equal(text.includes("secret-key"), false);
 });
+
+test("a split SSE frame still reaches the client", async () => {
+  const encoder = new TextEncoder();
+  const empty = encoder.encode('data: {"choices":[{"delta":{"content":""}}]}\n\n');
+  const frame = encoder.encode('data: {"choices":[{"delta":{"content":"Hi"}}]}\n\n');
+  const upstream = new ReadableStream({
+    start(controller) {
+      controller.enqueue(empty);
+      controller.enqueue(frame.slice(0, 12));
+      controller.enqueue(frame.slice(12));
+      controller.enqueue(encoder.encode("data: [DONE]\n\n"));
+      controller.close();
+    },
+  });
+  const response = await handleRequest(
+    chatRequest({ messages: [{ role: "user", content: "Hi" }] }),
+    { XAI_API_KEY: "secret-key" },
+    {
+      readAsset: assets(),
+      limiter: { check: () => true },
+      fetchImpl: async () => new Response(upstream, { status: 200, headers: { "Content-Type": "text/event-stream" } }),
+    },
+  );
+  const text = await Promise.race([
+    response.text(),
+    new Promise((_, reject) => setTimeout(() => reject(new Error("stream stalled")), 1000)),
+  ]);
+  assert.match(text, /"delta":"Hi"/);
+  assert.match(text, /"done":true/);
+});
+
+test("chunked bodies over the byte limit are rejected without reading the rest", async () => {
+  let pulls = 0;
+  const body = new ReadableStream({
+    pull(controller) {
+      pulls += 1;
+      if (pulls > 20) {
+        controller.close();
+        return;
+      }
+      controller.enqueue(new Uint8Array(20_000));
+    },
+  });
+  const request = new Request("https://idroot.org/api/chat", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Origin: "https://idroot.org" },
+    body,
+    duplex: "half",
+  });
+  let called = false;
+  const response = await handleRequest(request, { XAI_API_KEY: "secret-key" }, {
+    readAsset: assets(),
+    limiter: { check: () => true },
+    fetchImpl: async () => {
+      called = true;
+      return new Response("no");
+    },
+  });
+  assert.equal(response.status, 413);
+  assert.equal((await response.json()).error, "payload_too_large");
+  assert.equal(called, false);
+  assert.ok(pulls < 10);
+});

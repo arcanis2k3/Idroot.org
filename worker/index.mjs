@@ -53,13 +53,16 @@ export async function handleRequest(request, env, deps = {}) {
   }
 
   const declared = Number(request.headers.get("Content-Length") || 0);
-  if (Number.isFinite(declared) && declared > LIMITS.maxBodyChars) {
+  if (Number.isFinite(declared) && declared > LIMITS.maxBodyBytes) {
     return json({ error: "payload_too_large" }, 413, cors);
   }
 
-  const raw = await request.text();
-  if (raw.length > LIMITS.maxBodyChars) {
-    return json({ error: "payload_too_large" }, 413, cors);
+  let raw;
+  try {
+    raw = await readLimitedBody(request, LIMITS.maxBodyBytes);
+  } catch (error) {
+    if (error?.code === "payload_too_large") return json({ error: "payload_too_large" }, 413, cors);
+    return json({ error: "invalid_json" }, 400, cors);
   }
 
   let body;
@@ -173,6 +176,37 @@ async function readAssetFile(request, env, pathname) {
   return response.text();
 }
 
+async function readLimitedBody(request, maxBytes) {
+  if (!request.body) return "";
+  const reader = request.body.getReader();
+  const chunks = [];
+  let received = 0;
+  try {
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      received += value.byteLength;
+      if (received > maxBytes) {
+        await reader.cancel();
+        const error = new Error("payload_too_large");
+        error.code = "payload_too_large";
+        throw error;
+      }
+      chunks.push(value);
+    }
+  } catch (error) {
+    if (error?.code !== "payload_too_large") reader.cancel().catch(() => {});
+    throw error;
+  }
+  const bytes = new Uint8Array(received);
+  let offset = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return new TextDecoder().decode(bytes);
+}
+
 function transformSse(body) {
   const reader = body.getReader();
   const decoder = new TextDecoder();
@@ -182,20 +216,29 @@ function transformSse(body) {
   return new ReadableStream({
     async pull(controller) {
       try {
-        const { value, done } = await reader.read();
-        buffer += decoder.decode(value || new Uint8Array(), { stream: !done });
-        const pulled = pullSseEvents(buffer, { flush: done });
-        buffer = pulled.rest;
-        for (const event of pulled.events) {
-          if (event.delta) writeEvent(controller, { delta: event.delta });
-          if (event.done && !sentDone) {
-            sentDone = true;
-            writeEvent(controller, { done: true });
+        while (true) {
+          const { value, done } = await reader.read();
+          buffer += decoder.decode(value || new Uint8Array(), { stream: !done });
+          const pulled = pullSseEvents(buffer, { flush: done });
+          buffer = pulled.rest;
+          let emitted = false;
+          for (const event of pulled.events) {
+            if (event.delta) {
+              writeEvent(controller, { delta: event.delta });
+              emitted = true;
+            }
+            if (event.done && !sentDone) {
+              sentDone = true;
+              writeEvent(controller, { done: true });
+              emitted = true;
+            }
           }
-        }
-        if (done) {
-          if (!sentDone) writeEvent(controller, { done: true });
-          controller.close();
+          if (done) {
+            if (!sentDone) writeEvent(controller, { done: true });
+            controller.close();
+            return;
+          }
+          if (emitted) return;
         }
       } catch {
         writeEvent(controller, { error: "upstream_error" });

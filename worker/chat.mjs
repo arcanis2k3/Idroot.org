@@ -2,7 +2,7 @@ export const LIMITS = {
   maxMessageChars: 2000,
   maxMessages: 16,
   maxTotalChars: 12000,
-  maxBodyChars: 48000,
+  maxBodyBytes: 48000,
   maxKnowledgeChars: 60000,
   perIp: 8,
   perIpWindowMs: 10 * 60 * 1000,

@@ -5,6 +5,7 @@
   var STORAGE_KEY = "idroot-support-chat-v1";
   var MAX_MESSAGE = 2000;
   var MAX_HISTORY = 16;
+  var MAX_TOTAL = 12000;
 
   var UI = {
     en: {
@@ -123,6 +124,7 @@
   var lang = UI[pageLang.slice(0, 2)] ? pageLang.slice(0, 2) : "en";
   var t = UI[lang];
   var history = loadHistory();
+  saveHistory();
   var supportEmail = "";
   var open = false;
   var sending = false;
@@ -250,10 +252,9 @@
     submit();
   });
   input.addEventListener("keydown", function (event) {
-    if (event.key === "Enter" && !event.shiftKey) {
-      event.preventDefault();
-      form.requestSubmit();
-    }
+    if (event.key !== "Enter" || event.shiftKey || event.isComposing || event.keyCode === 229) return;
+    event.preventDefault();
+    form.requestSubmit();
   });
   input.addEventListener("input", function () {
     input.style.height = "auto";
@@ -362,7 +363,7 @@
     }
 
     history.push({ role: "user", content: text });
-    if (history.length > MAX_HISTORY) history = history.slice(-MAX_HISTORY);
+    history = fitHistory(history);
     saveHistory();
     addBubble("user", text);
     input.value = "";
@@ -381,7 +382,7 @@
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          messages: history.slice(-MAX_HISTORY),
+          messages: fitHistory(history),
           lang: pageLang,
           stream: true,
         }),
@@ -438,12 +439,14 @@
         addError("empty");
         return;
       }
-      history.push({ role: "assistant", content: reply });
-      if (history.length > MAX_HISTORY) history = history.slice(-MAX_HISTORY);
+      history.push({ role: "assistant", content: reply.slice(0, MAX_MESSAGE) });
+      history = fitHistory(history);
       saveHistory();
     } catch (error) {
       if (error && error.name === "AbortError") return;
-      if (!reply) addError(error && error.code && t[error.code] ? error.code : error && error.name === "TypeError" ? "network" : "generic");
+      if (bubble) bubble.parentElement.classList.add("incomplete");
+      var code = error && error.code && t[error.code] ? error.code : error && error.name === "TypeError" ? "network" : "generic";
+      addError(code);
     } finally {
       setTyping(false);
       setSending(false);
@@ -451,23 +454,38 @@
     }
   }
 
+  function fitHistory(messages) {
+    var kept = [];
+    var total = 0;
+    for (var index = messages.length - 1; index >= 0; index -= 1) {
+      var message = messages[index];
+      if (!message || (message.role !== "user" && message.role !== "assistant")) continue;
+      if (typeof message.content !== "string") continue;
+      var content = message.content.trim();
+      if (!content) continue;
+      if (content.length > MAX_MESSAGE) content = content.slice(0, MAX_MESSAGE);
+      if (kept.length >= MAX_HISTORY) break;
+      if (kept.length > 0 && total + content.length > MAX_TOTAL) break;
+      total += content.length;
+      kept.push({ role: message.role, content: content });
+    }
+    return kept.reverse();
+  }
+
   function loadHistory() {
     try {
       var parsed = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || "[]");
       if (!Array.isArray(parsed)) return [];
-      return parsed
-        .filter(function (message) {
+      return fitHistory(
+        parsed.filter(function (message) {
           return (
             message &&
             (message.role === "user" || message.role === "assistant") &&
             typeof message.content === "string" &&
             message.content.trim()
           );
-        })
-        .slice(-MAX_HISTORY)
-        .map(function (message) {
-          return { role: message.role, content: message.content.trim() };
-        });
+        }),
+      );
     } catch (error) {
       return [];
     }
