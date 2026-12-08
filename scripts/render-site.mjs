@@ -59,19 +59,20 @@ const copy = {
     all: "All products",
     hubName: "Identity Hub",
     authName: "IDroot Authenticator",
-    cloudName: "Secure Cloud",
+    cloudName: "IDroot Cloud",
     intName: "Open Integrations",
     hubStatus: "Alpha completed",
     authStatus: "Available",
     cloudStatus: "In development",
-    hubSentence: "Verify your identity once, and use it again.",
+    hubSentence: "Check that a person is real.",
     authSentence: "Offline codes that stay on your device.",
-    cloudSentence: "Secure file storage. Still being built.",
+    cloudSentence: "The cloud for everyone.",
     intSentence: "Connections with open standards.",
     titleHome: "IDroot — Who are you really talking to?",
-    metaHome: "Digital technology for everyone. Identity, verification, and an authenticator you can download.",
+    metaHome: "In the age of AI, it is hard to know who you are dealing with. IDroot helps protect against fraud.",
     h1: "Who are you really talking to?",
-    lede: "Know who you're dealing with.",
+    lede: "In the age of AI, it is hard to know.",
+    heroHelp: "IDroot helps protect against fraud.",
     ctaProducts: "See the products",
     ctaAuth: "Get the Authenticator",
     heroAlt: "Illustration of a person, a digital identity card, and an AI figure.",
@@ -100,17 +101,18 @@ const copy = {
     shotCap: "Screens from the app.",
     authFine: "Android app. Open source under GPL-3. A fork of Aegis Authenticator, with its own signing key. Not affiliated with Beem Development. No account.",
     titleHub: "Identity Hub — IDroot",
-    metaHub: "The central IDroot identity infrastructure. Alpha completed. Not a public product yet.",
-    hubLede: "The central IDroot identity infrastructure.",
+    metaHub: "A check against fake profiles and impersonation. Alpha completed. Not a public product yet.",
+    hubLede: "A check against fake profiles and impersonation.",
     hub1: "Reusable identity verification",
     hub2: "Digital identity management",
     hub3: "Verified credentials",
     hubNote: "The alpha test is complete. Identity Hub is not a public product yet.",
     contactCta: "Contact",
-    titleCloud: "Secure Cloud — IDroot",
-    metaCloud: "Secure cloud storage from IDroot. In development. Planned features are not available yet.",
-    cloudLede: "Secure cloud storage. Not available yet.",
-    cloudIntro: "IDroot is building secure cloud storage. You cannot use it yet.",
+    titleCloud: "IDroot Cloud — IDroot",
+    metaCloud: "The cloud for everyone. In development. Planned monthly sizes, not available yet.",
+    cloudLede: "The cloud for everyone.",
+    cloudIntro: "Simple storage. Not available yet.",
+    encryptLine: "Encrypted by default, as it should be.",
     planned: "Planned",
     p1: "End-to-end encryption",
     p2: "Client-side encryption",
@@ -127,9 +129,9 @@ const copy = {
     devCta: "Developer access is not open yet",
     dashCta: "Handle dashboard",
     discloseTitle: "One detail",
-    discloseText: "A person or a business can ask someone to confirm one fact, such as age, being a real person, country, or address. The rest of the ID stays hidden.",
+    discloseText: "Ask for one fact, such as age or a real person, without the rest of the ID.",
     agreeTitle: "Agreements",
-    agreeText: "Sign an agreement on IDroot, from a small agreement to a contract.",
+    agreeText: "Sign an agreement with a person you can check. From a small agreement to a contract.",
     creditTitle: "Verification credits",
     creditText: "It will be possible to buy credits for verifications. Prices are not set.",
     plansTitle: "Planned sizes",
@@ -193,19 +195,20 @@ const copy = {
     all: "Alle Produkte",
     hubName: "Identity Hub",
     authName: "IDroot Authenticator",
-    cloudName: "Secure Cloud",
+    cloudName: "IDroot Cloud",
     intName: "Open Integrations",
     hubStatus: "Alpha abgeschlossen",
     authStatus: "Verfügbar",
     cloudStatus: "In Entwicklung",
-    hubSentence: "Identität einmal prüfen und wiederverwenden.",
+    hubSentence: "Prüfen, ob eine Person echt ist.",
     authSentence: "Offline-Codes, die auf deinem Gerät bleiben.",
-    cloudSentence: "Sicherer Dateispeicher. Noch im Aufbau.",
+    cloudSentence: "Die Cloud für jeden.",
     intSentence: "Verbindungen zu offenen Standards.",
     titleHome: "IDroot — Mit wem sprichst du wirklich?",
-    metaHome: "Digitale Technologie für alle. Identität, Prüfung und ein Authenticator zum Herunterladen.",
+    metaHome: "Im Zeitalter von KI ist schwer zu wissen, mit wem du es zu tun hast. IDroot hilft gegen Betrug.",
     h1: "Mit wem sprichst du wirklich?",
-    lede: "Erkenne, mit wem du sprichst.",
+    lede: "Im Zeitalter von KI ist das schwer zu wissen.",
+    heroHelp: "IDroot hilft gegen Betrug.",
     ctaProducts: "Produkte ansehen",
     ctaAuth: "Authenticator holen",
     heroAlt: "Illustration einer Person, einer digitalen Identitätskarte und einer KI-Figur.",
@@ -234,17 +237,18 @@ const copy = {
     shotCap: "Bildschirme aus der App.",
     authFine: "Android-App. Open Source unter GPL-3. Ein Fork von Aegis Authenticator, mit eigenem Signaturschlüssel. Nicht verbunden mit Beem Development. Kein Konto.",
     titleHub: "Identity Hub — IDroot",
-    metaHub: "Die zentrale Identitätsinfrastruktur von IDroot. Alpha abgeschlossen. Noch kein öffentliches Produkt.",
-    hubLede: "Die zentrale Identitätsinfrastruktur von IDroot.",
+    metaHub: "Eine Prüfung gegen falsche Profile. Alpha abgeschlossen. Noch kein öffentliches Produkt.",
+    hubLede: "Eine Prüfung gegen falsche Profile.",
     hub1: "Wiederverwendbare Identitätsprüfung",
     hub2: "Verwaltung digitaler Identitäten",
     hub3: "Geprüfte Nachweise",
     hubNote: "Der Alpha-Test ist abgeschlossen. Der Identity Hub ist noch kein öffentliches Produkt.",
     contactCta: "Kontakt",
-    titleCloud: "Secure Cloud — IDroot",
-    metaCloud: "Sicherer Cloud-Speicher von IDroot. In Entwicklung. Geplante Funktionen sind noch nicht verfügbar.",
-    cloudLede: "Sicherer Cloud-Speicher. Noch nicht verfügbar.",
-    cloudIntro: "IDroot baut sicheren Cloud-Speicher. Du kannst ihn noch nicht nutzen.",
+    titleCloud: "IDroot Cloud — IDroot",
+    metaCloud: "Die Cloud für jeden. In Entwicklung. Geplante monatliche Größen, noch nicht verfügbar.",
+    cloudLede: "Die Cloud für jeden.",
+    cloudIntro: "Einfacher Speicher. Noch nicht verfügbar.",
+    encryptLine: "Standardmäßig verschlüsselt, so wie es sein soll.",
     planned: "Geplant",
     p1: "Ende-zu-Ende-Verschlüsselung",
     p2: "Clientseitige Verschlüsselung",
@@ -261,9 +265,9 @@ const copy = {
     devCta: "Zugang für Entwickler ist noch nicht offen",
     dashCta: "Handle-Dashboard",
     discloseTitle: "Ein Detail",
-    discloseText: "Eine Person oder ein Unternehmen kann jemanden bitten, eine einzelne Angabe zu bestätigen, zum Beispiel das Alter, dass es ein echter Mensch ist, das Land oder die Adresse. Der Rest des Ausweises bleibt verborgen.",
+    discloseText: "Bitte um eine einzelne Angabe, zum Beispiel das Alter oder dass jemand ein echter Mensch ist. Der Rest des Ausweises bleibt verborgen.",
     agreeTitle: "Vereinbarungen",
-    agreeText: "Unterschreibe eine Vereinbarung auf IDroot, von einer kleinen Absprache bis zum Vertrag.",
+    agreeText: "Unterschreibe eine Vereinbarung mit einer Person, die du prüfen kannst. Von einer kleinen Absprache bis zum Vertrag.",
     creditTitle: "Verifizierungsguthaben",
     creditText: "Guthaben für Verifizierungen sollen gekauft werden können. Preise dafür sind nicht festgelegt.",
     plansTitle: "Geplante Größen",
@@ -327,19 +331,20 @@ const copy = {
     all: "Todos los productos",
     hubName: "Identity Hub",
     authName: "IDroot Authenticator",
-    cloudName: "Secure Cloud",
+    cloudName: "IDroot Cloud",
     intName: "Open Integrations",
     hubStatus: "Alpha completada",
     authStatus: "Disponible",
     cloudStatus: "En desarrollo",
-    hubSentence: "Verifica tu identidad una vez y vuelve a usarla.",
+    hubSentence: "Comprueba que una persona es real.",
     authSentence: "Códigos sin conexión que se quedan en tu dispositivo.",
-    cloudSentence: "Almacenamiento seguro de archivos. Aún en construcción.",
+    cloudSentence: "La nube para todos.",
     intSentence: "Conexiones con estándares abiertos.",
     titleHome: "IDroot — ¿Con quién hablas realmente?",
-    metaHome: "Tecnología digital para todas las personas. Identidad, verificación y un Authenticator para descargar.",
+    metaHome: "En la era de la IA, es difícil saber con quién tratas. IDroot ayuda a proteger contra el fraude.",
     h1: "¿Con quién hablas realmente?",
-    lede: "Sabes con quién hablas.",
+    lede: "En la era de la IA, es difícil saberlo.",
+    heroHelp: "IDroot ayuda a proteger contra el fraude.",
     ctaProducts: "Ver los productos",
     ctaAuth: "Obtener Authenticator",
     heroAlt: "Ilustración de una persona, una tarjeta de identidad digital y una figura de IA.",
@@ -368,17 +373,18 @@ const copy = {
     shotCap: "Pantallas de la app.",
     authFine: "App para Android. Código abierto bajo GPL-3. Un fork de Aegis Authenticator, con su propia clave de firma. Sin relación con Beem Development. Sin cuenta.",
     titleHub: "Identity Hub — IDroot",
-    metaHub: "La infraestructura central de identidad de IDroot. Alpha completada. Todavía no es un producto público.",
-    hubLede: "La infraestructura central de identidad de IDroot.",
+    metaHub: "Una comprobación contra perfiles falsos. Alpha completada. Todavía no es un producto público.",
+    hubLede: "Una comprobación contra perfiles falsos.",
     hub1: "Verificación de identidad reutilizable",
     hub2: "Gestión de la identidad digital",
     hub3: "Credenciales verificadas",
     hubNote: "La prueba alpha está completa. Identity Hub todavía no es un producto público.",
     contactCta: "Contacto",
-    titleCloud: "Secure Cloud — IDroot",
-    metaCloud: "Almacenamiento seguro en la nube de IDroot. En desarrollo. Las funciones previstas aún no están disponibles.",
-    cloudLede: "Almacenamiento seguro en la nube. Todavía no está disponible.",
-    cloudIntro: "IDroot está construyendo almacenamiento seguro en la nube. Todavía no puedes usarlo.",
+    titleCloud: "IDroot Cloud — IDroot",
+    metaCloud: "La nube para todos. En desarrollo. Tamaños mensuales previstos, todavía no disponibles.",
+    cloudLede: "La nube para todos.",
+    cloudIntro: "Almacenamiento simple. Todavía no está disponible.",
+    encryptLine: "Cifrado por defecto, como debe ser.",
     planned: "Previsto",
     p1: "Cifrado de extremo a extremo",
     p2: "Cifrado del lado del cliente",
@@ -395,9 +401,9 @@ const copy = {
     devCta: "El acceso para desarrolladores todavía no está abierto",
     dashCta: "Panel de handles",
     discloseTitle: "Un solo dato",
-    discloseText: "Una persona o una empresa puede pedir a alguien que confirme un solo dato, como la edad, que es una persona real, el país o la dirección. El resto del documento queda oculto.",
+    discloseText: "Pide un solo dato, como la edad o que alguien es una persona real, sin el resto del documento.",
     agreeTitle: "Acuerdos",
-    agreeText: "Firma un acuerdo en IDroot, desde un acuerdo pequeño hasta un contrato.",
+    agreeText: "Firma un acuerdo con una persona que puedes comprobar. Desde un acuerdo pequeño hasta un contrato.",
     creditTitle: "Créditos de verificación",
     creditText: "Será posible comprar créditos para verificaciones. Los precios no están definidos.",
     plansTitle: "Tamaños previstos",
@@ -461,19 +467,20 @@ const copy = {
     all: "Todos os produtos",
     hubName: "Identity Hub",
     authName: "IDroot Authenticator",
-    cloudName: "Secure Cloud",
+    cloudName: "IDroot Cloud",
     intName: "Open Integrations",
     hubStatus: "Alpha concluída",
     authStatus: "Disponível",
     cloudStatus: "Em desenvolvimento",
-    hubSentence: "Verifique sua identidade uma vez e use de novo.",
+    hubSentence: "Confira se uma pessoa é real.",
     authSentence: "Códigos offline que ficam no seu dispositivo.",
-    cloudSentence: "Armazenamento seguro de arquivos. Ainda em construção.",
+    cloudSentence: "A nuvem para todo mundo.",
     intSentence: "Conexões com padrões abertos.",
     titleHome: "IDroot — Com quem você está falando de verdade?",
-    metaHome: "Tecnologia digital para todas as pessoas. Identidade, verificação e um Authenticator para baixar.",
+    metaHome: "Na era da IA, é difícil saber com quem você está lidando. A IDroot ajuda a proteger contra fraude.",
     h1: "Com quem você está falando de verdade?",
-    lede: "Saiba com quem você fala.",
+    lede: "Na era da IA, é difícil saber.",
+    heroHelp: "A IDroot ajuda a proteger contra fraude.",
     ctaProducts: "Ver os produtos",
     ctaAuth: "Obter o Authenticator",
     heroAlt: "Ilustração de uma pessoa, um cartão de identidade digital e uma figura de IA.",
@@ -502,17 +509,18 @@ const copy = {
     shotCap: "Telas do app.",
     authFine: "App para Android. Código aberto sob GPL-3. Um fork do Aegis Authenticator, com a própria chave de assinatura. Sem ligação com a Beem Development. Sem conta.",
     titleHub: "Identity Hub — IDroot",
-    metaHub: "A infraestrutura central de identidade da IDroot. Alpha concluída. Ainda não é um produto público.",
-    hubLede: "A infraestrutura central de identidade da IDroot.",
+    metaHub: "Uma checagem contra perfis falsos. Alpha concluída. Ainda não é um produto público.",
+    hubLede: "Uma checagem contra perfis falsos.",
     hub1: "Verificação de identidade reutilizável",
     hub2: "Gestão da identidade digital",
     hub3: "Credenciais verificadas",
     hubNote: "O teste alpha está concluído. O Identity Hub ainda não é um produto público.",
     contactCta: "Contato",
-    titleCloud: "Secure Cloud — IDroot",
-    metaCloud: "Armazenamento seguro na nuvem da IDroot. Em desenvolvimento. Os recursos planejados ainda não estão disponíveis.",
-    cloudLede: "Armazenamento seguro na nuvem. Ainda não está disponível.",
-    cloudIntro: "A IDroot está construindo armazenamento seguro na nuvem. Você ainda não pode usá-lo.",
+    titleCloud: "IDroot Cloud — IDroot",
+    metaCloud: "A nuvem para todo mundo. Em desenvolvimento. Tamanhos mensais planejados, ainda não disponíveis.",
+    cloudLede: "A nuvem para todo mundo.",
+    cloudIntro: "Armazenamento simples. Ainda não está disponível.",
+    encryptLine: "Criptografado por padrão, como deve ser.",
     planned: "Planejado",
     p1: "Criptografia de ponta a ponta",
     p2: "Criptografia no cliente",
@@ -529,9 +537,9 @@ const copy = {
     devCta: "O acesso para desenvolvedores ainda não está aberto",
     dashCta: "Painel de handles",
     discloseTitle: "Um só dado",
-    discloseText: "Uma pessoa ou uma empresa pode pedir que alguém confirme um só dado, como a idade, que é uma pessoa real, o país ou o endereço. O resto do documento fica oculto.",
+    discloseText: "Peça um só dado, como a idade ou que alguém é uma pessoa real, sem o resto do documento.",
     agreeTitle: "Acordos",
-    agreeText: "Assine um acordo na IDroot, de um acordo pequeno a um contrato.",
+    agreeText: "Assine um acordo com uma pessoa que você pode conferir. De um acordo pequeno a um contrato.",
     creditTitle: "Créditos de verificação",
     creditText: "Será possível comprar créditos para verificações. Os preços não estão definidos.",
     plansTitle: "Tamanhos planejados",
@@ -595,19 +603,20 @@ const copy = {
     all: "すべての製品",
     hubName: "Identity Hub",
     authName: "IDroot Authenticator",
-    cloudName: "Secure Cloud",
+    cloudName: "IDroot Cloud",
     intName: "Open Integrations",
     hubStatus: "アルファ版は完了",
     authStatus: "利用できます",
     cloudStatus: "開発中",
-    hubSentence: "本人確認は一度。その後も使えます。",
+    hubSentence: "相手が実在する人かを確認します。",
     authSentence: "オフラインのコード。端末の中に残ります。",
-    cloudSentence: "安全なファイル保管。まだ制作中です。",
+    cloudSentence: "すべての人のためのクラウド。",
     intSentence: "オープンな標準との接続。",
     titleHome: "IDroot — 本当は、だれと話していますか？",
-    metaHome: "すべての人のためのデジタル技術。アイデンティティ、本人確認、ダウンロードできる Authenticator。",
+    metaHome: "AI の時代には、相手がだれかわかりにくい。IDroot は、詐欺から守る助けになります。",
     h1: "本当は、だれと話していますか？",
-    lede: "相手がだれかを、知ることができます。",
+    lede: "AI の時代には、相手がわかりにくい。",
+    heroHelp: "IDroot は、詐欺から守る助けになります。",
     ctaProducts: "製品を見る",
     ctaAuth: "Authenticator を入手",
     heroAlt: "人と、デジタルな身分のカードと、AI のイラスト。",
@@ -636,17 +645,18 @@ const copy = {
     shotCap: "アプリの画面です。",
     authFine: "Android アプリです。GPL-3 のオープンソースです。Aegis Authenticator のフォークで、署名鍵は別です。Beem Development とは関係ありません。アカウントは要りません。",
     titleHub: "Identity Hub — IDroot",
-    metaHub: "IDroot の中心となるアイデンティティの基盤。アルファ版は完了。まだ公開製品ではありません。",
-    hubLede: "IDroot の中心となるアイデンティティの基盤です。",
+    metaHub: "偽のプロフィールを確かめるための確認。アルファ版は完了。まだ公開製品ではありません。",
+    hubLede: "偽のプロフィールを確かめるための確認です。",
     hub1: "再利用できる本人確認",
     hub2: "デジタルアイデンティティの管理",
     hub3: "確認済みの資格情報",
     hubNote: "アルファテストは完了しています。Identity Hub は、まだ公開された製品ではありません。",
     contactCta: "連絡する",
-    titleCloud: "Secure Cloud — IDroot",
-    metaCloud: "IDroot の安全なクラウド保管。開発中。予定の機能は、まだ使えません。",
-    cloudLede: "安全なクラウド保管。まだ使えません。",
-    cloudIntro: "IDroot は安全なクラウド保管を作っています。今はまだ使えません。",
+    titleCloud: "IDroot Cloud — IDroot",
+    metaCloud: "すべての人のためのクラウド。開発中。月ごとの予定容量。まだ使えません。",
+    cloudLede: "すべての人のためのクラウド。",
+    cloudIntro: "シンプルな保管。まだ使えません。",
+    encryptLine: "最初から暗号化。そうあるべきです。",
     planned: "予定",
     p1: "エンドツーエンド暗号化",
     p2: "クライアント側の暗号化",
@@ -663,9 +673,9 @@ const copy = {
     devCta: "開発者向けのアクセスは、まだ開いていません",
     dashCta: "ハンドルのダッシュボード",
     discloseTitle: "一つの項目",
-    discloseText: "人や企業が、相手に一つの事実だけを確認してもらえます。年齢、実在する人であること、国、住所などです。身分証の残りは出ません。",
+    discloseText: "年齢や、実在する人であることなど、一つの事実だけを頼めます。身分証の残りは出ません。",
     agreeTitle: "合意",
-    agreeText: "IDroot 上で合意に署名できます。小さな合意から契約までです。",
+    agreeText: "確認できる相手と、合意に署名できます。小さな合意から契約までです。",
     creditTitle: "確認クレジット",
     creditText: "本人確認のためのクレジットを買えるようになります。価格は決まっていません。",
     plansTitle: "予定の容量",
@@ -787,7 +797,7 @@ function footer(lang) {
           <ul>
             <li><a href="/${lang}/identity-hub.html">${t(lang, "hubName")}</a></li>
             <li><a href="/${lang}/authenticator.html">${t(lang, "authName")}</a></li>
-            <li><a href="/${lang}/secure-cloud.html">${t(lang, "cloudName")}</a></li>
+            <li><a href="/${lang}/cloud.html">${t(lang, "cloudName")}</a></li>
             <li><a href="/${lang}/integrations.html">${t(lang, "intName")}</a></li>
           </ul>
         </div>
@@ -880,6 +890,7 @@ function home(lang) {
           <p class="eyebrow">IDroot</p>
           <h1>${lang === "ja" ? "本当は、<br />だれと話していますか？" : t(lang, "h1")}</h1>
           <p class="lede">${t(lang, "lede")}</p>
+          <p class="hero-help">${t(lang, "heroHelp")}</p>
           <div class="hero-actions">
             <a class="btn" href="#products">${t(lang, "ctaProducts")}</a>
             <a class="btn btn-quiet" href="/${lang}/authenticator.html">${t(lang, "ctaAuth")}</a>
@@ -908,7 +919,7 @@ function home(lang) {
             <p class="sentence">${t(lang, "authSentence")}</p>
             <span class="more">${t(lang, "view")}</span>
           </a>
-          <a class="product-card" href="/${lang}/secure-cloud.html">
+          <a class="product-card" href="/${lang}/cloud.html">
             <img class="illu tile-cloud" src="/illustrations/cloud.svg" alt="" width="320" height="220" />
             <span class="status status-plan">${t(lang, "cloudStatus")}</span>
             <h3>${t(lang, "cloudName")}</h3>
@@ -1033,14 +1044,7 @@ function cloud(lang) {
             <h1>${t(lang, "cloudName")}</h1>
             <p class="lede">${t(lang, "cloudLede")}</p>
             <p class="note">${t(lang, "cloudIntro")}</p>
-            <h2 class="planned-label"><span class="status status-plan">${t(lang, "planned")}</span></h2>
-            <ul class="plain-list">
-              <li>${t(lang, "p1")}</li>
-              <li>${t(lang, "p2")}</li>
-              <li>${t(lang, "p3")}</li>
-              <li>${t(lang, "p4")}</li>
-            </ul>
-            <p class="note">${t(lang, "cloudNote")}</p>
+            <p class="note">${t(lang, "encryptLine")}</p>
           </div>
           <img class="illu tile-cloud" src="/illustrations/cloud.svg" alt="" width="320" height="220" />
         </div>
@@ -1191,7 +1195,7 @@ const pages = [
   ["index.html", "titleHome", "metaHome", home],
   ["authenticator.html", "titleAuth", "metaAuth", authenticator],
   ["identity-hub.html", "titleHub", "metaHub", hub],
-  ["secure-cloud.html", "titleCloud", "metaCloud", cloud],
+  ["cloud.html", "titleCloud", "metaCloud", cloud],
   ["integrations.html", "titleInt", "metaInt", integrations],
   ["status.html", "statusTitle", "statusLede", statusPage],
   ["developers.html", "devTitle", "devLede", developers],
@@ -1213,6 +1217,25 @@ for (const lang of LANGS) {
       writeFileSync(join(root, "de", "hilfe-und-kontakt.html"), hilfe);
     }
   }
+}
+
+for (const lang of LANGS) {
+  const target = `/${lang}/cloud.html`;
+  const html = `<!doctype html>
+<html lang="${lang}">
+  <head>
+    <meta charset="UTF-8" />
+    <title>IDroot Cloud</title>
+    <link rel="canonical" href="https://idroot.org${target}" />
+    <meta http-equiv="refresh" content="0; url=${target}" />
+    <script>location.replace(${JSON.stringify(target)});</script>
+  </head>
+  <body>
+    <a href="${target}">IDroot Cloud</a>
+  </body>
+</html>
+`;
+  writeFileSync(join(root, lang, "secure-cloud.html"), html);
 }
 
 function sitemapBlock() {

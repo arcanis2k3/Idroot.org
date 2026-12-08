@@ -1,6 +1,6 @@
 # idroot.org — Digital technology for everyone
 
-IDroot builds digital identity, verification, account security, and secure cloud tools. Identity Hub: alpha completed, not public yet. IDroot Authenticator: Android APK available, not on Google Play or F-Droid yet. Secure Cloud: in development. Open Integrations, including AT Protocol handles, are secondary. Handle details stay in the Terms.
+IDroot helps protect against fraud when it is hard to know who you are dealing with. Identity Hub: alpha completed, not public yet. IDroot Authenticator: Android APK available, not on Google Play or F-Droid yet. IDroot Cloud: in development, "The cloud for everyone." Open Integrations, including AT Protocol handles, are secondary. Handle details stay in the Terms.
 
 ## Navigation
 

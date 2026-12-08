@@ -6,21 +6,24 @@
 >
 > This file is the only product knowledge the assistant may use. It is separate from the widget and the worker. Edit it when apps, features, or policies change, then deploy again.
 >
-> The only published prices are the planned monthly Secure Cloud sizes below. Do not invent any other price, fee, or credit cost.
-> No opening date is published for the Identity Hub, for Secure Cloud, for Google Play, or for F-Droid.
+> The only published prices are the planned monthly IDroot Cloud sizes below. Do not invent any other price, fee, or credit cost.
+> No opening date is published for the Identity Hub, for IDroot Cloud, for Google Play, or for F-Droid.
 
 ## What idroot.org is
 
-IDroot is a technology platform for people, organizations, and businesses. The public homepage says it in a few lines:
+IDroot is a technology platform for people, organizations, and businesses. The public homepage frames it as help against fraud, in a calm way. Do not use scare tactics, and do not promise that fraud is impossible or that every interaction is safe. The homepage says:
 
 - "Who are you really talking to?"
-- "Know who you're dealing with."
+- "In the age of AI, it is hard to know."
+- "IDroot helps protect against fraud."
 - "Digital technology for everyone."
 - "Security should be standard. Privacy should be a given. Access should be for everyone."
 
-The same pages name these areas: digital identity, identity verification, authentication and account security, secure cloud storage, and digital interoperability.
+Fraud here means fake profiles, impersonation, and scams. Identity Hub, partial disclosure, and agreements are described as tools for that check. Partial disclosure and agreements are planned, not available.
 
-Privacy is described as a basic expectation, not as a specialty and not as a paid extra. Do not position IDroot as a privacy-only company.
+The same pages also name authentication and account security, IDroot Cloud, and a secondary path for open standards.
+
+Privacy is described as a basic expectation, not as a specialty and not as a paid extra. Do not position IDroot as a privacy-only company. Encryption is described the same way: normal, not a special feature.
 
 The site is available in English, German, Spanish, Portuguese, and Japanese. The root URL sends visitors to the matching language home page (`/en/index.html`, `/de/index.html`, `/es/index.html`, `/pt/index.html`, `/ja/index.html`).
 
@@ -53,18 +56,14 @@ Say only these statuses. Do not describe a planned feature as something a person
 
 ### Identity Hub
 
-The central IDroot identity infrastructure. The product page names:
+A check against fake profiles and impersonation. The product page still names reusable identity verification, digital identity management, and verified credentials.
 
-- Reusable identity verification
-- Digital identity management
-- Verified credentials
+Status on the product page: Alpha completed. The page also says the alpha test is complete and that Identity Hub is not a public product yet. There is no download and no claim that a person can use it today. Do not say it stops all fraud.
 
-Status on the product page: Alpha completed. The page also says the alpha test is complete and that Identity Hub is not a public product yet. There is no download and no claim that a person can use it today.
+The same page labels these as planned, not available. The owner described them as coming concepts for fraud protection. The previous public site did not present them as something a person can use today. An older homepage illustration showed the idea of sharing only some attributes. That was an illustration, not a live feature.
 
-The same page labels these as planned, not available. The owner described them as coming concepts. The previous public site did not present them as something a person can use today. An older homepage illustration showed the idea of sharing only some attributes. That was an illustration, not a live feature.
-
-- Partial disclosure. A person or a business can ask someone to confirm one fact, such as age, being a real person, country, or address. The rest of the ID stays hidden.
-- Agreements. A person can sign an agreement on IDroot, from a small agreement to a contract.
+- Partial disclosure. Ask for one fact, such as age or that someone is a real person, without the rest of the ID.
+- Agreements. Sign an agreement with a person you can check, from a small agreement to a contract.
 - Verification credits. It will be possible to buy credits for verifications. No price for credits is published. Do not invent one.
 
 The status page now leads with product statuses, not with a claim that every system is operational. It records three past notes:
@@ -111,27 +110,22 @@ Screenshots on the product page are files from that repository (`metadata/en-US/
 
 Product page: `/en/authenticator.html` (and the other language folders).
 
-### Secure Cloud
+### IDroot Cloud
 
-A cloud storage project. Status: In development. It is not available. There is no signup, download, or waitlist.
+The public name is IDroot Cloud. The tagline is "The cloud for everyone." German: "Die Cloud für jeden." Do not call it Secure Cloud.
 
-The product page labels these as planned, not available:
+Status: In development. It is not available. There is no signup, download, or waitlist. The page leads with simple storage and the planned sizes. It says once: "Encrypted by default, as it should be." Do not list encryption, end-to-end encryption, or client-side encryption as a special feature set. Do not say the cloud is safer than other clouds because of encryption.
 
-- End-to-end encryption
-- Client-side encryption
-- Advanced key management
-- Secure file storage and sharing
+Planned sizes, also labeled planned. The prices are monthly. Do not say anyone can buy storage today. Do not change the currency or invent a yearly price.
 
-Planned sizes, also labeled planned. The owner confirmed the prices are monthly. Do not say anyone can buy storage today. Do not change the currency or invent a yearly price.
+Page: `/en/cloud.html` (and the other language folders). The older path `/en/secure-cloud.html` redirects there.
 
 - 15 GB: free
 - 125 GB: 2.49 USD per month
 - 1 TB: 8 USD per month
 - 5 TB: 20 USD per month
 
-Do not say any of those features or sizes work today. No launch date is published.
-
-Product page: `/en/secure-cloud.html` (and the other language folders).
+Do not say any of those sizes work today. No launch date is published.
 
 ### Open Integrations
 
@@ -222,7 +216,7 @@ Useful pages:
 - Home, for example `/en/index.html`
 - Identity Hub, for example `/en/identity-hub.html`
 - IDroot Authenticator, for example `/en/authenticator.html`
-- Secure Cloud, for example `/en/secure-cloud.html`
+- IDroot Cloud, for example `/en/cloud.html` (`/en/secure-cloud.html` redirects there)
 - Open Integrations, for example `/en/integrations.html`
 - Legal Notice, for example `/en/legal.html` (German: `/de/legal.html`)
 - Privacy Policy, for example `/en/privacy-policy.html` (German: `/de/privacy-policy.html`)
@@ -294,9 +288,9 @@ The published privacy policy does not mention this chat. Do not invent a retenti
 
 ## Not published — say you do not know
 
-- Any price other than the planned monthly Secure Cloud sizes named above. Verification-credit prices are not set.
+- Any price other than the planned monthly IDroot Cloud sizes named above. Verification-credit prices are not set.
 - A date for the Identity Hub closed beta or public launch
-- A date for Secure Cloud, Google Play, or F-Droid
+- A date for IDroot Cloud, Google Play, or F-Droid
 - A downloadable APK for release 3.5.4
 - Which outside platforms are already participating
 - Support hours, a phone number, or a ticket system

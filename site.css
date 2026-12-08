@@ -289,7 +289,8 @@ html[lang="ja"] .statement h2 {
 }
 
 html[lang="ja"] h1,
-html[lang="ja"] .lede {
+html[lang="ja"] .lede,
+html[lang="ja"] .hero-help {
   max-width: none;
 }
 
@@ -310,6 +311,14 @@ h1 {
   letter-spacing: -0.02em;
   line-height: 1.25;
   max-width: 22ch;
+}
+
+.hero-help {
+  margin: 0.55rem 0 0;
+  max-width: 28ch;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .hero-actions {
