@@ -5,5 +5,5 @@ XAI_API_KEY=replace-with-your-key
 # Only for the local mock. Leave unset to call https://api.x.ai/v1.
 # XAI_API_BASE=http://127.0.0.1:8788/v1
 
-# Optional. Defaults to grok-4.7 from wrangler.jsonc when unset.
-# XAI_MODEL=grok-4.7
+# Optional. Defaults to grok-4.20-0309-non-reasoning from wrangler.jsonc when unset.
+# XAI_MODEL=grok-4.20-0309-non-reasoning

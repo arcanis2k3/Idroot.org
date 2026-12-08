@@ -131,9 +131,10 @@ export function buildSystemPrompt({ template, knowledge, supportEmail, pageLangu
 }
 
 export function resolveModel(value) {
-  if (typeof value !== "string") return "grok-4.7";
+  const fallback = "grok-4.20-0309-non-reasoning";
+  if (typeof value !== "string") return fallback;
   const model = value.trim();
-  return MODEL_NAME.test(model) ? model : "grok-4.7";
+  return MODEL_NAME.test(model) ? model : fallback;
 }
 
 export function resolveApiBase(value) {

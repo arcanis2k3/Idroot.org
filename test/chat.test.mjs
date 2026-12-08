@@ -81,7 +81,7 @@ test("system prompt inserts knowledge literally and the support email only in th
 
 test("model and API base fall back when the environment value is unsafe", () => {
   assert.equal(resolveModel(" grok-4.5 "), "grok-4.5");
-  assert.equal(resolveModel("https://evil.example"), "grok-4.7");
+  assert.equal(resolveModel("https://evil.example"), "grok-4.20-0309-non-reasoning");
   assert.equal(resolveApiBase("https://api.x.ai/v1/"), "https://api.x.ai/v1");
   assert.equal(resolveApiBase("http://127.0.0.1:8788/v1"), "http://127.0.0.1:8788/v1");
   assert.equal(resolveApiBase("http://evil.example/v1"), "https://api.x.ai/v1");
@@ -138,7 +138,7 @@ test("the worker answers through the proxy and never forwards a caller-supplied 
         { role: "user", content: "Was ist idroot?" },
       ],
     }),
-    { XAI_API_KEY: "secret-key", XAI_MODEL: "grok-4.7" },
+    { XAI_API_KEY: "secret-key" },
     {
       readAsset: assets(),
       limiter: { check: () => true },
@@ -156,7 +156,7 @@ test("the worker answers through the proxy and never forwards a caller-supplied 
 
   const ok = await handleRequest(
     chatRequest({ stream: false, messages: [{ role: "user", content: "Was ist idroot?" }] }),
-    { XAI_API_KEY: "secret-key", XAI_MODEL: "grok-4.7" },
+    { XAI_API_KEY: "secret-key", XAI_MODEL: "grok-4.20-0309-non-reasoning" },
     {
       readAsset: assets(),
       limiter: { check: () => true },
@@ -172,6 +172,7 @@ test("the worker answers through the proxy and never forwards a caller-supplied 
   assert.equal(ok.status, 200);
   assert.equal(ok.headers.get("Access-Control-Allow-Origin"), "https://idroot.org");
   assert.deepEqual(await ok.json(), { reply: "Ein verifizierter Handle." });
+  assert.equal(upstream.body.model, "grok-4.20-0309-non-reasoning");
   assert.equal(upstream.url, "https://api.x.ai/v1/chat/completions");
   assert.equal(upstream.init.headers.Authorization, "Bearer secret-key");
   assert.deepEqual(

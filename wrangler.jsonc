@@ -14,6 +14,6 @@
     "nodejs_compat"
   ],
   "vars": {
-    "XAI_MODEL": "grok-4.7"
+    "XAI_MODEL": "grok-4.20-0309-non-reasoning"
   }
 }

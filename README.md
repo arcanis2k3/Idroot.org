@@ -39,7 +39,7 @@ Ohne Secret antwortet `/api/chat` mit `not_configured`. Die übrigen Seiten blei
 
 ### Modell ändern
 
-Der Modellname steht in `wrangler.jsonc` unter `vars.XAI_MODEL`. Voreingestellt ist `grok-4.7`. Zum Wechseln den Wert ändern, zum Beispiel auf `grok-4.5`, und neu deployen.
+Der Modellname steht in `wrangler.jsonc` unter `vars.XAI_MODEL`. Voreingestellt ist `grok-4.20-0309-non-reasoning`. Laut [Modellseite](https://docs.x.ai/docs/models/grok-4.20-0309-non-reasoning) ist das die schnelle Non-Reasoning-Variante von Grok 4.20: **$1.25 Eingabe und $2.50 Ausgabe pro 1 Million Tokens**, solange der Prompt unter 200.000 Tokens bleibt. Cached Input kostet dort $0.20 pro 1 Million Tokens. Ab 200.000 Prompt-Tokens gelten $2.50 Eingabe und $5.00 Ausgabe für alle Tokens der Anfrage. Kurze Support-Chats bleiben unter dieser Schwelle. Zum Wechseln den Wert in `wrangler.jsonc` ändern und neu deployen.
 
 Eine Variable `XAI_MODEL` nur im Dashboard zu setzen, reicht nicht dauerhaft: `npx wrangler deploy` schreibt die `vars` aus `wrangler.jsonc` wieder zurück. Für lokale Tests kann `XAI_MODEL` in `.dev.vars` stehen. Die erlaubten Namen stehen in der [xAI-Dokumentation](https://docs.x.ai/).
 
