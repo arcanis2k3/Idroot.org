@@ -4,15 +4,25 @@ function initLangSwitcher() {
   const dropdown = document.getElementById("langDropdown");
   if (!btn || !dropdown) return;
 
+  btn.setAttribute("aria-expanded", "false");
+
+  function setLangOpen(open) {
+    btn.classList.toggle("open", open);
+    dropdown.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
   btn.addEventListener("click", (e) => {
     e.stopPropagation();
-    btn.classList.toggle("open");
-    dropdown.classList.toggle("open");
+    setLangOpen(!btn.classList.contains("open"));
   });
 
   document.addEventListener("click", () => {
-    btn.classList.remove("open");
-    dropdown.classList.remove("open");
+    setLangOpen(false);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setLangOpen(false);
   });
 
   // Dynamically update dropdown links to preserve current page filename

@@ -1,0 +1,878 @@
+import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+const APK =
+  "https://github.com/arcanis2k3/Authenticator/releases/download/v3.5.3-idroot/idroot-authenticator-3.5.3-idroot.apk";
+const REPO = "https://github.com/arcanis2k3/Authenticator";
+const REL_354 = "https://github.com/arcanis2k3/Authenticator/releases/tag/v3.5.4-idroot";
+const GITHUB = "https://github.com/arcanis2k3";
+const DASHBOARD = "https://dashboard.idroot.org";
+
+const LANGS = ["en", "de", "es", "pt", "ja"];
+
+const NAMES = {
+  en: "English",
+  de: "Deutsch",
+  es: "Español",
+  pt: "Português",
+  ja: "日本語",
+};
+
+const copy = {
+  en: {
+    skip: "Skip to content",
+    menu: "Menu",
+    close: "Close",
+    navLabel: "Primary",
+    langLabel: "Language",
+    navProducts: "Products",
+    navAuth: "Authenticator",
+    about: "About",
+    aboutLink: "About IDroot",
+    products: "Products",
+    github: "GitHub",
+    contact: "Contact",
+    legal: "Legal",
+    legalNotice: "Legal Notice",
+    privacy: "Privacy Policy",
+    terms: "Terms of Service",
+    status: "Status",
+    feedback: "Feedback",
+    support: "Voluntary support",
+    view: "View",
+    also: "Also",
+    all: "All products",
+    hubName: "Identity Hub",
+    authName: "IDroot Authenticator",
+    cloudName: "Secure Cloud",
+    intName: "Open Integrations",
+    hubStatus: "Alpha completed",
+    authStatus: "Available",
+    cloudStatus: "In development",
+    hubSentence: "Verify your identity once, and use it again.",
+    authSentence: "Offline codes that stay on your device.",
+    cloudSentence: "Secure file storage. Still being built.",
+    intSentence: "Connections with open standards.",
+    titleHome: "IDroot — Who are you really talking to?",
+    metaHome: "Digital technology for everyone. Identity, verification, and an authenticator you can download.",
+    h1: "Who are you really talking to?",
+    lede: "Know who you're dealing with.",
+    ctaProducts: "See the products",
+    ctaAuth: "Get the Authenticator",
+    heroAlt: "Illustration of a person, a digital identity card, and an AI figure.",
+    statementH: "Digital technology for everyone.",
+    s1: "Security should be standard.",
+    s2: "Privacy should be a given.",
+    s3: "Access should be for everyone.",
+    titleAuth: "IDroot Authenticator — IDroot",
+    metaAuth: "Offline two-factor codes for Android. Download the APK. Not on Google Play or F-Droid yet.",
+    authLede: "Offline two-factor codes. On your device.",
+    download: "Download APK",
+    source: "Source on GitHub",
+    soon: "Coming soon to Google Play and F-Droid.",
+    apkBefore: "The download is version 3.5.3, the latest release that includes an APK file. ",
+    apkLink: "Release 3.5.4",
+    apkAfter: " is on GitHub and has no APK file.",
+    does: "What it does",
+    f1: "Offline TOTP and HOTP codes",
+    f2: "Encrypted vault on the device",
+    f3: "AES-256-GCM encryption",
+    f4: "Secure notes",
+    f5: "Import from Aegis vaults",
+    shots: "The app",
+    shot1: "IDroot Authenticator on Android, showing an empty vault and the words No entries found.",
+    shot2: "Appearance settings in IDroot Authenticator, with theme and language options.",
+    shotCap: "Screens from the app.",
+    authFine: "Android app. Open source under GPL-3. A fork of Aegis Authenticator, with its own signing key. Not affiliated with Beem Development. No account.",
+    titleHub: "Identity Hub — IDroot",
+    metaHub: "The central IDroot identity infrastructure. Alpha completed. Not a public product yet.",
+    hubLede: "The central IDroot identity infrastructure.",
+    hub1: "Reusable identity verification",
+    hub2: "Digital identity management",
+    hub3: "Verified credentials",
+    hubNote: "The alpha test is complete. Identity Hub is not a public product yet.",
+    contactCta: "Contact",
+    titleCloud: "Secure Cloud — IDroot",
+    metaCloud: "Secure cloud storage from IDroot. In development. Planned features are not available yet.",
+    cloudLede: "Secure cloud storage. Not available yet.",
+    cloudIntro: "IDroot is building secure cloud storage. You cannot use it yet.",
+    planned: "Planned",
+    p1: "End-to-end encryption",
+    p2: "Client-side encryption",
+    p3: "Advanced key management",
+    p4: "Secure file storage and sharing",
+    cloudNote: "These are plans, not features you can use today.",
+    titleInt: "Open Integrations — IDroot",
+    metaInt: "A secondary IDroot path for open standards, including the AT Protocol.",
+    intLede: "A side path for open standards.",
+    int1: "AT Protocol",
+    int2: "Bluesky and other apps on that protocol",
+    int3: "Other open standards",
+    intNote: "Verified handles on the AT Protocol already exist. The Terms describe them. They are not the center of IDroot.",
+    devCta: "Developer access is not open yet",
+    dashCta: "Handle dashboard",
+  },
+  de: {
+    skip: "Zum Inhalt",
+    menu: "Menü",
+    close: "Schließen",
+    navLabel: "Hauptnavigation",
+    langLabel: "Sprache",
+    navProducts: "Produkte",
+    navAuth: "Authenticator",
+    about: "Über",
+    aboutLink: "Über IDroot",
+    products: "Produkte",
+    github: "GitHub",
+    contact: "Kontakt",
+    legal: "Rechtliches",
+    legalNotice: "Impressum",
+    privacy: "Datenschutz",
+    terms: "Nutzungsbedingungen",
+    status: "Status",
+    feedback: "Feedback",
+    support: "Freiwillige Unterstützung",
+    view: "Ansehen",
+    also: "Außerdem",
+    all: "Alle Produkte",
+    hubName: "Identity Hub",
+    authName: "IDroot Authenticator",
+    cloudName: "Secure Cloud",
+    intName: "Open Integrations",
+    hubStatus: "Alpha abgeschlossen",
+    authStatus: "Verfügbar",
+    cloudStatus: "In Entwicklung",
+    hubSentence: "Identität einmal prüfen und wiederverwenden.",
+    authSentence: "Offline-Codes, die auf deinem Gerät bleiben.",
+    cloudSentence: "Sicherer Dateispeicher. Noch im Aufbau.",
+    intSentence: "Verbindungen zu offenen Standards.",
+    titleHome: "IDroot — Mit wem sprichst du wirklich?",
+    metaHome: "Digitale Technologie für alle. Identität, Prüfung und ein Authenticator zum Herunterladen.",
+    h1: "Mit wem sprichst du wirklich?",
+    lede: "Erkenne, mit wem du sprichst.",
+    ctaProducts: "Produkte ansehen",
+    ctaAuth: "Authenticator holen",
+    heroAlt: "Illustration einer Person, einer digitalen Identitätskarte und einer KI-Figur.",
+    statementH: "Digitale Technologie für alle.",
+    s1: "Sicherheit soll Standard sein.",
+    s2: "Privatsphäre soll selbstverständlich sein.",
+    s3: "Zugang soll für alle da sein.",
+    titleAuth: "IDroot Authenticator — IDroot",
+    metaAuth: "Offline-Codes für Android. APK herunterladen. Noch nicht bei Google Play oder F-Droid.",
+    authLede: "Offline-Codes für die Anmeldung. Auf deinem Gerät.",
+    download: "APK herunterladen",
+    source: "Quelltext auf GitHub",
+    soon: "Demnächst bei Google Play und F-Droid.",
+    apkBefore: "Der Download ist Version 3.5.3, die letzte Veröffentlichung mit einer APK-Datei. ",
+    apkLink: "Version 3.5.4",
+    apkAfter: " liegt auf GitHub und enthält keine APK-Datei.",
+    does: "Was die App kann",
+    f1: "Offline-Codes mit TOTP und HOTP",
+    f2: "Verschlüsselter Tresor auf dem Gerät",
+    f3: "Verschlüsselung mit AES-256-GCM",
+    f4: "Sichere Notizen",
+    f5: "Import aus Aegis-Tresoren",
+    shots: "Die App",
+    shot1: "IDroot Authenticator auf Android, mit einem leeren Tresor und dem Text „No entries found“.",
+    shot2: "Darstellungseinstellungen in IDroot Authenticator, mit Design und Sprache.",
+    shotCap: "Bildschirme aus der App.",
+    authFine: "Android-App. Open Source unter GPL-3. Ein Fork von Aegis Authenticator, mit eigenem Signaturschlüssel. Nicht verbunden mit Beem Development. Kein Konto.",
+    titleHub: "Identity Hub — IDroot",
+    metaHub: "Die zentrale Identitätsinfrastruktur von IDroot. Alpha abgeschlossen. Noch kein öffentliches Produkt.",
+    hubLede: "Die zentrale Identitätsinfrastruktur von IDroot.",
+    hub1: "Wiederverwendbare Identitätsprüfung",
+    hub2: "Verwaltung digitaler Identitäten",
+    hub3: "Geprüfte Nachweise",
+    hubNote: "Der Alpha-Test ist abgeschlossen. Der Identity Hub ist noch kein öffentliches Produkt.",
+    contactCta: "Kontakt",
+    titleCloud: "Secure Cloud — IDroot",
+    metaCloud: "Sicherer Cloud-Speicher von IDroot. In Entwicklung. Geplante Funktionen sind noch nicht verfügbar.",
+    cloudLede: "Sicherer Cloud-Speicher. Noch nicht verfügbar.",
+    cloudIntro: "IDroot baut sicheren Cloud-Speicher. Du kannst ihn noch nicht nutzen.",
+    planned: "Geplant",
+    p1: "Ende-zu-Ende-Verschlüsselung",
+    p2: "Clientseitige Verschlüsselung",
+    p3: "Erweiterte Schlüsselverwaltung",
+    p4: "Sicheres Speichern und Teilen von Dateien",
+    cloudNote: "Das sind Pläne, keine Funktionen für heute.",
+    titleInt: "Open Integrations — IDroot",
+    metaInt: "Ein ergänzender Bereich von IDroot für offene Standards, einschließlich des AT Protocol.",
+    intLede: "Ein Nebenweg für offene Standards.",
+    int1: "AT Protocol",
+    int2: "Bluesky und andere Apps auf diesem Protokoll",
+    int3: "Weitere offene Standards",
+    intNote: "Verifizierte Handles für das AT Protocol gibt es bereits. Die Nutzungsbedingungen beschreiben sie. Sie stehen nicht im Mittelpunkt von IDroot.",
+    devCta: "Zugang für Entwickler ist noch nicht offen",
+    dashCta: "Handle-Dashboard",
+  },
+  es: {
+    skip: "Saltar al contenido",
+    menu: "Menú",
+    close: "Cerrar",
+    navLabel: "Navegación principal",
+    langLabel: "Idioma",
+    navProducts: "Productos",
+    navAuth: "Authenticator",
+    about: "Acerca de",
+    aboutLink: "Sobre IDroot",
+    products: "Productos",
+    github: "GitHub",
+    contact: "Contacto",
+    legal: "Legal",
+    legalNotice: "Aviso Legal",
+    privacy: "Privacidad",
+    terms: "Términos de Servicio",
+    status: "Estado",
+    feedback: "Feedback",
+    support: "Apoyo voluntario",
+    view: "Ver",
+    also: "Además",
+    all: "Todos los productos",
+    hubName: "Identity Hub",
+    authName: "IDroot Authenticator",
+    cloudName: "Secure Cloud",
+    intName: "Open Integrations",
+    hubStatus: "Alpha completada",
+    authStatus: "Disponible",
+    cloudStatus: "En desarrollo",
+    hubSentence: "Verifica tu identidad una vez y vuelve a usarla.",
+    authSentence: "Códigos sin conexión que se quedan en tu dispositivo.",
+    cloudSentence: "Almacenamiento seguro de archivos. Aún en construcción.",
+    intSentence: "Conexiones con estándares abiertos.",
+    titleHome: "IDroot — ¿Con quién hablas realmente?",
+    metaHome: "Tecnología digital para todas las personas. Identidad, verificación y un Authenticator para descargar.",
+    h1: "¿Con quién hablas realmente?",
+    lede: "Sabes con quién hablas.",
+    ctaProducts: "Ver los productos",
+    ctaAuth: "Obtener Authenticator",
+    heroAlt: "Ilustración de una persona, una tarjeta de identidad digital y una figura de IA.",
+    statementH: "Tecnología digital para todas las personas.",
+    s1: "La seguridad debe ser el estándar.",
+    s2: "La privacidad debe ser lo normal.",
+    s3: "El acceso debe ser para todas las personas.",
+    titleAuth: "IDroot Authenticator — IDroot",
+    metaAuth: "Códigos de doble factor sin conexión para Android. Descarga el APK. Aún no está en Google Play ni en F-Droid.",
+    authLede: "Códigos de doble factor sin conexión. En tu dispositivo.",
+    download: "Descargar APK",
+    source: "Código en GitHub",
+    soon: "Próximamente en Google Play y F-Droid.",
+    apkBefore: "La descarga es la versión 3.5.3, la última publicación que incluye un archivo APK. ",
+    apkLink: "La versión 3.5.4",
+    apkAfter: " está en GitHub y no tiene archivo APK.",
+    does: "Qué hace",
+    f1: "Códigos TOTP y HOTP sin conexión",
+    f2: "Bóveda cifrada en el dispositivo",
+    f3: "Cifrado AES-256-GCM",
+    f4: "Notas seguras",
+    f5: "Importación desde bóvedas de Aegis",
+    shots: "La app",
+    shot1: "IDroot Authenticator en Android, con una bóveda vacía y el texto “No entries found”.",
+    shot2: "Ajustes de apariencia en IDroot Authenticator, con tema e idioma.",
+    shotCap: "Pantallas de la app.",
+    authFine: "App para Android. Código abierto bajo GPL-3. Un fork de Aegis Authenticator, con su propia clave de firma. Sin relación con Beem Development. Sin cuenta.",
+    titleHub: "Identity Hub — IDroot",
+    metaHub: "La infraestructura central de identidad de IDroot. Alpha completada. Todavía no es un producto público.",
+    hubLede: "La infraestructura central de identidad de IDroot.",
+    hub1: "Verificación de identidad reutilizable",
+    hub2: "Gestión de la identidad digital",
+    hub3: "Credenciales verificadas",
+    hubNote: "La prueba alpha está completa. Identity Hub todavía no es un producto público.",
+    contactCta: "Contacto",
+    titleCloud: "Secure Cloud — IDroot",
+    metaCloud: "Almacenamiento seguro en la nube de IDroot. En desarrollo. Las funciones previstas aún no están disponibles.",
+    cloudLede: "Almacenamiento seguro en la nube. Todavía no está disponible.",
+    cloudIntro: "IDroot está construyendo almacenamiento seguro en la nube. Todavía no puedes usarlo.",
+    planned: "Previsto",
+    p1: "Cifrado de extremo a extremo",
+    p2: "Cifrado del lado del cliente",
+    p3: "Gestión avanzada de claves",
+    p4: "Almacenamiento y uso compartido seguros de archivos",
+    cloudNote: "Son planes, no funciones que puedas usar hoy.",
+    titleInt: "Open Integrations — IDroot",
+    metaInt: "Una parte secundaria de IDroot para estándares abiertos, incluido el AT Protocol.",
+    intLede: "Una parte secundaria para estándares abiertos.",
+    int1: "AT Protocol",
+    int2: "Bluesky y otras apps de ese protocolo",
+    int3: "Otros estándares abiertos",
+    intNote: "Los handles verificados en el AT Protocol ya existen. Los términos los describen. No son el centro de IDroot.",
+    devCta: "El acceso para desarrolladores todavía no está abierto",
+    dashCta: "Panel de handles",
+  },
+  pt: {
+    skip: "Ir para o conteúdo",
+    menu: "Menu",
+    close: "Fechar",
+    navLabel: "Navegação principal",
+    langLabel: "Idioma",
+    navProducts: "Produtos",
+    navAuth: "Authenticator",
+    about: "Sobre",
+    aboutLink: "Sobre a IDroot",
+    products: "Produtos",
+    github: "GitHub",
+    contact: "Contato",
+    legal: "Legal",
+    legalNotice: "Aviso Legal",
+    privacy: "Privacidade",
+    terms: "Termos de Serviço",
+    status: "Status",
+    feedback: "Feedback",
+    support: "Apoio voluntário",
+    view: "Ver",
+    also: "Também",
+    all: "Todos os produtos",
+    hubName: "Identity Hub",
+    authName: "IDroot Authenticator",
+    cloudName: "Secure Cloud",
+    intName: "Open Integrations",
+    hubStatus: "Alpha concluída",
+    authStatus: "Disponível",
+    cloudStatus: "Em desenvolvimento",
+    hubSentence: "Verifique sua identidade uma vez e use de novo.",
+    authSentence: "Códigos offline que ficam no seu dispositivo.",
+    cloudSentence: "Armazenamento seguro de arquivos. Ainda em construção.",
+    intSentence: "Conexões com padrões abertos.",
+    titleHome: "IDroot — Com quem você está falando de verdade?",
+    metaHome: "Tecnologia digital para todas as pessoas. Identidade, verificação e um Authenticator para baixar.",
+    h1: "Com quem você está falando de verdade?",
+    lede: "Saiba com quem você fala.",
+    ctaProducts: "Ver os produtos",
+    ctaAuth: "Obter o Authenticator",
+    heroAlt: "Ilustração de uma pessoa, um cartão de identidade digital e uma figura de IA.",
+    statementH: "Tecnologia digital para todas as pessoas.",
+    s1: "A segurança deve ser o padrão.",
+    s2: "A privacidade deve ser o básico.",
+    s3: "O acesso deve ser para todas as pessoas.",
+    titleAuth: "IDroot Authenticator — IDroot",
+    metaAuth: "Códigos de dois fatores offline para Android. Baixe o APK. Ainda não está no Google Play nem no F-Droid.",
+    authLede: "Códigos de dois fatores offline. No seu dispositivo.",
+    download: "Baixar APK",
+    source: "Código no GitHub",
+    soon: "Em breve no Google Play e no F-Droid.",
+    apkBefore: "O download é a versão 3.5.3, a última publicação que inclui um arquivo APK. ",
+    apkLink: "A versão 3.5.4",
+    apkAfter: " está no GitHub e não tem arquivo APK.",
+    does: "O que faz",
+    f1: "Códigos TOTP e HOTP offline",
+    f2: "Cofre criptografado no dispositivo",
+    f3: "Criptografia AES-256-GCM",
+    f4: "Notas seguras",
+    f5: "Importação de cofres do Aegis",
+    shots: "O app",
+    shot1: "IDroot Authenticator no Android, com um cofre vazio e o texto “No entries found”.",
+    shot2: "Ajustes de aparência no IDroot Authenticator, com tema e idioma.",
+    shotCap: "Telas do app.",
+    authFine: "App para Android. Código aberto sob GPL-3. Um fork do Aegis Authenticator, com a própria chave de assinatura. Sem ligação com a Beem Development. Sem conta.",
+    titleHub: "Identity Hub — IDroot",
+    metaHub: "A infraestrutura central de identidade da IDroot. Alpha concluída. Ainda não é um produto público.",
+    hubLede: "A infraestrutura central de identidade da IDroot.",
+    hub1: "Verificação de identidade reutilizável",
+    hub2: "Gestão da identidade digital",
+    hub3: "Credenciais verificadas",
+    hubNote: "O teste alpha está concluído. O Identity Hub ainda não é um produto público.",
+    contactCta: "Contato",
+    titleCloud: "Secure Cloud — IDroot",
+    metaCloud: "Armazenamento seguro na nuvem da IDroot. Em desenvolvimento. Os recursos planejados ainda não estão disponíveis.",
+    cloudLede: "Armazenamento seguro na nuvem. Ainda não está disponível.",
+    cloudIntro: "A IDroot está construindo armazenamento seguro na nuvem. Você ainda não pode usá-lo.",
+    planned: "Planejado",
+    p1: "Criptografia de ponta a ponta",
+    p2: "Criptografia no cliente",
+    p3: "Gestão avançada de chaves",
+    p4: "Armazenamento e compartilhamento seguros de arquivos",
+    cloudNote: "São planos, não funções que você possa usar hoje.",
+    titleInt: "Open Integrations — IDroot",
+    metaInt: "Uma parte secundária da IDroot para padrões abertos, incluindo o AT Protocol.",
+    intLede: "Uma parte secundária para padrões abertos.",
+    int1: "AT Protocol",
+    int2: "Bluesky e outros apps desse protocolo",
+    int3: "Outros padrões abertos",
+    intNote: "Os handles verificados no AT Protocol já existem. Os termos os descrevem. Eles não são o centro da IDroot.",
+    devCta: "O acesso para desenvolvedores ainda não está aberto",
+    dashCta: "Painel de handles",
+  },
+  ja: {
+    skip: "本文へ",
+    menu: "メニュー",
+    close: "閉じる",
+    navLabel: "メインメニュー",
+    langLabel: "言語",
+    navProducts: "製品",
+    navAuth: "Authenticator",
+    about: "概要",
+    aboutLink: "IDroot について",
+    products: "製品",
+    github: "GitHub",
+    contact: "連絡先",
+    legal: "法的情報",
+    legalNotice: "法的通知",
+    privacy: "プライバシーポリシー",
+    terms: "利用規約",
+    status: "ステータス",
+    feedback: "フィードバック",
+    support: "任意の支援",
+    view: "見る",
+    also: "そのほか",
+    all: "すべての製品",
+    hubName: "Identity Hub",
+    authName: "IDroot Authenticator",
+    cloudName: "Secure Cloud",
+    intName: "Open Integrations",
+    hubStatus: "アルファ版は完了",
+    authStatus: "利用できます",
+    cloudStatus: "開発中",
+    hubSentence: "本人確認は一度。その後も使えます。",
+    authSentence: "オフラインのコード。端末の中に残ります。",
+    cloudSentence: "安全なファイル保管。まだ制作中です。",
+    intSentence: "オープンな標準との接続。",
+    titleHome: "IDroot — 本当は、だれと話していますか？",
+    metaHome: "すべての人のためのデジタル技術。アイデンティティ、本人確認、ダウンロードできる Authenticator。",
+    h1: "本当は、だれと話していますか？",
+    lede: "相手がだれかを、知ることができます。",
+    ctaProducts: "製品を見る",
+    ctaAuth: "Authenticator を入手",
+    heroAlt: "人と、デジタルな身分のカードと、AI のイラスト。",
+    statementH: "すべての人のためのデジタル技術。",
+    s1: "セキュリティは標準であるべきです。",
+    s2: "プライバシーはあたりまえであるべきです。",
+    s3: "アクセスはすべての人のためにあるべきです。",
+    titleAuth: "IDroot Authenticator — IDroot",
+    metaAuth: "Android 向けのオフライン二要素コード。APK をダウンロード。Google Play と F-Droid には、まだありません。",
+    authLede: "オフラインの二要素コード。あなたの端末の中です。",
+    download: "APK をダウンロード",
+    source: "GitHub のソース",
+    soon: "Google Play と F-Droid では、これから提供予定です。",
+    apkBefore: "このダウンロードはバージョン 3.5.3 です。APK ファイルがある最新の公開です。",
+    apkLink: "バージョン 3.5.4",
+    apkAfter: " は GitHub にあり、APK ファイルはありません。",
+    does: "できること",
+    f1: "オフラインの TOTP と HOTP コード",
+    f2: "端末の中の暗号化された保管庫",
+    f3: "AES-256-GCM による暗号化",
+    f4: "安全なメモ",
+    f5: "Aegis の保管庫からの読み込み",
+    shots: "アプリ",
+    shot1: "Android の IDroot Authenticator。空の保管庫と “No entries found” の文字。",
+    shot2: "IDroot Authenticator の外観設定。テーマと言語の項目。",
+    shotCap: "アプリの画面です。",
+    authFine: "Android アプリです。GPL-3 のオープンソースです。Aegis Authenticator のフォークで、署名鍵は別です。Beem Development とは関係ありません。アカウントは要りません。",
+    titleHub: "Identity Hub — IDroot",
+    metaHub: "IDroot の中心となるアイデンティティの基盤。アルファ版は完了。まだ公開製品ではありません。",
+    hubLede: "IDroot の中心となるアイデンティティの基盤です。",
+    hub1: "再利用できる本人確認",
+    hub2: "デジタルアイデンティティの管理",
+    hub3: "確認済みの資格情報",
+    hubNote: "アルファテストは完了しています。Identity Hub は、まだ公開された製品ではありません。",
+    contactCta: "連絡する",
+    titleCloud: "Secure Cloud — IDroot",
+    metaCloud: "IDroot の安全なクラウド保管。開発中。予定の機能は、まだ使えません。",
+    cloudLede: "安全なクラウド保管。まだ使えません。",
+    cloudIntro: "IDroot は安全なクラウド保管を作っています。今はまだ使えません。",
+    planned: "予定",
+    p1: "エンドツーエンド暗号化",
+    p2: "クライアント側の暗号化",
+    p3: "高度な鍵の管理",
+    p4: "ファイルの安全な保存と共有",
+    cloudNote: "これは予定です。今日使える機能ではありません。",
+    titleInt: "Open Integrations — IDroot",
+    metaInt: "オープンな標準のための、IDroot の補足です。AT Protocol を含みます。",
+    intLede: "オープンな標準のための補足です。",
+    int1: "AT Protocol",
+    int2: "Bluesky と、そのプロトコル上の他のアプリ",
+    int3: "そのほかのオープンな標準",
+    intNote: "AT Protocol の認証済みハンドルは、すでにあります。利用規約に説明があります。IDroot の中心ではありません。",
+    devCta: "開発者向けのアクセスは、まだ開いていません",
+    dashCta: "ハンドルのダッシュボード",
+  },
+};
+
+const enKeys = Object.keys(copy.en);
+for (const lang of LANGS) {
+  const keys = Object.keys(copy[lang]);
+  const missing = enKeys.filter((key) => !keys.includes(key));
+  const extra = keys.filter((key) => !enKeys.includes(key));
+  if (missing.length || extra.length) {
+    throw new Error(`${lang} keys missing=${missing.join(",")} extra=${extra.join(",")}`);
+  }
+}
+
+function esc(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function t(lang, key) {
+  return esc(copy[lang][key]);
+}
+
+function contactPath(lang) {
+  return lang === "de" ? "/de/hilfe-und-kontakt.html" : `/${lang}/feedback.html`;
+}
+
+function chevron() {
+  return `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
+}
+
+function langSwitcher(lang) {
+  const links = LANGS.map((code) => {
+    const active = code === lang ? ` class="active" aria-current="true"` : "";
+    return `          <a href="/${code}/index.html" hreflang="${code}" lang="${code}"${active}>${NAMES[code]}</a>`;
+  }).join("\n");
+  return `        <div class="lang-switcher">
+          <button class="lang-btn" id="langBtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="langDropdown" aria-label="${t(lang, "langLabel")}">
+            ${lang.toUpperCase()}
+            ${chevron()}
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+${links}
+          </div>
+        </div>`;
+}
+
+function header(lang, page) {
+  const authCurrent = page === "authenticator.html" ? ` aria-current="page"` : "";
+  return `    <a class="skip" href="#main">${t(lang, "skip")}</a>
+    <header class="site-header">
+      <a class="logo" href="/${lang}/index.html">IDroot</a>
+      <nav class="site-nav" id="site-nav" aria-label="${t(lang, "navLabel")}">
+        <a href="/${lang}/index.html#products">${t(lang, "navProducts")}</a>
+        <a href="/${lang}/authenticator.html"${authCurrent}>${t(lang, "navAuth")}</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-open-label="${t(lang, "menu")}" data-close-label="${t(lang, "close")}">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">${t(lang, "menu")}</span>
+      </button>
+${langSwitcher(lang)}
+    </header>`;
+}
+
+function footer(lang) {
+  const ext = (href, label) =>
+    `<a href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  return `    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <h2>${t(lang, "about")}</h2>
+          <ul>
+            <li><a href="/${lang}/index.html#about">${t(lang, "aboutLink")}</a></li>
+            <li><a href="/${lang}/status.html">${t(lang, "status")}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>${t(lang, "products")}</h2>
+          <ul>
+            <li><a href="/${lang}/identity-hub.html">${t(lang, "hubName")}</a></li>
+            <li><a href="/${lang}/authenticator.html">${t(lang, "authName")}</a></li>
+            <li><a href="/${lang}/secure-cloud.html">${t(lang, "cloudName")}</a></li>
+            <li><a href="/${lang}/integrations.html">${t(lang, "intName")}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>${t(lang, "github")}</h2>
+          <ul>
+            <li>${ext(GITHUB, "GitHub")}</li>
+          </ul>
+        </div>
+        <div>
+          <h2>${t(lang, "contact")}</h2>
+          <ul>
+            <li><a href="mailto:contact@idroot.org">contact@idroot.org</a></li>
+            <li><a href="${contactPath(lang)}">${t(lang, "feedback")}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>${t(lang, "legal")}</h2>
+          <ul>
+            <li><a href="/${lang}/legal.html">${t(lang, "legalNotice")}</a></li>
+            <li><a href="/${lang}/privacy-policy.html">${t(lang, "privacy")}</a></li>
+            <li><a href="/${lang}/terms.html">${t(lang, "terms")}</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="support-line">${t(lang, "support")}:
+          ${ext("https://revolut.me/flek90", "Revolut")},
+          ${ext("https://paypal.me/flek90", "PayPal")},
+          ${ext("https://ko-fi.com/L4L1SWCRA", "Ko-fi")},
+          ${ext("https://github.com/sponsors/arcanis2k3", "GitHub Sponsors")}
+        </p>
+        <div class="footer-base">
+          <p>© 2026 Sebastian Fleckenstein</p>
+          <a class="cf-badge" href="https://www.cloudflare.com/" target="_blank" rel="noopener noreferrer">
+            <img src="/BDES-5287_ProtectedByCloudflareBadge_web_badges_5.png" alt="Protected by Cloudflare" width="140" height="36" />
+          </a>
+        </div>
+      </div>
+    </footer>`;
+}
+
+function hreflang(file) {
+  const links = LANGS.map(
+    (lang) =>
+      `    <link rel="alternate" hreflang="${lang}" href="https://idroot.org/${lang}/${file}" />`,
+  );
+  links.push(
+    `    <link rel="alternate" hreflang="x-default" href="https://idroot.org/en/${file}" />`,
+  );
+  return links.join("\n");
+}
+
+function shell(lang, file, title, description, body) {
+  return `<!doctype html>
+<html lang="${lang}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>${title}</title>
+    <meta name="description" content="${description}" />
+    <meta name="theme-color" content="#f7f4ee" />
+${hreflang(file)}
+    <link rel="canonical" href="https://idroot.org/${lang}/${file}" />
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+  </head>
+  <body>
+${header(lang, file)}
+    <main id="main">
+${body}
+    </main>
+${footer(lang)}
+    <script src="/chat/widget.js" defer></script>
+    <script src="/site.js" defer></script>
+    <script src="/shared.js" defer></script>
+  </body>
+</html>
+`;
+}
+
+function home(lang) {
+  return `      <div class="wrap hero">
+        <div class="hero-copy">
+          <p class="eyebrow">IDroot</p>
+          <h1>${lang === "ja" ? "本当は、<br />だれと話していますか？" : t(lang, "h1")}</h1>
+          <p class="lede">${t(lang, "lede")}</p>
+          <div class="hero-actions">
+            <a class="btn" href="#products">${t(lang, "ctaProducts")}</a>
+            <a class="btn btn-quiet" href="/${lang}/authenticator.html">${t(lang, "ctaAuth")}</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="/illustrations/hero.svg" alt="${t(lang, "heroAlt")}" width="760" height="540" fetchpriority="high" />
+        </div>
+      </div>
+      <section class="wrap products" id="products">
+        <div id="how-it-works"></div>
+        <div id="why"></div>
+        <h2 class="section-title">${t(lang, "products")}</h2>
+        <div class="product-grid">
+          <a class="product-card" id="identity-hub" href="/${lang}/identity-hub.html">
+            <img class="illu tile-hub" src="/illustrations/hub.svg" alt="" width="320" height="220" />
+            <span class="status status-alpha">${t(lang, "hubStatus")}</span>
+            <h3>${t(lang, "hubName")}</h3>
+            <p class="sentence">${t(lang, "hubSentence")}</p>
+            <span class="more">${t(lang, "view")}</span>
+          </a>
+          <a class="product-card" href="/${lang}/authenticator.html">
+            <img class="illu tile-auth" src="/illustrations/authenticator.svg" alt="" width="320" height="220" />
+            <span class="status status-ok">${t(lang, "authStatus")}</span>
+            <h3>${t(lang, "authName")}</h3>
+            <p class="sentence">${t(lang, "authSentence")}</p>
+            <span class="more">${t(lang, "view")}</span>
+          </a>
+          <a class="product-card" href="/${lang}/secure-cloud.html">
+            <img class="illu tile-cloud" src="/illustrations/cloud.svg" alt="" width="320" height="220" />
+            <span class="status status-plan">${t(lang, "cloudStatus")}</span>
+            <h3>${t(lang, "cloudName")}</h3>
+            <p class="sentence">${t(lang, "cloudSentence")}</p>
+            <span class="more">${t(lang, "view")}</span>
+          </a>
+        </div>
+        <a class="side-card" href="/${lang}/integrations.html">
+          <img class="illu" src="/illustrations/integrations.svg" alt="" width="320" height="140" />
+          <div>
+            <p class="kicker">${t(lang, "also")}</p>
+            <h3>${t(lang, "intName")}</h3>
+            <p class="sentence">${t(lang, "intSentence")}</p>
+            <span class="more">${t(lang, "view")}</span>
+          </div>
+        </a>
+      </section>
+      <section class="wrap statement" id="about">
+        <h2>${t(lang, "statementH")}</h2>
+        <p>${t(lang, "s1")}</p>
+        <p>${t(lang, "s2")}</p>
+        <p>${t(lang, "s3")}</p>
+      </section>`;
+}
+
+function authenticator(lang) {
+  return `      <article class="wrap page">
+        <a class="back" href="/${lang}/index.html#products">${t(lang, "all")}</a>
+        <div class="product-hero">
+          <div>
+            <span class="status status-ok">${t(lang, "authStatus")}</span>
+            <h1>${t(lang, "authName")}</h1>
+            <p class="lede">${t(lang, "authLede")}</p>
+            <div class="hero-actions">
+              <a class="btn" href="${APK}">${t(lang, "download")}</a>
+              <a class="btn btn-quiet" href="${REPO}" target="_blank" rel="noopener noreferrer">${t(lang, "source")}</a>
+            </div>
+            <p class="soon">${t(lang, "soon")}</p>
+            <p class="note">${t(lang, "apkBefore")}<a href="${REL_354}" target="_blank" rel="noopener noreferrer">${t(lang, "apkLink")}</a>${t(lang, "apkAfter")}</p>
+          </div>
+          <img class="illu tile-auth" src="/illustrations/authenticator.svg" alt="" width="320" height="220" />
+        </div>
+        <section class="block">
+          <h2>${t(lang, "does")}</h2>
+          <ul class="feature-list">
+            <li>${t(lang, "f1")}</li>
+            <li>${t(lang, "f2")}</li>
+            <li>${t(lang, "f3")}</li>
+            <li>${t(lang, "f4")}</li>
+            <li>${t(lang, "f5")}</li>
+          </ul>
+        </section>
+        <section class="block">
+          <h2>${t(lang, "shots")}</h2>
+          <div class="shots">
+            <figure>
+              <img src="/images/authenticator/vault.jpg" alt="${t(lang, "shot1")}" width="720" height="1600" />
+            </figure>
+            <figure>
+              <img src="/images/authenticator/appearance.jpg" alt="${t(lang, "shot2")}" width="720" height="1600" />
+            </figure>
+          </div>
+          <p class="note">${t(lang, "shotCap")}</p>
+        </section>
+        <p class="fine">${t(lang, "authFine")}</p>
+      </article>`;
+}
+
+function hub(lang) {
+  return `      <article class="wrap page">
+        <a class="back" href="/${lang}/index.html#products">${t(lang, "all")}</a>
+        <div class="product-hero">
+          <div>
+            <span class="status status-alpha">${t(lang, "hubStatus")}</span>
+            <h1>${t(lang, "hubName")}</h1>
+            <p class="lede">${t(lang, "hubLede")}</p>
+            <ul class="plain-list">
+              <li>${t(lang, "hub1")}</li>
+              <li>${t(lang, "hub2")}</li>
+              <li>${t(lang, "hub3")}</li>
+            </ul>
+            <p class="note">${t(lang, "hubNote")}</p>
+            <div class="hero-actions">
+              <a class="btn btn-quiet" href="${contactPath(lang)}">${t(lang, "contactCta")}</a>
+              <a class="btn btn-quiet" href="/${lang}/status.html">${t(lang, "status")}</a>
+            </div>
+          </div>
+          <img class="illu tile-hub" src="/illustrations/hub.svg" alt="" width="320" height="220" />
+        </div>
+      </article>`;
+}
+
+function cloud(lang) {
+  return `      <article class="wrap page">
+        <a class="back" href="/${lang}/index.html#products">${t(lang, "all")}</a>
+        <div class="product-hero">
+          <div>
+            <span class="status status-plan">${t(lang, "cloudStatus")}</span>
+            <h1>${t(lang, "cloudName")}</h1>
+            <p class="lede">${t(lang, "cloudLede")}</p>
+            <p class="note">${t(lang, "cloudIntro")}</p>
+            <h2 class="planned-label"><span class="status status-plan">${t(lang, "planned")}</span></h2>
+            <ul class="plain-list">
+              <li>${t(lang, "p1")}</li>
+              <li>${t(lang, "p2")}</li>
+              <li>${t(lang, "p3")}</li>
+              <li>${t(lang, "p4")}</li>
+            </ul>
+            <p class="note">${t(lang, "cloudNote")}</p>
+          </div>
+          <img class="illu tile-cloud" src="/illustrations/cloud.svg" alt="" width="320" height="220" />
+        </div>
+      </article>`;
+}
+
+function integrations(lang) {
+  return `      <article class="wrap page">
+        <a class="back" href="/${lang}/index.html#products">${t(lang, "all")}</a>
+        <div class="product-hero">
+          <div>
+            <p class="kicker">${t(lang, "also")}</p>
+            <h1>${t(lang, "intName")}</h1>
+            <p class="lede">${t(lang, "intLede")}</p>
+            <ul class="plain-list">
+              <li>${t(lang, "int1")}</li>
+              <li>${t(lang, "int2")}</li>
+              <li>${t(lang, "int3")}</li>
+            </ul>
+            <p class="note">${t(lang, "intNote")}</p>
+            <ul class="plain-list">
+              <li><a href="/${lang}/terms.html">${t(lang, "terms")}</a></li>
+              <li><a href="/${lang}/status.html">${t(lang, "status")}</a></li>
+              <li><a href="/${lang}/developers.html">${t(lang, "devCta")}</a></li>
+              <li><a href="${DASHBOARD}" target="_blank" rel="noopener noreferrer">${t(lang, "dashCta")}</a></li>
+            </ul>
+          </div>
+          <img class="illu" src="/illustrations/integrations.svg" alt="" width="320" height="140" />
+        </div>
+      </article>`;
+}
+
+const pages = [
+  ["index.html", "titleHome", "metaHome", home],
+  ["authenticator.html", "titleAuth", "metaAuth", authenticator],
+  ["identity-hub.html", "titleHub", "metaHub", hub],
+  ["secure-cloud.html", "titleCloud", "metaCloud", cloud],
+  ["integrations.html", "titleInt", "metaInt", integrations],
+];
+
+for (const lang of LANGS) {
+  for (const [file, titleKey, metaKey, render] of pages) {
+    const html = `<!-- Generated by scripts/render-site.mjs. Edit that file, then re-run it. -->\n${shell(lang, file, t(lang, titleKey), t(lang, metaKey), render(lang))}`;
+    writeFileSync(join(root, lang, file), html);
+  }
+}
+
+function sitemapBlock() {
+  const files = pages.map(([file]) => file).filter((file) => file !== "index.html");
+  const urls = [];
+  for (const file of files) {
+    for (const lang of LANGS) {
+      const alternates = LANGS.map(
+        (code) =>
+          `    <xhtml:link rel="alternate" hreflang="${code}" href="https://idroot.org/${code}/${file}"/>`,
+      ).join("\n");
+      urls.push(`  <url>
+    <loc>https://idroot.org/${lang}/${file}</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/en/${file}"/>
+${alternates}
+  </url>`);
+    }
+  }
+  return `  <!-- site-products:start -->\n${urls.join("\n")}\n  <!-- site-products:end -->`;
+}
+
+const sitemapPath = join(root, "sitemap.xml");
+let sitemap = readFileSync(sitemapPath, "utf8");
+const block = sitemapBlock();
+if (sitemap.includes("<!-- site-products:start -->")) {
+  sitemap = sitemap.replace(/  <!-- site-products:start -->[\s\S]*?<!-- site-products:end -->/, block);
+} else {
+  sitemap = sitemap.replace("</urlset>", `${block}\n</urlset>`);
+}
+writeFileSync(sitemapPath, sitemap);
+
+console.log(`Wrote ${LANGS.length * pages.length} pages`);
