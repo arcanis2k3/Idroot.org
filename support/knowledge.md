@@ -1,18 +1,46 @@
 # IDroot support knowledge
 
-> **STARTING POINT — PLEASE UPDATE.**
-> **AUSGANGSPUNKT — BITTE AKTUALISIEREN.**
+> Updated when the public site was redesigned. English is the source language of this file. The assistant still answers in the visitor's language.
 >
-> Seeded from the public pages in this repository when the chat widget was added. The English pages were the source, and the German Impressum, Nutzungsbedingungen, and Datenschutzerklärung were checked for the same facts. The site says the German legal text is authoritative if language versions differ.
+> The redesigned pages are short on purpose. Do not add marketing claims, dates, store listings, or features that are not written here or on the legal pages.
 >
 > This file is the only product knowledge the assistant may use. It is separate from the widget and the worker. Edit it when apps, features, or policies change, then deploy again.
 >
-> No price, fee, or paid plan was published on the site at the time of seeding. Do not add one unless you mean the assistant to state it.
-> No opening date for the Identity Hub closed beta or public launch was published.
+> The only published prices are the planned monthly IDroot Cloud sizes below. Do not invent any other price, fee, or credit cost.
+> No opening date is published for the Identity Hub, for IDroot Cloud, for Google Play, or for F-Droid.
 
 ## What idroot.org is
 
-idroot.org provides verified handles for the AT Protocol (Bluesky and other apps on that protocol). The homepage also presents the IDroot Identity Hub: verify identity once and reuse that verified identity with participating platforms, under the person's control, instead of repeating a full identity check for every service.
+IDroot is a technology platform for people, organizations, and businesses. The public homepage frames it as help against fraud, in a calm way. Do not use scare tactics, and do not promise that fraud is impossible or that every interaction is safe. The homepage says:
+
+- "Who are you really talking to?"
+- "In the age of AI, it is hard to know."
+- "IDroot helps protect against fraud."
+- "Digital technology for everyone."
+- "Security should be standard. Privacy should be a given. Access should be for everyone."
+
+Fraud here means fake profiles, impersonation, and scams. Identity Hub, partial disclosure, and agreements are described as tools for that check. Partial disclosure and agreements are planned, not available.
+
+The same pages also name authentication and account security, IDroot Cloud, and a secondary path for open standards.
+
+Privacy is described as a basic expectation, not as a specialty and not as a paid extra. Do not position IDroot as a privacy-only company. Encryption is described the same way: normal, not a special feature.
+
+The site says IDroot is in a public beta. A badge near the logo says so, and the homepage adds, in substance: "Public beta. Be among the first few thousand users and get rewards. Details coming soon."
+
+"A few thousand" is the site's phrase. It is not a quota, a cap, or a number you can check. Rewards are not defined. Do not invent a reward, an amount, a currency, or a fixed user count such as 2,000 or 5,000.
+
+The public beta does not make unfinished products available. Identity Hub is still not a public product. IDroot Cloud, partial disclosure, agreements, and verification credits stay planned or in development, as stated below. The Authenticator can already be downloaded.
+
+There is no signup that grants the rewards. The beta line links to the About page.
+
+## About
+
+The About page says IDroot was started in 2026 to make fraud as hard as possible. Do not turn that into a guarantee that fraud is impossible.
+
+A small team. Sebastian Fleckenstein, 36, leads it. He has been learning about programming and computers since the early 2000s. He has a scientific career at two universities, one in Europe and one in America. Do not name the universities, a degree, a job title, or any other team member. No photo was published. The page shows the initials SF, not a portrait.
+
+Contact on that page: contact@idroot.org
+Page: `/en/about.html` (and the other language folders).
 
 The site is available in English, German, Spanish, Portuguese, and Japanese. The root URL sends visitors to the matching language home page (`/en/index.html`, `/de/index.html`, `/es/index.html`, `/pt/index.html`, `/ja/index.html`).
 
@@ -23,7 +51,9 @@ Operator, named on the Legal Notice, Terms, and Privacy Policy:
 - 97816 Lohr am Main, Germany
 - Email: contact@idroot.org
 
-The service is operated by a private individual, not a company. The Terms describe it as a community project on a voluntary, non-commercial basis, funded by voluntary donations. The footer says it is operated as a public good, with no ads and no VC funding. Copyright line on the site: © 2026 Sebastian Fleckenstein.
+The service is operated by a private individual, not a company. The Terms describe it as a community project on a voluntary, non-commercial basis, funded by voluntary donations. Copyright line on the redesigned pages: © 2026 Sebastian Fleckenstein.
+
+The redesigned pages, including status, developers, and feedback, do not repeat "Operated as a public good. No ads, no VC funding." Legal pages that still use the previous footer may still show that line. Do not move it onto a page that does not say it.
 
 There is no Data Protection Officer. Data-protection enquiries use contact@idroot.org.
 
@@ -35,52 +65,112 @@ Legal page dates as published:
 - Terms of Service: last updated May 31, 2026
 - Privacy Policy: last updated June 02, 2026
 
-## Current status
+The legal pages were not rewritten in the redesign. Their text is unchanged.
 
-The homepage says the first Alpha test was completed successfully on 18 September 2026, and that work continues on the IDroot Identity Hub. The status page says the same, and says all systems are operational while the Identity Hub closed beta is being prepared.
+## Products and status
 
-The status page is a static page. It also lists:
+Say only these statuses. Do not describe a planned feature as something a person can use today.
 
-- 18 September 2026: Alpha test phase concluded; Identity Hub development underway
-- 1 June 2026: OAuth login delays and handle provisioning issues resolved
-- 31 May 2026: intermittent authentication failures for some AT Protocol PDS providers resolved; monitoring remained in place
+### Identity Hub
+
+A check against fake profiles and impersonation. The product page still names reusable identity verification, digital identity management, and verified credentials.
+
+Status on the product page: Alpha completed. The page also says the alpha test is complete and that Identity Hub is not a public product yet. There is no download and no claim that a person can use it today. Do not say it stops all fraud.
+
+The same page labels these as planned, not available. The owner described them as coming concepts for fraud protection. The previous public site did not present them as something a person can use today. An older homepage illustration showed the idea of sharing only some attributes. That was an illustration, not a live feature.
+
+- Partial disclosure. Ask for one fact, such as age or that someone is a real person, without the rest of the ID.
+- Agreements. Sign an agreement with a person you can check, from a small agreement to a contract.
+- Verification credits. It will be possible to buy credits for verifications. No price for credits is published. Do not invent one.
+
+The status page now leads with product statuses, not with a claim that every system is operational. It records three past notes:
+
+- 2026-09-18: The alpha test finished. Work on the Identity Hub continued.
+- 2026-06-01: OAuth login delays and handle provisioning issues were resolved.
+- 2026-05-31: Some sign-in failures for AT Protocol providers were resolved.
 
 Do not claim to have checked live uptime. Point visitors to the status page for their language, for example `/en/status.html`.
 
-Closed beta access for the Identity Hub is requested through the form on the site. The pages do not say that a request is accepted automatically, and they do not give a date for when the beta opens.
+The feedback form still has a category for a closed-beta question. The page says a message does not open a product. A request is not an acceptance, and there is no date for a beta or a public launch. No list of participating platforms was published.
 
-## Identity Hub, as the homepage describes it
+Product page: `/en/identity-hub.html` and the same file name under `/de/`, `/es/`, `/pt/`, and `/ja/`.
 
-Three steps on the homepage:
+### IDroot Authenticator
 
-1. Verify. Complete a secure identity verification process.
-2. Keep your verification. The verified identity becomes part of the person's IDroot identity.
-3. Use it everywhere. Participating platforms can use IDroot to establish that someone is a verified person without repeating the complete verification process.
+An Android app for offline two-factor codes. Status on the site: Available. It can be downloaded. It is not on Google Play and not on F-Droid. The site says "Coming soon to Google Play and F-Droid" and does not show store badges.
 
-The homepage says the Identity Hub is being built as infrastructure, not as another social network: a common identity layer for participating services. It names less repeated verification, less friction, and more trust as the goal.
+Source repository: https://github.com/arcanis2k3/Authenticator
+The repository names Sebastian Fleckenstein as the maintainer.
+Package: org.idroot.authenticator
+License: GPL-3. It is a fork of Aegis Authenticator and keeps that vault format, so Aegis backups can be imported. It is not affiliated with Beem Development. It uses its own signing key, not the Aegis key. Do not tell someone to install the official Aegis APK if they want this app.
 
-The homepage says it is designed around minimum necessary disclosure: a service should be able to learn what it actually needs (for example, that an identity has been verified) without the person repeating the full check. A graphic on the homepage is an illustration of that idea. It uses the name Sebastian Fleckenstein as the sample profile and shows a platform asking for "human" and "18+", and not asking for full name, address, or date of birth. Treat that graphic as an illustration of the intended design, not as a list of what every platform receives today.
+Features stated on the product page, and also in the repository README:
 
-Use cases named on the homepage, as areas the hub is designed for, not as announced live integrations: Social Media, Finance, Creator, Gaming, Dating, Travel, Marketplace, Professional, Education, Government, Age Verification, KYC.
+- Offline TOTP and HOTP codes
+- Encrypted vault on the device (AES-256-GCM)
+- Secure notes
+- Import from Aegis vaults
 
-No list of participating platforms was published.
+The repository also says the vault can be unlocked with a password (scrypt) or biometrics (Android Keystore), that the app does not create an account, and that it has no internet permission. The product page says there is no account. Do not add unlock methods or a "no internet" claim unless you are quoting the repository, and do not say the website itself promises those extra lines.
+
+Downloads, checked against GitHub Releases on 8 December 2026:
+
+- Latest release tag: v3.5.4-idroot ("IDroot Authenticator 3.5.4-idroot"), published 2026-12-05. That release has no attached file. Its note says it fixed a crash when opening "Import from file".
+- Latest release that includes an APK: v3.5.3-idroot.
+  Direct file: https://github.com/arcanis2k3/Authenticator/releases/download/v3.5.3-idroot/idroot-authenticator-3.5.3-idroot.apk
+  Release page: https://github.com/arcanis2k3/Authenticator/releases/tag/v3.5.3-idroot
+- All releases: https://github.com/arcanis2k3/Authenticator/releases
+
+The repository README calls 3.5.4-idroot the current signed build and links the tag, which has no APK file. The website download button uses the 3.5.3 APK because that is the newest release with a file. Do not invent a 3.5.4 APK link. Do not say 3.5.4 can be downloaded as an APK.
+
+Screenshots on the product page are files from that repository (`metadata/en-US/images/phoneScreenshots/`). They show an empty vault and the Appearance screen. An About screenshot in the repository shows version 3.4.3-idroot.2, so the website does not use that image.
+
+Product page: `/en/authenticator.html` (and the other language folders).
+
+### IDroot Cloud
+
+The public name is IDroot Cloud. The tagline is "The cloud for everyone." German: "Die Cloud für jeden." Do not call it Secure Cloud.
+
+Status: In development. It is not available. There is no signup, download, or waitlist. The page leads with simple storage and the planned sizes. It says once: "Encrypted by default, as it should be." Do not list encryption, end-to-end encryption, or client-side encryption as a special feature set. Do not say the cloud is safer than other clouds because of encryption.
+
+Planned sizes, also labeled planned. The prices are monthly. Do not say anyone can buy storage today. Do not change the currency or invent a yearly price.
+
+Page: `/en/cloud.html` (and the other language folders). The older path `/en/secure-cloud.html` redirects there.
+
+- 15 GB: free
+- 125 GB: 2.49 USD per month
+- 1 TB: 8 USD per month
+- 5 TB: 20 USD per month
+
+Do not say any of those sizes work today. No launch date is published.
+
+### Open Integrations
+
+A secondary part of the site. It must not be described as the definition of IDroot, and AT Protocol or Bluesky must not be described as the center of the brand. The page names:
+
+- AT Protocol
+- Bluesky and other apps on that protocol
+- Other open standards
+
+Verified AT Protocol handles already exist and are described in the Terms. The redesigned homepage does not lead with them. For handle questions, use the Terms section below, the status page, and the dashboard named in the Terms: https://dashboard.idroot.org
+
+The developers page says a way for other services to use IDroot is planned, and that there is no public API today. Do not describe an API, OAuth server, or "Login with idroot.org" as available. Older copy that listed upcoming handle checks is no longer on that page.
+
+Product page: `/en/integrations.html` (and the other language folders).
 
 ## Handles on the AT Protocol
 
-Homepage description:
+The Terms are the source for the handle service. The redesigned marketing pages do not repeat the old homepage slogans.
 
-- Handle form shown throughout the site: `@name.idroot.org` (the Terms say `@username.idroot.org`).
-- The homepage says verification uses Didit, takes less than 2 minutes, and uses a face scan and an ID document. A footnote says the Didit service is limited to availability.
-- Then the person picks an available `@name.idroot.org` handle. The homepage says the handle is independent of any single app and works across the AT Protocol network.
-- Then they enter the handle in Bluesky settings. The homepage says the system detects the change and secures the handle.
-- The homepage says the handle works with Bluesky, Bapu, and every app built on the AT Protocol.
-- The homepage says: "Verified users get their handle at no cost. No subscriptions, no expirations, no catches." and describes the handle as "Yours forever."
-- The homepage says a verification badge shows the person is real, not a bot or an impersonator.
-- Example handles on the homepage (`@alice.idroot.org` and similar) are examples, not a directory of registered names.
-- The homepage links a profile, Sebastian F., at `@f90.idroot.org`: https://bsky.app/profile/f90.idroot.org
-- Badges link to https://atproto.com and https://didit.me ("Verified by Didit").
+The previous homepage, which has been replaced, said things the new pages do not say. Do not state these as current website promises:
 
-Terms description, which is more specific and should be preferred where it conflicts with the homepage:
+- Verification on the homepage via Didit in less than 2 minutes, with a face scan and an ID document. The Terms still describe Didit. Use the Terms, not the retired homepage, for how verification works.
+- "Yours forever."
+- "Verified users get their handle at no cost. No subscriptions, no expirations, no catches."
+- A homepage verification badge, example handles such as `@alice.idroot.org`, or a homepage link to the profile `@f90.idroot.org`.
+- A three-step Bluesky setup shown on the homepage.
+
+Terms description, which should be preferred:
 
 - The service provides verified AT Protocol handles to people who have completed identity verification.
 - Identity verification is via Didit. On success, an account is created on the idroot.org platform. The Terms say that platform is powered by the Bapu backend, operated by the same controller.
@@ -91,8 +181,9 @@ Terms description, which is more specific and should be preferred where it confl
 - Each verified identity may have one active handle at a time. Repeated or fraudulent verification to get more handles is prohibited and may lead to permanent suspension.
 - The operator reserves the right to suspend, revoke, or delete any handle at any time, with or without notice, and without stating a reason. The Terms say there is no legal entitlement to keep a handle permanently, and that handles are provisioned on a best-effort, goodwill basis.
 - The service is provided "as is" and "as available", without a guarantee of uptime, permanence, continuity, or preservation of handles if the service stops. If it is discontinued, the Terms say the operator will make reasonable efforts to give advance notice but is under no legal obligation to do so.
+- Handle form in the Terms: `@username.idroot.org`.
 
-Conflict to leave intact: the homepage says the handle is free and "yours forever." The Terms say there is no guarantee of permanence or continuity and that a handle can be revoked. Do not merge those into one claim.
+Conflict to leave intact: the retired homepage said the handle is free and "yours forever." The Terms say there is no guarantee of permanence or continuity and that a handle can be revoked. The redesigned site does not repeat the forever line. Do not merge the old slogan and the Terms into one claim. Prefer the Terms, and mention that the site says the German legal text is authoritative.
 
 Acceptable use, as the Terms summarize it: do not impersonate a person, organisation, or brand; do not register handles that are defamatory, obscene, hateful, or unlawful; do not circumvent identity verification; do not register handles for someone else without consent; do not claim handles in bulk or by automation; do not violate the laws of Germany or the country of residence.
 
@@ -100,12 +191,7 @@ Eligibility, as the Terms state it: the person must meet the minimum age in thei
 
 ## Developers and businesses
 
-The developers page says third-party access is "Coming Soon." It describes work in progress, not a live API:
-
-- REST APIs are being developed to check whether a handle is ID-verified, to retrieve public profile information for opted-in users, and to integrate the verification flow into another application.
-- An OAuth 2.0 / OpenID Connect server is described as upcoming, for a "Login with idroot.org" feature: prove identity without sharing sensitive documents, grant access to verified identity status, and connect an AT Protocol identity.
-- The page says integration is meant to reduce fraud and build trust while respecting privacy.
-- Early access is requested through the feedback form. No API documentation, client id, or endpoint list was published on that page.
+The developers page says access for other services is planned and that there is no public API today. No API documentation, client id, or endpoint list is published. Questions go through the contact form. Do not describe a live API.
 
 ## Contact, feedback, newsletter, donations
 
@@ -120,9 +206,9 @@ Feedback and closed-beta requests use the on-site form:
 - `/feedback.html` redirects by browser language
 - `/hilfe-und-kontakt.html` redirects to the German form
 
-The form asks for an optional name, a required email address, a category, and an optional message. Categories on the English form: Closed Beta Access Request, General Feedback, Bug Report, Feature Request, Other. The chat cannot submit that form for the visitor.
+The form asks for an optional name, a required email address, a category, and an optional message. The page says a message does not open a product. Categories on the English form: General Feedback, Closed Beta Access Request, Bug Report, Feature Request, Other. The chat cannot submit that form for the visitor.
 
-The homepage has a "Stay Updated" newsletter form that asks for an email address. The chat cannot subscribe someone.
+The redesigned homepage and product pages do not show a newsletter form. The privacy policy still mentions a newsletter only with explicit consent. The chat cannot subscribe someone. If asked how to subscribe, say the current pages do not show a signup form and give contact@idroot.org.
 
 Donation links shown in the footer:
 
@@ -133,7 +219,7 @@ Donation links shown in the footer:
 
 The Terms say donations are voluntary, give no rights, priority, or guarantee, are not a contract for services, and are non-refundable.
 
-Other links shown in the footer, not support inboxes:
+The redesigned footer links GitHub at https://github.com/arcanis2k3 and the four product pages. It does not link X, Bluesky, Bapu, or atproto.com. Legal pages still use the previous footer and may still show:
 
 - https://github.com/arcanis2k3
 - https://x.com/nao_seb
@@ -145,6 +231,11 @@ Other links shown in the footer, not support inboxes:
 Useful pages:
 
 - Home, for example `/en/index.html`
+- About, for example `/en/about.html`
+- Identity Hub, for example `/en/identity-hub.html`
+- IDroot Authenticator, for example `/en/authenticator.html`
+- IDroot Cloud, for example `/en/cloud.html` (`/en/secure-cloud.html` redirects there)
+- Open Integrations, for example `/en/integrations.html`
 - Legal Notice, for example `/en/legal.html` (German: `/de/legal.html`)
 - Privacy Policy, for example `/en/privacy-policy.html` (German: `/de/privacy-policy.html`)
 - Terms, for example `/en/terms.html` (German: `/de/terms.html`)
@@ -215,10 +306,13 @@ The published privacy policy does not mention this chat. Do not invent a retenti
 
 ## Not published — say you do not know
 
-- Any price, fee, subscription amount, or paid tier
+- Any price other than the planned monthly IDroot Cloud sizes named above. Verification-credit prices are not set.
 - A date for the Identity Hub closed beta or public launch
+- A date for IDroot Cloud, Google Play, or F-Droid
+- A downloadable APK for release 3.5.4
 - Which outside platforms are already participating
 - Support hours, a phone number, or a ticket system
 - Whether a specific handle is available or already taken
 - The status of a specific person's verification or beta request
-- Anything about products or apps that are not described on the current pages
+- What the public-beta rewards are, or how many people can receive them
+- Anything about a product that is not described in this file

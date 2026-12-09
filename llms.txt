@@ -1,6 +1,15 @@
-# idroot.org - Public Digital Identity for AT Protocol
+# idroot.org — Digital technology for everyone
 
-idroot.org provides verified handles for the AT Protocol (Bluesky and other apps) using government-issued ID verification via Didit.
+IDroot helps protect against fraud. The site says IDroot is in a public beta. Rewards for early users are mentioned, and the details are not published yet. Privacy is a basic expectation, not a separate product.
+
+Current public portfolio:
+
+- Identity Hub — alpha completed, not a public product yet
+- IDroot Authenticator — available as an Android APK, not on Google Play or F-Droid yet: https://github.com/arcanis2k3/Authenticator
+- IDroot Cloud — "The cloud for everyone." In development. Planned monthly sizes: 15 GB free, 125 GB for 2.49 USD, 1 TB for 8 USD, 5 TB for 20 USD. Not available yet. Encrypted by default.
+- Open Integrations — a secondary path, including AT Protocol handles described in the Terms
+
+Verified AT Protocol handles remain part of the service. The Terms and Privacy Policy describe them. They are not the center of the homepage.
 
 ## Support for multiple languages:
 - English (EN)
@@ -11,6 +20,10 @@ idroot.org provides verified handles for the AT Protocol (Bluesky and other apps
 
 ## Key links:
 - [Index](https://idroot.org/en/index.html)
+- [Identity Hub](https://idroot.org/en/identity-hub.html)
+- [IDroot Authenticator](https://idroot.org/en/authenticator.html)
+- [IDroot Cloud](https://idroot.org/en/cloud.html)
+- [Open Integrations](https://idroot.org/en/integrations.html)
 - [Legal Notice](https://idroot.org/en/legal.html)
 - [Privacy Policy](https://idroot.org/en/privacy-policy.html)
 - [Terms of Service](https://idroot.org/en/terms.html)

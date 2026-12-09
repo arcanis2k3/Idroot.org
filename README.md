@@ -20,6 +20,16 @@ Nur diese drei Dateien pflegen, wenn sich Angebot oder Ton ändern. Widget und W
 
 `support/knowledge.md` ist absichtlich auf Englisch, weil die Seiten so ausgewertet wurden. Der Assistent antwortet trotzdem in der Sprache der Besucherin oder des Besuchers. Die Datei kann später auf Deutsch umgeschrieben werden. Nach jeder Änderung neu deployen, damit der Worker die neue Fassung liest.
 
+### Öffentliche Seiten
+
+Startseite und Produktseiten liegen je Sprache unter `/en/`, `/de/`, `/es/`, `/pt/` und `/ja/`. Die Texte stehen in `scripts/render-site.mjs`. Nach einer Textänderung:
+
+```bash
+node scripts/render-site.mjs
+```
+
+Die erzeugten HTML-Dateien gehören ins Git. Der Worker hat keinen Build-Schritt. Impressum, Nutzungsbedingungen und Datenschutzerklärung nicht über dieses Skript ändern.
+
 ### `XAI_API_KEY` in Cloudflare setzen
 
 1. [console.x.ai](https://console.x.ai/) öffnen und einen API-Schlüssel anlegen.
