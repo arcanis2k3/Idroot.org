@@ -1,6 +1,6 @@
 # idroot.org — Digital technology for everyone
 
-IDroot builds digital identity, verification, account security, and secure cloud tools for people, organizations, and businesses. Privacy is a basic expectation, not a separate product.
+IDroot helps protect against fraud. The site says IDroot is in a public beta. Rewards for early users are mentioned, and the details are not published yet. Privacy is a basic expectation, not a separate product.
 
 Current public portfolio:
 

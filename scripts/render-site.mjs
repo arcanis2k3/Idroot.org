@@ -73,6 +73,16 @@ const copy = {
     h1: "Who are you really talking to?",
     lede: "In the age of AI, it is hard to know.",
     heroHelp: "IDroot helps protect against fraud.",
+    betaBadge: "Public beta",
+    betaLine: "Public beta. Be among the first few thousand users and get rewards.",
+    betaSoon: "Details coming soon.",
+    navAbout: "About",
+    titleAbout: "About IDroot",
+    metaAbout: "IDroot started in 2026 to make fraud as hard as possible. A small team led by Sebastian Fleckenstein.",
+    aboutLede: "We started IDroot in 2026 to make fraud as hard as possible.",
+    aboutTeam: "A small team.",
+    aboutLead: "Sebastian Fleckenstein, 36, leads it.",
+    aboutBio: "He has been learning about programming and computers since the early 2000s. He has a scientific career at two universities, one in Europe and one in America.",
     ctaProducts: "See the products",
     ctaAuth: "Get the Authenticator",
     heroAlt: "Illustration of a person, a digital identity card, and an AI figure.",
@@ -209,6 +219,16 @@ const copy = {
     h1: "Mit wem sprichst du wirklich?",
     lede: "Im Zeitalter von KI ist das schwer zu wissen.",
     heroHelp: "IDroot hilft gegen Betrug.",
+    betaBadge: "Öffentliche Beta",
+    betaLine: "Öffentliche Beta. Sei unter den ersten paar Tausend und erhalte Belohnungen.",
+    betaSoon: "Details folgen.",
+    navAbout: "Über uns",
+    titleAbout: "Über IDroot",
+    metaAbout: "IDroot startete 2026, um Betrug so schwer wie möglich zu machen. Ein kleines Team, geleitet von Sebastian Fleckenstein.",
+    aboutLede: "Wir haben IDroot 2026 gestartet, um Betrug so schwer wie möglich zu machen.",
+    aboutTeam: "Ein kleines Team.",
+    aboutLead: "Sebastian Fleckenstein, 36, leitet es.",
+    aboutBio: "Er lernt seit den frühen 2000er-Jahren über Programmierung und Computer. Er hat eine wissenschaftliche Laufbahn an zwei Universitäten, einer in Europa und einer in Amerika.",
     ctaProducts: "Produkte ansehen",
     ctaAuth: "Authenticator holen",
     heroAlt: "Illustration einer Person, einer digitalen Identitätskarte und einer KI-Figur.",
@@ -345,6 +365,16 @@ const copy = {
     h1: "¿Con quién hablas realmente?",
     lede: "En la era de la IA, es difícil saberlo.",
     heroHelp: "IDroot ayuda a proteger contra el fraude.",
+    betaBadge: "Beta pública",
+    betaLine: "Beta pública. Sé de los primeros miles de usuarios y recibe recompensas.",
+    betaSoon: "Los detalles llegarán pronto.",
+    navAbout: "Acerca de",
+    titleAbout: "Sobre IDroot",
+    metaAbout: "IDroot empezó en 2026 para hacer el fraude lo más difícil posible. Un equipo pequeño, dirigido por Sebastian Fleckenstein.",
+    aboutLede: "Empezamos IDroot en 2026 para hacer el fraude lo más difícil posible.",
+    aboutTeam: "Un equipo pequeño.",
+    aboutLead: "Sebastian Fleckenstein, de 36 años, lo dirige.",
+    aboutBio: "Aprende sobre programación y computadoras desde principios de los años 2000. Tiene una carrera científica en dos universidades, una en Europa y otra en América.",
     ctaProducts: "Ver los productos",
     ctaAuth: "Obtener Authenticator",
     heroAlt: "Ilustración de una persona, una tarjeta de identidad digital y una figura de IA.",
@@ -481,6 +511,16 @@ const copy = {
     h1: "Com quem você está falando de verdade?",
     lede: "Na era da IA, é difícil saber.",
     heroHelp: "A IDroot ajuda a proteger contra fraude.",
+    betaBadge: "Beta pública",
+    betaLine: "Beta pública. Esteja entre os primeiros milhares de usuários e receba recompensas.",
+    betaSoon: "Os detalhes vêm em breve.",
+    navAbout: "Sobre",
+    titleAbout: "Sobre a IDroot",
+    metaAbout: "A IDroot começou em 2026 para tornar a fraude o mais difícil possível. Uma equipe pequena, liderada por Sebastian Fleckenstein.",
+    aboutLede: "Começamos a IDroot em 2026 para tornar a fraude o mais difícil possível.",
+    aboutTeam: "Uma equipe pequena.",
+    aboutLead: "Sebastian Fleckenstein, 36 anos, lidera a equipe.",
+    aboutBio: "Ele aprende sobre programação e computadores desde o início dos anos 2000. Tem uma carreira científica em duas universidades, uma na Europa e outra na América.",
     ctaProducts: "Ver os produtos",
     ctaAuth: "Obter o Authenticator",
     heroAlt: "Ilustração de uma pessoa, um cartão de identidade digital e uma figura de IA.",
@@ -617,6 +657,16 @@ const copy = {
     h1: "本当は、だれと話していますか？",
     lede: "AI の時代には、相手がわかりにくい。",
     heroHelp: "IDroot は、詐欺から守る助けになります。",
+    betaBadge: "公開ベータ",
+    betaLine: "公開ベータです。最初の数千人のひとりになり、報酬を受け取れます。",
+    betaSoon: "詳細は、これからお知らせします。",
+    navAbout: "紹介",
+    titleAbout: "IDroot について",
+    metaAbout: "IDroot は 2026 年に始まりました。詐欺を、できるだけ難しくするためです。Sebastian Fleckenstein が率いる小さなチームです。",
+    aboutLede: "私たちは 2026 年に IDroot を始めました。詐欺を、できるだけ難しくするためです。",
+    aboutTeam: "小さなチームです。",
+    aboutLead: "Sebastian Fleckenstein（36）が率いています。",
+    aboutBio: "2000 年代の初めから、プログラミングとコンピュータを学んでいます。ヨーロッパとアメリカの、二つの大学で科学の仕事をしています。",
     ctaProducts: "製品を見る",
     ctaAuth: "Authenticator を入手",
     heroAlt: "人と、デジタルな身分のカードと、AI のイラスト。",
@@ -763,13 +813,17 @@ ${links}
 }
 
 function header(lang, page) {
-  const authCurrent = page === "authenticator.html" ? ` aria-current="page"` : "";
+  const current = (file) => (page === file ? ` aria-current="page"` : "");
   return `    <a class="skip" href="#main">${t(lang, "skip")}</a>
     <header class="site-header">
-      <a class="logo" href="/${lang}/index.html">idroot<span>.org</span></a>
+      <div class="brand">
+        <a class="logo" href="/${lang}/index.html">idroot<span>.org</span></a>
+        <a class="beta-badge" href="/${lang}/about.html">${t(lang, "betaBadge")}</a>
+      </div>
       <nav class="site-nav" id="site-nav" aria-label="${t(lang, "navLabel")}">
         <a href="/${lang}/index.html#products">${t(lang, "navProducts")}</a>
-        <a href="/${lang}/authenticator.html"${authCurrent}>${t(lang, "navAuth")}</a>
+        <a href="/${lang}/authenticator.html"${current("authenticator.html")}>${t(lang, "navAuth")}</a>
+        <a href="/${lang}/about.html"${current("about.html")}>${t(lang, "navAbout")}</a>
       </nav>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-open-label="${t(lang, "menu")}" data-close-label="${t(lang, "close")}">
         <span class="nav-toggle-bars" aria-hidden="true"></span>
@@ -787,7 +841,7 @@ function footer(lang) {
         <div>
           <h2>${t(lang, "about")}</h2>
           <ul>
-            <li><a href="/${lang}/index.html#about">${t(lang, "aboutLink")}</a></li>
+            <li><a href="/${lang}/about.html">${t(lang, "aboutLink")}</a></li>
             <li><a href="/${lang}/status.html">${t(lang, "status")}</a></li>
             <li><a href="/${lang}/developers.html">${t(lang, "devTitle")}</a></li>
           </ul>
@@ -891,6 +945,7 @@ function home(lang) {
           <h1>${lang === "ja" ? "本当は、<br />だれと話していますか？" : t(lang, "h1")}</h1>
           <p class="lede">${t(lang, "lede")}</p>
           <p class="hero-help">${t(lang, "heroHelp")}</p>
+          <p class="beta-line"><a href="/${lang}/about.html">${t(lang, "betaLine")}</a> ${t(lang, "betaSoon")}</p>
           <div class="hero-actions">
             <a class="btn" href="#products">${t(lang, "ctaProducts")}</a>
             <a class="btn btn-quiet" href="/${lang}/authenticator.html">${t(lang, "ctaAuth")}</a>
@@ -1191,8 +1246,25 @@ function feedback(lang) {
       </article>`;
 }
 
+function about(lang) {
+  return `      <article class="wrap page">
+        <h1>${t(lang, "titleAbout")}</h1>
+        <p class="lede">${t(lang, "aboutLede")}</p>
+        <div class="person">
+          <div class="initials" aria-hidden="true">SF</div>
+          <div>
+            <p class="kicker">${t(lang, "aboutTeam")}</p>
+            <h2>${t(lang, "aboutLead")}</h2>
+            <p>${t(lang, "aboutBio")}</p>
+          </div>
+        </div>
+        <p class="note"><a href="mailto:contact@idroot.org">contact@idroot.org</a></p>
+      </article>`;
+}
+
 const pages = [
   ["index.html", "titleHome", "metaHome", home],
+  ["about.html", "titleAbout", "metaAbout", about],
   ["authenticator.html", "titleAuth", "metaAuth", authenticator],
   ["identity-hub.html", "titleHub", "metaHub", hub],
   ["cloud.html", "titleCloud", "metaCloud", cloud],

@@ -25,6 +25,23 @@ The same pages also name authentication and account security, IDroot Cloud, and 
 
 Privacy is described as a basic expectation, not as a specialty and not as a paid extra. Do not position IDroot as a privacy-only company. Encryption is described the same way: normal, not a special feature.
 
+The site says IDroot is in a public beta. A badge near the logo says so, and the homepage adds, in substance: "Public beta. Be among the first few thousand users and get rewards. Details coming soon."
+
+"A few thousand" is the site's phrase. It is not a quota, a cap, or a number you can check. Rewards are not defined. Do not invent a reward, an amount, a currency, or a fixed user count such as 2,000 or 5,000.
+
+The public beta does not make unfinished products available. Identity Hub is still not a public product. IDroot Cloud, partial disclosure, agreements, and verification credits stay planned or in development, as stated below. The Authenticator can already be downloaded.
+
+There is no signup that grants the rewards. The beta line links to the About page.
+
+## About
+
+The About page says IDroot was started in 2026 to make fraud as hard as possible. Do not turn that into a guarantee that fraud is impossible.
+
+A small team. Sebastian Fleckenstein, 36, leads it. He has been learning about programming and computers since the early 2000s. He has a scientific career at two universities, one in Europe and one in America. Do not name the universities, a degree, a job title, or any other team member. No photo was published. The page shows the initials SF, not a portrait.
+
+Contact on that page: contact@idroot.org
+Page: `/en/about.html` (and the other language folders).
+
 The site is available in English, German, Spanish, Portuguese, and Japanese. The root URL sends visitors to the matching language home page (`/en/index.html`, `/de/index.html`, `/es/index.html`, `/pt/index.html`, `/ja/index.html`).
 
 Operator, named on the Legal Notice, Terms, and Privacy Policy:
@@ -214,6 +231,7 @@ The redesigned footer links GitHub at https://github.com/arcanis2k3 and the four
 Useful pages:
 
 - Home, for example `/en/index.html`
+- About, for example `/en/about.html`
 - Identity Hub, for example `/en/identity-hub.html`
 - IDroot Authenticator, for example `/en/authenticator.html`
 - IDroot Cloud, for example `/en/cloud.html` (`/en/secure-cloud.html` redirects there)
@@ -296,4 +314,5 @@ The published privacy policy does not mention this chat. Do not invent a retenti
 - Support hours, a phone number, or a ticket system
 - Whether a specific handle is available or already taken
 - The status of a specific person's verification or beta request
+- What the public-beta rewards are, or how many people can receive them
 - Anything about a product that is not described in this file
