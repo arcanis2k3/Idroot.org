@@ -1,12 +1,15 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "idrootorg",
+  "main": "profile-worker.js",
   "compatibility_date": "2026-05-24",
   "observability": {
     "enabled": true
   },
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/profile/*", "/Profile/*"]
   },
   "compatibility_flags": [
     "nodejs_compat"
