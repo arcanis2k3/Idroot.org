@@ -1,0 +1,57 @@
+# IDroot Drive – Profilbild-Richtlinie und Fair-Use-Richtlinie (Entwurf, deutsche Fassung, maßgeblich)
+
+ENTWURF zur rechtlichen Prüfung. Die deutsche Fassung ist maßgeblich. Angaben in [eckigen Klammern] müssen von Ihnen entschieden werden.
+
+---
+
+## 1. Profilbild-Richtlinie
+
+**1.1 Warum es diese Richtlinie gibt.** Ein Profilbild können andere Personen sehen. Diese Richtlinie sagt, welche Bilder Sie veröffentlichen dürfen. Sie gilt nur für Profilbilder. Sie gilt nicht für Dateien, die Sie in Ihrem Drive speichern; diese sind privat, verschlüsselt und werden nie geprüft.
+
+**1.2 Bitte wählen Sie ein geeignetes Bild.** Wählen Sie ein Bild, das für alle geeignet ist, die es sehen könnten. Wir empfehlen ein klares Bild von Ihnen selbst. So werden Sie von Kolleginnen, Kunden und Kontakten am besten erkannt.
+
+**1.3 Was nicht erlaubt ist.** Veröffentlichen Sie keine Bilder, die
+- Nacktheit oder sexuelle Inhalte zeigen;
+- Gewalt, Verletzungen, bedrohlich eingesetzte Waffen oder Selbstverletzung zeigen;
+- Hasssymbole, extremistische Inhalte oder Inhalte enthalten, die Menschen beleidigen oder diskriminieren;
+- rechtswidrige Handlungen, Drogen oder andere illegale Waren zeigen oder bewerben;
+- andere Personen ohne deren Einwilligung zeigen oder Kinder zeigen, ohne dass Sie zur Veröffentlichung berechtigt sind;
+- vortäuschen, eine andere Person, ein Unternehmen oder eine Behörde zu sein, oder das Bild einer anderen Person als Ihr eigenes verwenden;
+- Urheberrechte, Markenrechte oder andere Rechte verletzen;
+- Werbung, Kontaktdaten oder Links enthalten oder täuschen oder belästigen sollen.
+
+**1.4 Automatische Prüfung.** Bevor ein Profilbild veröffentlicht wird, wird es an den Moderationsdienst Sightengine (Kozelo SAS, Frankreich) gesendet und dort automatisch geprüft. Das Bild wird vom automatischen System freigegeben oder abgelehnt, ohne dass in diesem Schritt ein Mensch es ansieht. Die Prüfung sucht nach den in Ziffer 1.3 genannten Arten von Inhalten. Sie dient nicht dazu, Sie zu identifizieren. Sightengine löscht das Bild standardmäßig nach der Verarbeitung. Näheres steht in der Datenschutzerklärung, Abschnitt 13.4.
+
+**1.5 Wenn Ihr Bild abgelehnt wird.** Ein abgelehntes Bild wird nicht veröffentlicht. Sie können ein anderes Bild wählen. Halten Sie die Ablehnung für falsch, schreiben Sie an contact@idroot.org; eine Person prüft dann den Fall schnellstmöglich.
+
+**1.6 Entfernung und Folgen.** Wir dürfen ein veröffentlichtes Profilbild entfernen, das gegen diese Richtlinie verstößt, zum Beispiel nach einer Meldung. Wiederholte oder schwere Verstöße können dazu führen, dass die Profilbild-Funktion gesperrt wird oder Maßnahmen nach Nutzungsbedingungen Ziffer 15.4 und Ziffer 7 folgen.
+
+**1.7 Meldungen.** Sehen Sie ein Profilbild, das gegen diese Richtlinie verstößt, schreiben Sie an abuse@idroot.org.
+
+---
+
+## 2. Fair-Use-Richtlinie und zulässige Nutzung des Drive
+
+**2.1 Grundsatz.** Das Drive ist ein privater Arbeitsbereich für Ihre eigenen Dateien. Wir wollen, dass alle Nutzer einen schnellen und zuverlässigen Dienst haben. Nutzen Sie ihn in angemessenem Umfang für Ihre eigene private oder berufliche Arbeit. Diese Richtlinie soll Nutzer nicht beeinträchtigen, die das Drive wie vorgesehen verwenden: Wenn Sie Ihre eigenen Dateien speichern, öffnen und freigeben und mit den offiziellen Apps arbeiten, werden Sie keine Grenze bemerken. Die Regeln dienen dazu, Missbrauch zu verhindern und den Dienst für alle zu schützen.
+
+**2.2 Speicherkontingent.** Ihr Konto hat ein Speicherkontingent [BITTE BESTÄTIGEN: 15 GB kostenlos]. Sie können es nicht überschreiten. Gelöschte Dateien können auf das Kontingent angerechnet werden, bis sie aus dem Speicher entfernt sind.
+
+**2.3 Angemessene Nutzung von Ressourcen.** Damit der Dienst für alle fair bleibt, wenden wir Grenzen an, zum Beispiel für die Zahl der Anfragen in einem bestimmten Zeitraum, die Größe einer einzelnen Datei und die Zahl gleichzeitiger Sitzungen. Die derzeitigen Grundgrenzen sind [BITTE FESTLEGEN: Zahlen nennen]. Wir dürfen Grenzen automatisch und vorübergehend anpassen, wenn die Last hoch ist oder wir Missbrauch erkennen; der Dienst antwortet dann mit einem Hinweis, kurz zu warten und es erneut zu versuchen. Ändern wir eine Grundgrenze dauerhaft, kündigen wir das vorher an. Liegt Ihre Nutzung weit über der üblichen, melden wir uns vor einer Begrenzung bei Ihnen, es sei denn, die Nutzung schadet dem Dienst oder anderen Nutzern.
+
+**2.4 Was keine faire Nutzung ist.**
+- Das Drive als öffentliches Hosting, als Content Delivery Network oder als Verteilseite für andere Personen zu verwenden.
+- Ein Konto von mehreren Personen nutzen zu lassen oder den Zugang zu verkaufen oder zu vermieten.
+- Mehrere Konten anzulegen, um mehr kostenlosen Speicher zu erhalten oder eine Maßnahme zu umgehen.
+- Automatisierte Werkzeuge einzusetzen, die sehr viele Anfragen senden, außer über die offiziellen Apps und Ihre eigene angemessene Nutzung.
+- Kontingente, Grenzen, Zugriffskontrollen oder die Verschlüsselung zu umgehen oder den Dienst ohne unsere schriftliche Erlaubnis anzugreifen, zu überlasten oder zu testen.
+- Schadsoftware zu speichern oder das Drive zu ihrer Verbreitung zu nutzen.
+
+**2.5 Zulässige Inhalte.** Sie sind für Ihre Dateien verantwortlich. Speichern oder teilen Sie keine rechtswidrigen Inhalte oder Inhalte, die Rechte anderer verletzen. Personenbezogene Daten Dritter, etwa Mandanten- oder Patientenakten, dürfen Sie nur speichern, wenn Gesetz und Berufsrecht das erlauben.
+
+**2.6 Was wir können und was nicht.** Wir können Ihre verschlüsselten Dateien, Dateinamen und Dateitypen nicht lesen. Wir handeln daher aufgrund konkreter Meldungen und technischer Kontodaten wie Konto-ID, Upload-Zeitpunkten, Größen und Anfragemengen. Wir durchsuchen Ihre Dateien nicht.
+
+**2.7 Maßnahmen.** Verstoßen Sie gegen diese Richtlinie, gehen wir in der Regel schrittweise vor: Hinweis mit angemessener Frist zur Behebung, dann Begrenzung der Nutzung, dann Sperrung, dann Kündigung. In schweren Fällen, etwa bei rechtswidrigen Inhalten, Sicherheitsangriffen oder Missbrauch gegenüber anderen Nutzern, dürfen wir sofort handeln. Beenden wir Ihren Zugang, geben wir Ihnen Gelegenheit, Ihre Dateien herunterzuladen, soweit Gesetz und Lage das zulassen [BITTE ABGLEICHEN mit Nutzungsbedingungen 15.8].
+
+**2.8 Meldungen und Kontakt.** Um Missbrauch zu melden oder Fragen zu einer Maßnahme zu stellen, schreiben Sie an abuse@idroot.org. Bitte schildern Sie, was Sie gesehen haben, und nennen Sie wenn möglich Konto oder Zeitpunkt. Wir prüfen Meldungen und teilen, soweit angemessen, der meldenden Person und dem Kontoinhaber unsere Entscheidung mit.
+
+**2.9 Änderungen.** Wir dürfen diese Richtlinien ändern. Wir veröffentlichen die neue Fassung mit Datum und informieren bei wesentlichen Änderungen per E-Mail.

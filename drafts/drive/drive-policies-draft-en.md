@@ -1,0 +1,57 @@
+# IDroot Drive – Profile Picture Policy and Fair Use Policy (draft, English translation of the German master)
+
+DRAFT for legal review. The German version is authoritative. Items in [square brackets] need your decision.
+
+---
+
+## 1. Profile Picture Policy
+
+**1.1 Why this policy exists.** A profile picture can be seen by other people. This policy tells you which pictures you may publish. It applies only to profile pictures. It does not apply to files you store in your Drive; those are private, encrypted and never checked.
+
+**1.2 Please choose an appropriate picture.** Choose a picture that is suitable for everyone who might see it. We recommend a clear picture of yourself. A picture of yourself is the best way to be recognised by colleagues, clients and contacts.
+
+**1.3 What is not allowed.** Do not publish pictures that
+- show nudity or sexual content;
+- show violence, injuries, weapons used in a threatening way, or self-harm;
+- contain hate symbols, extremist content or content that insults or discriminates against people;
+- show or promote illegal activity, drugs or other illegal goods;
+- show other people without their consent, or show children unless you are entitled to publish the picture;
+- pretend to be another person, a company or an authority, or use someone else's picture as your own;
+- infringe copyright, trademarks or other rights;
+- contain advertising, contact details or links, or are meant to mislead or harass.
+
+**1.4 Automated check.** Before a profile picture is published, it is sent to the moderation provider Sightengine (Kozelo SAS, France), which checks it automatically. The picture is approved or rejected by the automated system, without a human looking at it at that step. The check looks for the kinds of content listed in 1.3. It is not used to identify you. Sightengine deletes the picture after processing by default. More details are in the Privacy Policy, section 13.4.
+
+**1.5 If your picture is rejected.** A rejected picture is not published. You can choose another picture. If you think the rejection is wrong, write to contact@idroot.org and a person will review it as soon as possible.
+
+**1.6 Removal and consequences.** We may remove a published profile picture that breaks this policy, for example after a report. Repeated or serious violations may lead to the picture feature being blocked, or to account measures under Terms section 15.4 and section 7.
+
+**1.7 Reporting.** If you see a profile picture that breaks this policy, write to abuse@idroot.org.
+
+---
+
+## 2. Fair Use Policy and Acceptable Use for the Drive
+
+**2.1 Principle.** The Drive is a private workspace for your own files. We want every user to have a fast and reliable service. Use it in a reasonable way for your own personal or professional work. This policy is not meant to affect people who use the Drive in a normal way: if you store, open and share your own files and work with the official apps, you will not notice any limit. The rules exist to stop abuse and to protect the service for everyone.
+
+**2.2 Storage quota.** Your account has a storage quota [CONFIRM: 15 GB free]. You cannot go over it. We may count deleted files against the quota until they are removed from storage.
+
+**2.3 Reasonable use of resources.** To keep the service fair for everyone, we apply limits on, for example, the number of requests in a given time, the size of a single file and the number of simultaneous sessions. The current basic limits are [CONFIRM: list the numbers]. We may adjust limits automatically and temporarily when the load is high or when we detect abuse; in that case the service answers with a message that tells you to wait and try again. Where we change a basic limit permanently, we will announce it in advance. If your use is far above normal use, we will contact you before limiting it, unless the use harms the service or other users.
+
+**2.4 What is not fair use.**
+- Using the Drive as public hosting, a content delivery network or a distribution site for other people.
+- Sharing one account between several people, or selling or renting access.
+- Creating several accounts to get more free storage or to avoid a measure.
+- Using automated tools to send very large numbers of requests, other than through the official apps and your own reasonable use.
+- Trying to bypass quotas, limits, access controls or the encryption, or to attack, overload or test the service without our written permission.
+- Storing malware or using the Drive to spread it.
+
+**2.5 Acceptable content.** You are responsible for your files. Do not store or share content that is unlawful or that infringes the rights of others. You must not store third-party personal data, such as client or patient files, unless you are allowed to do so by law and by your professional rules.
+
+**2.6 What we can and cannot do.** We cannot read your encrypted files, file names or file types. We therefore act on specific reports and on technical account information such as account ID, upload times, sizes and request volumes. We do not scan your files.
+
+**2.7 Measures.** If you break this policy, we will usually proceed in steps: a message with a reasonable period to fix the problem, then a limit on use, then suspension, then termination. In serious cases, such as unlawful content, security attacks or abuse of other users, we may act immediately. When we end your access, we will give you a chance to download your files where the law and the situation allow it [CONFIRM: aligns with Terms 15.8].
+
+**2.8 Reports and contact.** To report abuse or ask about a measure, write to abuse@idroot.org. Please say what you saw and, if possible, give the account or time. We review reports and will tell the reporter and the account holder what we decide where appropriate.
+
+**2.9 Changes.** We may update these policies. We will post the new version with a date and, for material changes, inform users by email.
