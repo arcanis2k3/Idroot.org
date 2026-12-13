@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>プライバシーポリシー — IDroot Authenticator</title>
+<meta name="description" content="Android アプリ IDroot Authenticator (org.idroot.authenticator) のプライバシーポリシー。" />
+<link rel="canonical" href="https://idroot.org/authenticator/ja/privacy" />
+<link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy" />
+<link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy" />
+<link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy" />
+<link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy" />
+<link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/shared.css" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<meta name="robots" content="index, follow" />
+</head>
+<body>
+<nav>
+<a href="/ja/index.html" class="nav-logo">idroot<span>.org</span></a>
+</nav>
+<div class="legal-container">
+<div class="doc-label">IDroot Authenticator</div>
+<div class="doc-h1">プライバシーポリシー</div>
+<div class="doc-meta">最終更新日:2026年11月27日 · 準拠法:ドイツ連邦共和国 · <strong>本ポリシーの<a href="/authenticator/de/privacy">ドイツ語版</a>が正本です。各言語版の間に相違がある場合は、ドイツ語版が優先します。</strong></div>
+<p class="doc-p">本ポリシーは、Android アプリ <strong>IDroot Authenticator</strong>(<code>org.idroot.authenticator</code>)にのみ適用されます。idroot.org の検証済みハンドル、ダッシュボード、本人確認には適用されません。それらのサービスには別の<a href="/ja/privacy-policy.html">プライバシーポリシー</a>があります。</p>
+<div class="doc-h2">要点</div>
+<p class="doc-p">このアプリはワンタイムコードを生成し、端末内に短いメモを保存できます。アカウント、広告、アクセス解析はありません。保管庫(Vault)が IDroot に送信されることはありません。アプリにはインターネット権限がないため、アプリ自身が保管庫をアップロードすることはできません。データが端末の外に出るのは、あなたがエクスポート、コピー、共有を行った場合、または Android のバックアップを有効にした場合に限られます。本ポリシーはアプリ内に保存されており、読むためにネットワーク接続は不要です。</p>
+<div class="doc-h2">1. 管理者</div>
+<p class="doc-p"><strong>Sebastian Fleckenstein</strong><br />Erthalstr. 6<br />97816 Lohr am Main, ドイツ<br />メール:<a href="mailto:contact@idroot.org">contact@idroot.org</a></p>
+<p class="doc-p">このアプリは個人が運営しています。データ保護責任者は選任されていません。本ポリシーに関するご質問は、上記の連絡先へお寄せください。</p>
+<div class="doc-h2">2. 管理者が受け取らないもの</div>
+<p class="doc-p">IDroot Authenticator は Aegis のフォークであり、ユーザーアカウントなしで動作します。管理者は次のものを受け取りません。</p>
+<ul>
+<li>保管庫の内容、シークレット、ワンタイムコード、保管庫のパスワード</li>
+<li>生体情報のサンプル</li>
+<li>カメラ画像</li>
+<li>広告または解析用の識別子</li>
+<li>クラッシュレポート</li>
+</ul>
+<p class="doc-p">このアプリ用の IDroot サーバーは存在しません。管理者への送信は行われないため、そのための法的根拠も必要ありません。</p>
+<div class="doc-h2">3. 端末内にとどまるデータ</div>
+<p class="doc-p">次のデータは端末内で作成され、あなた自身が他の場所へ送らない限り、端末内にとどまります。</p>
+<ul>
+<li><strong>保管庫</strong>(アカウント名、発行元、シークレット、設定、短いメモ):ワンタイムコードの生成と、Wi-Fi パスワードなどのメモの保存に使います。パスワードで暗号化されます(AES-256-GCM、scrypt)。パスワードがない場合は暗号化されませんが、アプリはこれを推奨していません。</li>
+<li><strong>生体認証によるロック解除</strong>:システムが Android Keystore 内の鍵のロックを解除します。アプリは指紋や顔の画像を保存しません。</li>
+<li><strong>カメラまたは選択した画像</strong>:QR コードを一度だけ読み取ります。動画ストリームが保存または送信されることはありません。</li>
+<li><strong>クリップボード</strong>:コードやメモをコピーしたとき、またはクリップボードからのインポートを開始したときだけ使用します。</li>
+<li><strong>エクスポートと自動バックアップ</strong>:システムを通じてあなたが選んだ保存先にのみ書き出されます。メモのエクスポートにはメモのみが含まれ、コードは含まれません。コードのエクスポートにはメモは含まれません。</li>
+<li><strong>ローカル監査ログ</strong>:アプリ内の操作を記録します。アプリのデータベース内にとどまります。</li>
+<li><strong>ロック通知</strong>:使用する場合のローカル通知です。サーバーには接続しません。</li>
+</ul>
+<p class="doc-p">Android の端末間転送は常に可能です。Android のクラウドバックアップは初期状態でオフであり、暗号化された保管庫に対してあなたが有効にした場合にのみ、保管庫が含まれます。その場合、ファイルを処理するのは IDroot ではなく端末のバックアップ提供元です。暗号化された保管庫の安全性は、パスワードの強さに依存します。</p>
+<div class="doc-h2">4. 権限</div>
+<ul>
+<li><strong>カメラ</strong>(必須ではありません):QR コードのスキャン。</li>
+<li><strong>生体認証</strong>:Android によるロック解除(任意)。</li>
+<li><strong>バイブレーション</strong>:端末上での振動フィードバック。</li>
+<li><strong>起動完了</strong>:クイック設定タイルの更新。何も送信されません。</li>
+</ul>
+<p class="doc-p">このアプリはインターネット権限を要求しません。</p>
+<div class="doc-h2">5. 第三者</div>
+<ul>
+<li><strong>Android、端末メーカー、およびあなたが利用するクラウドバックアップの経路</strong>:システムまたはクラウドバックアップを許可した場合。</li>
+<li><strong>GitHub</strong>:GitHub からソースコード、これらの文書、または APK をダウンロードする場合。GitHub のプライバシーポリシーが適用されます。</li>
+<li><strong>idroot.org</strong>:ブラウザでウェブサイトを開く場合。本ポリシーではなく、ウェブサイトのポリシーが適用されます。</li>
+<li><strong>アイコンパック</strong>:インポートしたものはローカルファイルのままです。</li>
+</ul>
+<p class="doc-p">このアプリはデータを販売せず、広告も表示しません。</p>
+<div class="doc-h2">6. 保存と削除</div>
+<p class="doc-p">管理者は保管庫を保存しません。削除するには、アプリ内で保管庫を削除し、保存先にあるエクスポートファイルを削除し、アプリをアンインストールしてください。システムのバックアップは、端末の提供元でも別途削除する必要があります。管理者は、忘れた保管庫のパスワードをリセットすることはできません。</p>
+<div class="doc-h2">7. あなたの権利</div>
+<p class="doc-p">管理者による処理に GDPR が適用される場合、あなたには、アクセス、訂正、消去、制限、データポータビリティ、異議申立ての各権利と、同意を撤回する権利があります。管理者は保有していない保管庫のデータについては、これらの権利に応じることができません。監督機関に苦情を申し立てることもできます。管理者の所在地を管轄するのは、バイエルン州データ保護監督庁(Bayerisches Landesamt für Datenschutzaufsicht)です。</p>
+<div class="doc-h2">8. 子ども</div>
+<p class="doc-p">このアプリは子どもを対象としていません。アカウントを作成しないため、年齢も尋ねません。</p>
+<div class="doc-h2">9. 変更</div>
+<p class="doc-p">最新の文面は<a href="https://github.com/arcanis2k3/Authenticator/blob/master/docs/legal/privacy.en.md">アプリのリポジトリ</a>にあります。変更後にアプリを使い続けた場合、変更を認識したものとみなされます。ハンドルに関するウェブサイトのポリシーは、これとは別に変更されることがあります。</p>
+<p class="doc-p"><em>これは参考訳です。ドイツ語版が正本です。</em></p>
+</div>
+<footer style="border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--ink-faint);max-width:740px;margin:0 auto">
+<div>言語:<a href="/authenticator/en/privacy">English</a> · <a href="/authenticator/de/privacy">Deutsch</a> · <a href="/authenticator/es/privacy">Español</a> · <a href="/authenticator/pt/privacy">Português</a> · <a href="/authenticator/ja/privacy">日本語</a></div>
+<div class="footer-copyright">© 2026 Sebastian Fleckenstein</div>
+</footer>
+</body>
+</html>

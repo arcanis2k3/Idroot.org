@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — IDroot Authenticator</title>
+<meta name="description" content="Privacy policy of the Android app IDroot Authenticator (org.idroot.authenticator)." />
+<link rel="canonical" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy" />
+<link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy" />
+<link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy" />
+<link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy" />
+<link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/shared.css" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<meta name="robots" content="index, follow" />
+</head>
+<body>
+<nav>
+<a href="/en/index.html" class="nav-logo">idroot<span>.org</span></a>
+</nav>
+<div class="legal-container">
+<div class="doc-label">IDroot Authenticator</div>
+<div class="doc-h1">Privacy Policy</div>
+<div class="doc-meta">Last updated: 27 November 2026 · Governing law: Federal Republic of Germany · <strong>The <a href="/authenticator/de/privacy">German version</a> of this policy is authoritative.</strong></div>
+<p class="doc-p">This policy covers only the Android app <strong>IDroot Authenticator</strong> (<code>org.idroot.authenticator</code>). It does not cover verified handles, the dashboard, or identity checks on idroot.org. That service has its own <a href="/en/privacy-policy.html">privacy policy</a>.</p>
+<div class="doc-h2">Plain language</div>
+<p class="doc-p">The app generates one-time codes and can keep short notes on the device. It has no account, no advertising, and no analytics. The vault is not sent to IDroot. The app has no internet permission, so it cannot upload the vault by itself. Data leaves the device only if you export it, copy it, share it, or turn on an Android backup. This policy is stored in the app and does not need a network connection to read.</p>
+<div class="doc-h2">1. Controller</div>
+<p class="doc-p"><strong>Sebastian Fleckenstein</strong><br />Erthalstr. 6<br />97816 Lohr am Main, Germany<br />Email: <a href="mailto:contact@idroot.org">contact@idroot.org</a></p>
+<p class="doc-p">The app is operated by a private individual. No data protection officer is appointed. Questions about this policy go to the address above.</p>
+<div class="doc-h2">2. What the controller does not receive</div>
+<p class="doc-p">IDroot Authenticator is a fork of Aegis and runs without a user account. The controller does not receive:</p>
+<ul>
+<li>vault contents, secrets, one-time codes, or the vault password</li>
+<li>biometric samples</li>
+<li>camera images</li>
+<li>an advertising or analytics identifier</li>
+<li>crash reports</li>
+</ul>
+<p class="doc-p">There is no IDroot server for this app. No legal basis for a transfer to the controller is needed, because that transfer does not happen.</p>
+<div class="doc-h2">3. Data that stays on the device</div>
+<p class="doc-p">This data is created locally and stays there unless you send it somewhere yourself:</p>
+<ul>
+<li><strong>Vault</strong> with account names, issuers, secrets, settings, and short notes: generates one-time codes and keeps notes such as Wi-Fi passwords. Encrypted with a password (AES-256-GCM, scrypt). Without a password it is not encrypted, which the app advises against.</li>
+<li><strong>Biometric unlock</strong>: the system unlocks a key in the Android Keystore. The app does not store a fingerprint or face image.</li>
+<li><strong>Camera or a picked image</strong>: reads a QR code once. No video stream is stored or sent.</li>
+<li><strong>Clipboard</strong>: only when you copy a code or a note, or start an import from the clipboard.</li>
+<li><strong>Exports and automatic backups</strong>: only to a location you choose through the system. A notes export contains notes and no codes. A code export contains no notes.</li>
+<li><strong>Local audit log</strong>: records actions inside the app. It stays in the app database.</li>
+<li><strong>Lock notice</strong>: a local notification, if you use one. It does not contact a server.</li>
+</ul>
+<p class="doc-p">Android device-to-device transfer is always possible. Android cloud backup is off and includes the vault only if you enable it for an encrypted vault. The device's backup provider then processes the file, not IDroot. An encrypted vault is only as safe as its password.</p>
+<div class="doc-h2">4. Permissions</div>
+<ul>
+<li><strong>Camera</strong>, not required: scan QR codes.</li>
+<li><strong>Biometrics</strong>: optional unlock through Android.</li>
+<li><strong>Vibration</strong>: feedback on the device.</li>
+<li><strong>Boot completed</strong>: refresh the quick-settings tile. Nothing is sent.</li>
+</ul>
+<p class="doc-p">The app does not request an internet permission.</p>
+<div class="doc-h2">5. Other parties</div>
+<ul>
+<li><strong>Android, the device maker, and any cloud-backup transport you use</strong>, once you allow a system or cloud backup.</li>
+<li><strong>GitHub</strong>, when you download the source, these texts, or an APK from GitHub. GitHub's own privacy policy applies.</li>
+<li><strong>idroot.org</strong>, when you open the website in a browser. The website policy applies, not this one.</li>
+<li><strong>Icon packs</strong> you import remain local files.</li>
+</ul>
+<p class="doc-p">The app does not sell data and does not show ads.</p>
+<div class="doc-h2">6. Retention and deletion</div>
+<p class="doc-p">The controller does not store the vault. Deleting it means deleting the vault in the app, deleting export files wherever you saved them, and uninstalling the app. System backups also have to be removed with the device provider. The controller cannot reset a forgotten vault password.</p>
+<div class="doc-h2">7. Your rights</div>
+<p class="doc-p">Where the GDPR applies to processing by the controller, you have the rights of access, rectification, erasure, restriction, portability, and objection, and the right to withdraw consent. The controller cannot fulfil those rights for vault data it does not hold. You may lodge a complaint with a supervisory authority. For the controller's residence that is the Bavarian state office for data protection supervision (Bayerisches Landesamt für Datenschutzaufsicht).</p>
+<div class="doc-h2">8. Children</div>
+<p class="doc-p">The app is not directed at children. It does not ask for an age, because it creates no account.</p>
+<div class="doc-h2">9. Changes</div>
+<p class="doc-p">The current text is in the <a href="https://github.com/arcanis2k3/Authenticator/blob/master/docs/legal/privacy.en.md">app repository</a>. Continuing to use the app after a change means you have noticed it. The website policy for handles can change separately.</p>
+</div>
+<footer style="border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--ink-faint);max-width:740px;margin:0 auto">
+<div>Language: <a href="/authenticator/en/privacy">English</a> · <a href="/authenticator/de/privacy">Deutsch</a> · <a href="/authenticator/es/privacy">Español</a> · <a href="/authenticator/pt/privacy">Português</a> · <a href="/authenticator/ja/privacy">日本語</a></div>
+<div class="footer-copyright">© 2026 Sebastian Fleckenstein</div>
+</footer>
+</body>
+</html>

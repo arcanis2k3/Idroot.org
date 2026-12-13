@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Política de privacidad — IDroot Authenticator</title>
+<meta name="description" content="Política de privacidad de la app para Android IDroot Authenticator (org.idroot.authenticator)." />
+<link rel="canonical" href="https://idroot.org/authenticator/es/privacy" />
+<link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy" />
+<link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy" />
+<link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy" />
+<link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy" />
+<link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/shared.css" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<meta name="robots" content="index, follow" />
+</head>
+<body>
+<nav>
+<a href="/es/index.html" class="nav-logo">idroot<span>.org</span></a>
+</nav>
+<div class="legal-container">
+<div class="doc-label">IDroot Authenticator</div>
+<div class="doc-h1">Política de privacidad</div>
+<div class="doc-meta">Última actualización: 27 de noviembre de 2026 · Derecho aplicable: República Federal de Alemania · <strong>La <a href="/authenticator/de/privacy">versión alemana</a> de esta política es la vinculante. En caso de discrepancia, prevalece sobre las demás versiones lingüísticas.</strong></div>
+<p class="doc-p">Esta política se aplica únicamente a la app para Android <strong>IDroot Authenticator</strong> (<code>org.idroot.authenticator</code>). No cubre los handles verificados, el panel ni las comprobaciones de identidad en idroot.org. Ese servicio tiene su propia <a href="/es/privacy-policy.html">política de privacidad</a>.</p>
+<div class="doc-h2">En lenguaje sencillo</div>
+<p class="doc-p">La app genera códigos de un solo uso y puede guardar notas breves en el dispositivo. No tiene cuenta, ni publicidad, ni analítica. La bóveda no se envía a IDroot. La app no tiene permiso de internet, por lo que no puede subir la bóveda por sí sola. Los datos solo salen del dispositivo si los exportas, copias, compartes o activas una copia de seguridad de Android. Esta política está guardada en la app y no necesita conexión de red para leerla.</p>
+<div class="doc-h2">1. Responsable</div>
+<p class="doc-p"><strong>Sebastian Fleckenstein</strong><br />Erthalstr. 6<br />97816 Lohr am Main, Alemania<br />Correo electrónico: <a href="mailto:contact@idroot.org">contact@idroot.org</a></p>
+<p class="doc-p">La app la gestiona una persona física. No se ha designado un delegado de protección de datos. Las preguntas sobre esta política se dirigen a la dirección indicada arriba.</p>
+<div class="doc-h2">2. Lo que el responsable no recibe</div>
+<p class="doc-p">IDroot Authenticator es un fork de Aegis y funciona sin cuenta de usuario. El responsable no recibe:</p>
+<ul>
+<li>el contenido de la bóveda, los secretos, los códigos de un solo uso ni la contraseña de la bóveda</li>
+<li>muestras biométricas</li>
+<li>imágenes de la cámara</li>
+<li>un identificador de publicidad o de analítica</li>
+<li>informes de fallos</li>
+</ul>
+<p class="doc-p">No existe ningún servidor de IDroot para esta app. No se necesita base jurídica para una transmisión al responsable, porque esa transmisión no se produce.</p>
+<div class="doc-h2">3. Datos que permanecen en el dispositivo</div>
+<p class="doc-p">Estos datos se crean localmente y permanecen allí, salvo que tú mismo los envíes a otro lugar:</p>
+<ul>
+<li><strong>Bóveda</strong> con nombres de cuenta, emisores, secretos, ajustes y notas breves: genera códigos de un solo uso y guarda notas como contraseñas de Wi-Fi. Se cifra con una contraseña (AES-256-GCM, scrypt). Sin contraseña no está cifrada, lo que la app desaconseja.</li>
+<li><strong>Desbloqueo biométrico</strong>: el sistema desbloquea una clave en el Android Keystore. La app no guarda ninguna imagen de huella ni de rostro.</li>
+<li><strong>Cámara o imagen seleccionada</strong>: lee un código QR una sola vez. No se guarda ni se envía ningún flujo de vídeo.</li>
+<li><strong>Portapapeles</strong>: solo cuando copias un código o una nota, o inicias una importación desde el portapapeles.</li>
+<li><strong>Exportaciones y copias de seguridad automáticas</strong>: solo a una ubicación que elijas a través del sistema. Una exportación de notas contiene notas y ningún código. Una exportación de códigos no contiene notas.</li>
+<li><strong>Registro de auditoría local</strong>: registra acciones dentro de la app. Permanece en la base de datos de la app.</li>
+<li><strong>Aviso de bloqueo</strong>: una notificación local, si la utilizas. No contacta con ningún servidor.</li>
+</ul>
+<p class="doc-p">La transferencia de dispositivo a dispositivo de Android siempre es posible. La copia de seguridad en la nube de Android está desactivada e incluye la bóveda solo si la activas para una bóveda cifrada. Entonces el proveedor de copias de seguridad del dispositivo procesa el archivo, no IDroot. Una bóveda cifrada solo es tan segura como su contraseña.</p>
+<div class="doc-h2">4. Permisos</div>
+<ul>
+<li><strong>Cámara</strong>, no obligatorio: escanear códigos QR.</li>
+<li><strong>Biometría</strong>: desbloqueo opcional mediante Android.</li>
+<li><strong>Vibración</strong>: respuesta háptica en el dispositivo.</li>
+<li><strong>Arranque completado</strong>: actualizar el mosaico de ajustes rápidos. No se envía nada.</li>
+</ul>
+<p class="doc-p">La app no solicita permiso de internet.</p>
+<div class="doc-h2">5. Terceros</div>
+<ul>
+<li><strong>Android, el fabricante del dispositivo y cualquier transporte de copia de seguridad en la nube que utilices</strong>, en cuanto permitas una copia de seguridad del sistema o en la nube.</li>
+<li><strong>GitHub</strong>, cuando descargas el código fuente, estos textos o un APK desde GitHub. Se aplica la política de privacidad de GitHub.</li>
+<li><strong>idroot.org</strong>, cuando abres el sitio web en un navegador. Se aplica la política del sitio web, no esta.</li>
+<li><strong>Paquetes de iconos</strong> que importes siguen siendo archivos locales.</li>
+</ul>
+<p class="doc-p">La app no vende datos y no muestra publicidad.</p>
+<div class="doc-h2">6. Conservación y eliminación</div>
+<p class="doc-p">El responsable no almacena la bóveda. Eliminarla significa borrar la bóveda en la app, borrar los archivos de exportación allí donde los hayas guardado y desinstalar la app. Las copias de seguridad del sistema también deben eliminarse con el proveedor del dispositivo. El responsable no puede restablecer una contraseña de bóveda olvidada.</p>
+<div class="doc-h2">7. Tus derechos</div>
+<p class="doc-p">En la medida en que el RGPD se aplique al tratamiento realizado por el responsable, tienes derecho de acceso, rectificación, supresión, limitación, portabilidad y oposición, así como a retirar el consentimiento. El responsable no puede atender esos derechos respecto de datos de la bóveda que no posee. Puedes presentar una reclamación ante una autoridad de control. Para el domicilio del responsable, es la Oficina estatal bávara de supervisión de la protección de datos (Bayerisches Landesamt für Datenschutzaufsicht).</p>
+<div class="doc-h2">8. Menores</div>
+<p class="doc-p">La app no está dirigida a menores. No solicita la edad, porque no crea ninguna cuenta.</p>
+<div class="doc-h2">9. Cambios</div>
+<p class="doc-p">El texto vigente está en el <a href="https://github.com/arcanis2k3/Authenticator/blob/master/docs/legal/privacy.en.md">repositorio de la app</a>. Seguir usando la app tras un cambio significa que has tomado conocimiento de él. La política del sitio web para los handles puede cambiar por separado.</p>
+<p class="doc-p"><em>Traducción de cortesía. La versión alemana es la vinculante.</em></p>
+</div>
+<footer style="border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--ink-faint);max-width:740px;margin:0 auto">
+<div>Idioma: <a href="/authenticator/en/privacy">English</a> · <a href="/authenticator/de/privacy">Deutsch</a> · <a href="/authenticator/es/privacy">Español</a> · <a href="/authenticator/pt/privacy">Português</a> · <a href="/authenticator/ja/privacy">日本語</a></div>
+<div class="footer-copyright">© 2026 Sebastian Fleckenstein</div>
+</footer>
+</body>
+</html>
