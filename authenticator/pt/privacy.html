@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Política de Privacidade — IDroot Authenticator</title>
+<meta name="description" content="Política de Privacidade do app Android IDroot Authenticator (org.idroot.authenticator)." />
+<link rel="canonical" href="https://idroot.org/authenticator/pt/privacy" />
+<link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy" />
+<link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy" />
+<link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy" />
+<link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy" />
+<link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/shared.css" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<meta name="robots" content="index, follow" />
+</head>
+<body>
+<nav>
+<a href="/pt/index.html" class="nav-logo">idroot<span>.org</span></a>
+</nav>
+<div class="legal-container">
+<div class="doc-label">IDroot Authenticator</div>
+<div class="doc-h1">Política de Privacidade</div>
+<div class="doc-meta">Última atualização: 27 de novembro de 2026 · Lei aplicável: República Federal da Alemanha · <strong>A <a href="/authenticator/de/privacy">versão em alemão</a> desta política é a vinculante. Em caso de divergência, ela prevalece sobre as demais versões de idioma.</strong></div>
+<p class="doc-p">Esta política se aplica somente ao app Android <strong>IDroot Authenticator</strong> (<code>org.idroot.authenticator</code>). Ela não abrange handles verificados, o painel nem as verificações de identidade em idroot.org. Esse serviço tem sua própria <a href="/pt/privacy-policy.html">política de privacidade</a>.</p>
+<div class="doc-h2">Em linguagem simples</div>
+<p class="doc-p">O app gera códigos de uso único e pode guardar notas curtas no dispositivo. Ele não tem conta, publicidade nem análise de uso. O cofre não é enviado à IDroot. O app não tem permissão de internet, portanto não consegue enviar o cofre por conta própria. Os dados só saem do dispositivo se você os exportar, copiar, compartilhar ou ativar um backup do Android. Esta política fica armazenada no app e não precisa de conexão de rede para ser lida.</p>
+<div class="doc-h2">1. Responsável</div>
+<p class="doc-p"><strong>Sebastian Fleckenstein</strong><br />Erthalstr. 6<br />97816 Lohr am Main, Alemanha<br />E-mail: <a href="mailto:contact@idroot.org">contact@idroot.org</a></p>
+<p class="doc-p">O app é operado por uma pessoa física. Nenhum encarregado de proteção de dados foi designado. Dúvidas sobre esta política devem ser enviadas ao endereço acima.</p>
+<div class="doc-h2">2. O que o responsável não recebe</div>
+<p class="doc-p">O IDroot Authenticator é um fork do Aegis e funciona sem conta de usuário. O responsável não recebe:</p>
+<ul>
+<li>o conteúdo do cofre, segredos, códigos de uso único ou a senha do cofre</li>
+<li>amostras biométricas</li>
+<li>imagens da câmera</li>
+<li>um identificador de publicidade ou de análise</li>
+<li>relatórios de falhas</li>
+</ul>
+<p class="doc-p">Não existe servidor da IDroot para este app. Não é necessária base legal para uma transmissão ao responsável, porque essa transmissão não ocorre.</p>
+<div class="doc-h2">3. Dados que permanecem no dispositivo</div>
+<p class="doc-p">Estes dados são criados localmente e permanecem lá, a menos que você mesmo os envie para outro lugar:</p>
+<ul>
+<li><strong>Cofre</strong> com nomes de contas, emissores, segredos, configurações e notas curtas: gera códigos de uso único e guarda notas, como senhas de Wi-Fi. Criptografado com uma senha (AES-256-GCM, scrypt). Sem senha, não é criptografado, o que o app desaconselha.</li>
+<li><strong>Desbloqueio biométrico</strong>: o sistema desbloqueia uma chave no Android Keystore. O app não armazena imagem de impressão digital nem de rosto.</li>
+<li><strong>Câmera ou imagem escolhida</strong>: lê um código QR uma única vez. Nenhum fluxo de vídeo é armazenado ou enviado.</li>
+<li><strong>Área de transferência</strong>: somente quando você copia um código ou uma nota, ou inicia uma importação a partir da área de transferência.</li>
+<li><strong>Exportações e backups automáticos</strong>: somente para um local que você escolher pelo sistema. Uma exportação de notas contém notas e nenhum código. Uma exportação de códigos não contém notas.</li>
+<li><strong>Registro de auditoria local</strong>: registra ações dentro do app. Permanece no banco de dados do app.</li>
+<li><strong>Aviso de bloqueio</strong>: uma notificação local, se você a utilizar. Ela não contata nenhum servidor.</li>
+</ul>
+<p class="doc-p">A transferência de dispositivo para dispositivo do Android sempre é possível. O backup na nuvem do Android está desativado e inclui o cofre somente se você o ativar para um cofre criptografado. Nesse caso, o provedor de backup do dispositivo processa o arquivo, não a IDroot. Um cofre criptografado é tão seguro quanto a sua senha.</p>
+<div class="doc-h2">4. Permissões</div>
+<ul>
+<li><strong>Câmera</strong>, não obrigatória: escanear códigos QR.</li>
+<li><strong>Biometria</strong>: desbloqueio opcional pelo Android.</li>
+<li><strong>Vibração</strong>: retorno tátil no dispositivo.</li>
+<li><strong>Inicialização concluída</strong>: atualizar o bloco de configurações rápidas. Nada é enviado.</li>
+</ul>
+<p class="doc-p">O app não solicita permissão de internet.</p>
+<div class="doc-h2">5. Terceiros</div>
+<ul>
+<li><strong>Android, o fabricante do dispositivo e qualquer transporte de backup na nuvem que você use</strong>, assim que você permitir um backup do sistema ou na nuvem.</li>
+<li><strong>GitHub</strong>, quando você baixa o código-fonte, estes textos ou um APK do GitHub. Aplica-se a política de privacidade do GitHub.</li>
+<li><strong>idroot.org</strong>, quando você abre o site em um navegador. Aplica-se a política do site, não esta.</li>
+<li><strong>Pacotes de ícones</strong> que você importa continuam sendo arquivos locais.</li>
+</ul>
+<p class="doc-p">O app não vende dados e não exibe anúncios.</p>
+<div class="doc-h2">6. Retenção e exclusão</div>
+<p class="doc-p">O responsável não armazena o cofre. Excluí-lo significa apagar o cofre no app, apagar os arquivos de exportação onde você os salvou e desinstalar o app. Os backups do sistema também precisam ser removidos junto ao provedor do dispositivo. O responsável não pode redefinir uma senha de cofre esquecida.</p>
+<div class="doc-h2">7. Seus direitos</div>
+<p class="doc-p">Na medida em que o RGPD se aplique ao tratamento realizado pelo responsável, você tem os direitos de acesso, retificação, apagamento, limitação, portabilidade e oposição, bem como o direito de retirar o consentimento. O responsável não pode atender a esses direitos em relação a dados do cofre que ele não possui. Você pode apresentar uma reclamação a uma autoridade de supervisão. Para a sede do responsável, trata-se do Escritório estadual da Baviera para a supervisão da proteção de dados (Bayerisches Landesamt für Datenschutzaufsicht).</p>
+<div class="doc-h2">8. Crianças</div>
+<p class="doc-p">O app não é direcionado a crianças. Ele não pergunta a idade, porque não cria nenhuma conta.</p>
+<div class="doc-h2">9. Alterações</div>
+<p class="doc-p">O texto atual está no <a href="https://github.com/arcanis2k3/Authenticator/blob/master/docs/legal/privacy.en.md">repositório do app</a>. Continuar a usar o app após uma alteração significa que você tomou conhecimento dela. A política do site para handles pode mudar separadamente.</p>
+<p class="doc-p"><em>Tradução de cortesia. A versão em alemão é a vinculante.</em></p>
+</div>
+<footer style="border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--ink-faint);max-width:740px;margin:0 auto">
+<div>Idioma: <a href="/authenticator/en/privacy">English</a> · <a href="/authenticator/de/privacy">Deutsch</a> · <a href="/authenticator/es/privacy">Español</a> · <a href="/authenticator/pt/privacy">Português</a> · <a href="/authenticator/ja/privacy">日本語</a></div>
+<div class="footer-copyright">© 2026 Sebastian Fleckenstein</div>
+</footer>
+</body>
+</html>
