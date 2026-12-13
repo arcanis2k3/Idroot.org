@@ -22,10 +22,11 @@ DRAFT for legal review. The German version is authoritative. Items in [square br
 
 **1.4 Automated check.** Before a profile picture is published, it is sent to the moderation provider Sightengine (Kozelo SAS, France), which checks it automatically. The picture is approved or rejected by the automated system, without a human looking at it at that step. The check looks for the kinds of content listed in 1.3. It is not used to identify you. Sightengine deletes the picture after processing by default. More details are in the Privacy Policy, section 13.4.
 
-**1.5 If your picture is rejected.** A rejected picture is not published. You can choose another picture. If you think the rejection is wrong, you can appeal: support.idroot.org/appeal [CONFIRM: address of the appeal page].
-- A rejected picture is not kept. For the appeal, you therefore upload it again on the appeal page and can add a message.
-- This copy is stored only until the decision and is deleted with it. A person reviews the picture and tells you the decision with reasons.
-- You can appeal a rejection up to 30 days after it [CONFIRM: period; the backend currently uses 30 days]. You can appeal a later decision on a case up to 183 days after the decision [CONFIRM: period; the backend currently uses 183 days].
+**1.5 If your picture is rejected.** A rejected picture is not published. You can choose another picture. If you think the rejection is wrong, you can appeal right away.
+- **Right away:** When the picture is rejected, a short notice appears with an "Appeal" button [CONFIRM: button text]. It sends the same picture, with an optional message, to a person for review.
+- **Later:** You can also appeal on the appeal page support.idroot.org/appeal [CONFIRM: address] or by email to contact@idroot.org. There you upload the picture again.
+- **What happens to the picture:** A rejected picture is not kept otherwise. The copy for the appeal is stored only until the decision and is deleted with it. A person reviews the picture and tells you the decision with reasons. [DECISION: accept pictures by email only if the email is deleted after the decision.]
+- **Periods:** You can appeal a picture rejection up to 30 days after it [CONFIRM: period; the backend currently uses 30 days]. You can appeal a decision on a case up to 183 days after the decision [CONFIRM: period; the backend currently uses 183 days].
 
 **1.6 Removal and consequences.** We may remove a published profile picture that breaks this policy, for example after a report. Repeated or serious violations may lead to the picture feature being blocked, or to account measures under Terms section 15.4 and section 7.
 
@@ -37,7 +38,7 @@ DRAFT for legal review. The German version is authoritative. Items in [square br
 
 **2.1 Principle.** The Drive is a private workspace for your own files. We want every user to have a fast and reliable service. Use it in a reasonable way for your own personal or professional work. This policy is not meant to affect people who use the Drive in a normal way: if you store, open and share your own files and work with the official apps, you will not notice any limit. The rules exist to stop abuse and to protect the service for everyone. [NOTE: "share" requires that the sharing feature is finished before the terms are published.]
 
-**2.2 Storage quota.** Your account has a storage quota [CONFIRM: 15 GB free]. You cannot go over it. Files in the trash bin use up quota until they are permanently deleted. Permanently deleted files no longer count.
+**2.2 Storage quota.** Your account has a storage quota [CONFIRM: 15 GB free]. You cannot go over it. Files in the trash bin use up quota until they are permanently deleted. The trash bin is emptied automatically after 45 days; you can also empty it earlier. Permanently deleted files no longer count.
 
 **2.3 Reasonable use and dynamic limits.** To keep the service fair for everyone, there are limits on, for example, the number of requests in a given time, the number of simultaneous sessions and the size of single files. In normal use these limits do not apply: if you store, open and download your own files with the official apps, you will not notice them. The current basic limits are [CONFIRM: list the numbers].
 - **Dynamic limits in special cases.** We may adjust limits temporarily and automatically in special cases, for example when the load is high, when we suspect abuse or an attack, or to protect other users and the technology. The service then answers with a message that tells you to wait and try again. Such adjustments are not a sanction. They apply only for as long as, and to the extent that, the reason exists.
