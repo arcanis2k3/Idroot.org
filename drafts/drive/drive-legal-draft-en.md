@@ -84,12 +84,25 @@ DRAFT for legal review. The German version is authoritative (see the German file
 - **Counters without an account ID:** Daily counters for requests, uploads, downloads, deleted files, failed and abandoned transfers, uploads refused because of the quota, and failed and rate-limited sign-in attempts, split by type (password, second factor, passkey, admin console). They contain no account, no email address, no sign-in name and no IP address. They are kept for about 800 days.
 - **Storage totals:** From file sizes and quota data we work out overall figures (number and size of files, average and median per account, storage per plan). Groups of fewer than 5 accounts are not shown. We keep daily totals for about 800 days.
 - **Use:** The reports go to the administrators by email as totals. We do not pass them on, do not use them for advertising and do not make decisions about individuals based on them.
-- **Your device:** Nothing is stored on your device and nothing is read from it for these statistics. The numbers are created on the server when you make requests while signed in. [CONFIRM legally: § 25 TDDDG.]
+- **Your device:** Nothing is stored on your device and nothing is read from it for these statistics. The numbers are created on the server when you make requests while signed in. The cookies and local storage needed for sign-in are described in section 13.10. [CONFIRM legally: § 25 TDDDG.]
 - **Objection:** You can object to the processing of activity data under Art. 21 GDPR. [DECISION: how this is implemented. Excluding individual accounts from the recording is not yet built.]
 
+**13.10 Cookies and local storage.** On dashboard.idroot.org we set only cookies and use only local storage that are technically necessary for signing in. We do not set cookies or similar technologies for advertising, audience measurement or profiling, and we do not embed third-party trackers. [CONFIRM that nothing else on dashboard.idroot.org and idroot.org stores or reads data on the device, for example fonts, a CDN or embedded scripts.]
+
+| Name | Purpose | Duration |
+|---|---|---|
+| `idroot_session` (cookie) | Recognises that you are signed in. Readable only by our servers (HttpOnly), SameSite=Lax, Secure over HTTPS. Set at sign-in and deleted at sign-out. | 1, 7, 30 or 180 days, depending on the session length you choose in your settings (default: 180 days) |
+| Better Auth session cookie [CONFIRM: name and duration] | Sign-in through our sign-in system | [CONFIRM] |
+| `auth_prefs` (cookie) | Briefly remembers your choices when you register with a social account (terms, newsletter) until sign-in is complete | [CONFIRM: duration] |
+| Browser local storage (keys `did`, `accountId`, `session`, `oauth`, `handle`) | The web app remembers your signed-in account and session on this device | Until you sign out or clear browser data [CONFIRM] |
+
+- **Legal basis:** Storing and reading these is allowed without consent under § 25 (2) no. 2 TDDDG, because it is strictly necessary for us to provide the service you asked for, signing in. Processing the personal data they contain is based on Art. 6(1)(b) GDPR. No consent prompt (cookie banner) is needed for this. [CONFIRM legally.]
+- **Your control:** You can delete or block cookies and local storage in your browser at any time. You will then be signed out and have to sign in again. You change the session length in your settings.
+- **Trusted devices:** [CONFIRM: if an identifier for "trusted devices" is stored on the device, name it here with its location and duration.]
+
 ### Changes needed in existing Privacy Policy sections
-- **§4 "What we do not collect":** it says there are no automated decisions. Change this: the profile-picture check in 13.4 is an automated approve/reject step. Also make clear: no advertising or analytics trackers from third parties; our own statistics are in 13.9.
+- **§4 "What we do not collect":** it says there are no automated decisions. Change this: the profile-picture check in 13.4 is an automated approve/reject step. Also make clear: no advertising or analytics trackers from third parties; our own statistics are in 13.9, the cookies needed for sign-in in 13.10.
 - **§6 Data Processors:** add 6.5 Sightengine (as in 13.4) and 6.6 Cloudflare R2 (file storage)
 - **§7 International transfers:** add the Sightengine and R2 transfer basis once confirmed.
 - **§8 Rights:** add that deleting the account deletes the encrypted files; the operator cannot give you a copy of the decrypted content because it cannot decrypt it. Export is done by you in the Drive. Name the right to object under Art. 21 for the activity data in 13.9 as well.
-- **Summary box at the top:** add one sentence about the Drive and the profile-picture check, and one about usage statistics: "We count how the service is used and whether it works. We delete individual records with an account ID after 120 days; before that they are summarised into numbers without an account ID."
+- **Summary box at the top:** add one sentence about the Drive and the profile-picture check, one about usage statistics: "We count how the service is used and whether it works. We delete individual records with an account ID after 120 days; before that they are summarised into numbers without an account ID.", and one about cookies: "We use only cookies and local storage that are necessary for signing in."
