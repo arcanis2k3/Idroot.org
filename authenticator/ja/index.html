@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IDroot Authenticator - idroot.org</title>
+    <meta name="description" content="IDroot Authenticator は、Android 向けの無料のオープンソース 2FA アプリです。コードとメモは暗号化されたボルトに入り、端末内に保存されます。" />
+    <link rel="canonical" href="https://idroot.org/authenticator/ja/" />
+    <link rel="stylesheet" href="/shared.css" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  </head>
+  <body>
+    <div class="mesh-bg"></div>
+    <div class="grid-overlay"></div>
+
+    <nav>
+      <a href="/ja/index.html" class="nav-logo">idroot<span>.org</span></a>
+    </nav>
+
+    <div class="legal-container">
+      <div class="doc-label">Android アプリ</div>
+      <div class="doc-h1">IDroot Authenticator</div>
+      <p class="doc-p">Android 向けの無料のオープンソース 2FA アプリです。ワンタイムコードと短いメモは、暗号化されたボルトに入れて端末内に保存されます。</p>
+
+      <div class="highlight-box">
+        <strong>ハンドルサービスとは別のアプリです:</strong> アカウントは作成されず、インターネット権限もありません。
+      </div>
+
+      <div class="doc-h2">機能</div>
+      <ul class="doc-p">
+        <li>ボルトは AES-256-GCM で暗号化され、パスワード (scrypt) または生体認証で解除できます。</li>
+        <li>HOTP と TOTP のコードに対応し、Google Authenticator と互換性があります。</li>
+        <li>QR コード、画像、手動入力でエントリを追加できます。2FAS、Authy、andOTP、FreeOTP、Google Authenticator、Microsoft Authenticator、Steam などからインポートできます。</li>
+        <li>同じボルトに安全なメモを保存できます(Wi-Fi のパスワードなど)。</li>
+        <li>画面キャプチャの防止、タップして表示、ライト・ダーク・AMOLED テーマに対応しています。</li>
+        <li>暗号化またはプレーンテキストでのエクスポートと、指定した場所への自動バックアップができます。</li>
+      </ul>
+
+      <div class="doc-h2">ダウンロード</div>
+      <p class="doc-p">現在の署名済みビルドは 3.5.4-idroot です。このアプリはまだ Play ストアや F-Droid では公開されていません。</p>
+      <!-- PLAY STORE: when the app is live, delete the sentence above ("まだ ... 公開されていません") and uncomment the button below.
+      <p class="doc-p"><a href="https://play.google.com/store/apps/details?id=org.idroot.authenticator" class="btn-primary" target="_blank" rel="noopener">Google Play で入手</a></p>
+      Also list the Play App Signing SHA-256 next to the GitHub signing fingerprint below; it differs from the GitHub release key. -->
+      <p class="doc-p">
+        <a href="https://github.com/arcanis2k3/Authenticator/releases/tag/v3.5.4-idroot" class="btn-primary">GitHub からダウンロード</a>
+      </p>
+      <p class="doc-p">アプリケーション ID: <code>org.idroot.authenticator</code><br />署名証明書の SHA-256(GitHub リリース): <code>5E:4A:D4:D4:84:AF:36:C8:66:B5:9C:FF:4A:54:09:8E:CC:7E:30:05:64:E4:E7:3F:B9:B8:14:9C:1A:20:63:2C</code></p>
+
+      <div class="doc-h2">このアプリについて</div>
+      <p class="doc-p">IDroot Authenticator は Aegis Authenticator のフォークで、ボルト形式を引き継いでいるため、Aegis のバックアップも引き続きインポートできます。ライセンスは GPL-3.0 で、Beem Development とは無関係です。Sebastian Fleckenstein が保守しています。</p>
+      <p class="doc-p">
+        <a href="/authenticator/ja/privacy">プライバシーポリシー</a> ·
+        <a href="https://github.com/arcanis2k3/Authenticator" target="_blank" rel="noopener">ソースコード</a> ·
+        <a href="https://github.com/arcanis2k3/Authenticator/releases" target="_blank" rel="noopener">すべてのリリース</a>
+      </p>
+      <p class="doc-p">
+        <a href="/authenticator/en/">English</a> ·
+        <a href="/authenticator/de/">Deutsch</a> ·
+        <a href="/authenticator/es/">Español</a> ·
+        <a href="/authenticator/pt/">Português</a> ·
+        <a href="/authenticator/ja/">日本語</a>
+      </p>
+    </div>
+
+    <footer>
+      <div class="footer-copyright">© 2026 Sebastian Fleckenstein</div>
+    </footer>
+  </body>
+</html>
