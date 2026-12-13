@@ -53,6 +53,8 @@ DRAFT for legal review. The German version is authoritative (see the German file
 | Wrapped vault key, key-derivation settings (salt, iteration count) | Unlocking your vault on your device | Art. 6(1)(b) | Same |
 | File sizes, upload times, upload status | Quota, operation, abuse prevention | Art. 6(1)(b), 6(1)(f) | Same |
 | IP address, time, request, user agent (server logs) | Security, fault finding | Art. 6(1)(f) | 90 days |
+| Activity data: account ID, day, start and end of visits, feature used from a fixed list (pseudonymous, see 13.9) | Operation, capacity planning, improving the service | Art. 6(1)(f) | 120 days, then only totals without an account ID |
+| Daily counters without an account ID (uploads, downloads, errors, failed sign-ins, see 13.9) | Operation, fault detection, security | Art. 6(1)(f) | About 800 days |
 | Profile picture (only if you publish one) | Display; automated moderation | Art. 6(1)(b), 6(1)(f) | [CONFIRM] |
 
 **13.2 What the operator cannot see.** File contents, file names, folder names and file types are encrypted on your device with keys the server does not have. The vault passphrase is never sent to the server. The server therefore cannot read, search, analyse or recover them.
@@ -75,11 +77,19 @@ DRAFT for legal review. The German version is authoritative (see the German file
 
 **13.7 Professionals bound by secrecy.** See Terms 15.9. [DECISION: data processing agreement / confidentiality undertaking on request.]
 
-**13.8 Reports and moderation cases.** When you report content, or when a profile picture is rejected or removed, the operator stores a case: the report text, the reporter's email address (not shown to the affected user), the decision and its reasons, notices sent and any appeal. Purpose: handling reports and appeals and meeting legal duties. Legal basis: Art. 6(1)(c) and 6(1)(f) GDPR. Retention: [CONFIRM: period for closed cases].
+**13.8 Reports and moderation cases.** When you report content, or when a profile picture is rejected or removed, the operator stores a case: the report text, the reporter's email address (not shown to the affected user), the decision and its reasons, notices sent and any appeal. If you appeal a rejection and submit the picture again, that copy is kept only until the decision and is deleted with it; a rejected picture is not kept otherwise. Each time an administrator opens such a picture, it is logged. Purpose: handling reports and appeals and meeting legal duties. Legal basis: Art. 6(1)(c) and 6(1)(f) GDPR. Retention: closed cases are deleted 12 months after the decision [CONFIRM: period; the backend currently uses 12 months].
+
+**13.9 Usage statistics and operational and security counters.** We record how the service is used and whether it works. The purposes are safe and reliable operation, detecting faults and attacks, capacity planning and improving the service. The legitimate interest (Art. 6(1)(f) GDPR) is running the service stably and securely and understanding how it is used.
+- **Activity data (pseudonymous):** We store your account ID together with the day of activity, the start and end of visits (a visit ends after 30 minutes without a request) and the feature used from a fixed list (for example Drive, account, security). We do not store IP addresses, file names, content or individual addresses visited. Because the data is linked to your account, it is personal data. Each night we summarise it into numbers without an account ID (for example active accounts per day, return after 1, 2, 4 and 8 weeks) and we delete the individual records after 120 days.
+- **Counters without an account ID:** Daily counters for requests, uploads, downloads, deleted files, failed and abandoned transfers, uploads refused because of the quota, and failed and rate-limited sign-in attempts, split by type (password, second factor, passkey, admin console). They contain no account, no email address, no sign-in name and no IP address. They are kept for about 800 days.
+- **Storage totals:** From file sizes and quota data we work out overall figures (number and size of files, average and median per account, storage per plan). Groups of fewer than 5 accounts are not shown. We keep daily totals for about 800 days.
+- **Use:** The reports go to the administrators by email as totals. We do not pass them on, do not use them for advertising and do not make decisions about individuals based on them.
+- **Your device:** Nothing is stored on your device and nothing is read from it for these statistics. The numbers are created on the server when you make requests while signed in. [CONFIRM legally: § 25 TDDDG.]
+- **Objection:** You can object to the processing of activity data under Art. 21 GDPR. [DECISION: how this is implemented. Excluding individual accounts from the recording is not yet built.]
 
 ### Changes needed in existing Privacy Policy sections
-- **§4 "What we do not collect":** it says there are no automated decisions. Change this: the profile-picture check in 13.4 is an automated approve/reject step.
-- **§6 Data Processors:** add 6.5 Sightengine (as in 13.4) and 6.6 Cloudflare R2 (file storage) 
+- **§4 "What we do not collect":** it says there are no automated decisions. Change this: the profile-picture check in 13.4 is an automated approve/reject step. Also make clear: no advertising or analytics trackers from third parties; our own statistics are in 13.9.
+- **§6 Data Processors:** add 6.5 Sightengine (as in 13.4) and 6.6 Cloudflare R2 (file storage)
 - **§7 International transfers:** add the Sightengine and R2 transfer basis once confirmed.
-- **§8 Rights:** add that deleting the account deletes the encrypted files; the operator cannot give you a copy of the decrypted content because it cannot decrypt it. Export is done by you in the Drive.
-- **Summary box at the top:** add one sentence about the Drive and the profile-picture check.
+- **§8 Rights:** add that deleting the account deletes the encrypted files; the operator cannot give you a copy of the decrypted content because it cannot decrypt it. Export is done by you in the Drive. Name the right to object under Art. 21 for the activity data in 13.9 as well.
+- **Summary box at the top:** add one sentence about the Drive and the profile-picture check, and one about usage statistics: "We count how the service is used and whether it works. We delete individual records with an account ID after 120 days; before that they are summarised into numbers without an account ID."
