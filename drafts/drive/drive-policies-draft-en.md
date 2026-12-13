@@ -22,7 +22,10 @@ DRAFT for legal review. The German version is authoritative. Items in [square br
 
 **1.4 Automated check.** Before a profile picture is published, it is sent to the moderation provider Sightengine (Kozelo SAS, France), which checks it automatically. The picture is approved or rejected by the automated system, without a human looking at it at that step. The check looks for the kinds of content listed in 1.3. It is not used to identify you. Sightengine deletes the picture after processing by default. More details are in the Privacy Policy, section 13.4.
 
-**1.5 If your picture is rejected.** A rejected picture is not published, and we do not keep it. You can choose another picture. If you think the rejection is wrong, you can ask for a review by a person on the appeal page support.idroot.org/appeal [CONFIRM: address; the page is not built yet]. Because we do not keep the rejected picture, you submit it there again. That copy is stored only until the decision and is deleted with it. [CONFIRM: time limits. In the backend, resubmitting is possible only up to 30 days after the rejection, and an appeal against a decision up to 183 days after it.]
+**1.5 If your picture is rejected.** A rejected picture is not published. You can choose another picture. If you think the rejection is wrong, you can appeal: support.idroot.org/appeal [CONFIRM: address of the appeal page].
+- A rejected picture is not kept. For the appeal, you therefore upload it again on the appeal page and can add a message.
+- This copy is stored only until the decision and is deleted with it. A person reviews the picture and tells you the decision with reasons.
+- You can appeal a rejection up to 30 days after it [CONFIRM: period; the backend currently uses 30 days]. You can appeal a later decision on a case up to 183 days after the decision [CONFIRM: period; the backend currently uses 183 days].
 
 **1.6 Removal and consequences.** We may remove a published profile picture that breaks this policy, for example after a report. Repeated or serious violations may lead to the picture feature being blocked, or to account measures under Terms section 15.4 and section 7.
 
@@ -32,9 +35,9 @@ DRAFT for legal review. The German version is authoritative. Items in [square br
 
 ## 2. Fair Use Policy and Acceptable Use for the Drive
 
-**2.1 Principle.** The Drive is a private workspace for your own files. We want every user to have a fast and reliable service. Use it in a reasonable way for your own personal or professional work. This policy is not meant to affect people who use the Drive in a normal way: if you store, open and share your own files and work with the official apps, you will not notice any limit. The rules exist to stop abuse and to protect the service for everyone. [NOTE: "share" assumes that sharing is built before the Terms are published.]
+**2.1 Principle.** The Drive is a private workspace for your own files. We want every user to have a fast and reliable service. Use it in a reasonable way for your own personal or professional work. This policy is not meant to affect people who use the Drive in a normal way: if you store, open and share your own files and work with the official apps, you will not notice any limit. The rules exist to stop abuse and to protect the service for everyone. [NOTE: "share" requires that the sharing feature is finished before the terms are published.]
 
-**2.2 Storage quota.** Your account has a storage quota [CONFIRM: 15 GB free]. You cannot go over it. Files in the trash bin use up quota until they are permanently deleted. To free space, delete files permanently or empty the trash bin. Uploads that have started but are not finished also count temporarily. [DECISION: whether the trash bin is emptied automatically after X days.]
+**2.2 Storage quota.** Your account has a storage quota [CONFIRM: 15 GB free]. You cannot go over it. Files in the trash bin use up quota until they are permanently deleted. Permanently deleted files no longer count.
 
 **2.3 Reasonable use and dynamic limits.** To keep the service fair for everyone, there are limits on, for example, the number of requests in a given time, the number of simultaneous sessions and the size of single files. In normal use these limits do not apply: if you store, open and download your own files with the official apps, you will not notice them. The current basic limits are [CONFIRM: list the numbers].
 - **Dynamic limits in special cases.** We may adjust limits temporarily and automatically in special cases, for example when the load is high, when we suspect abuse or an attack, or to protect other users and the technology. The service then answers with a message that tells you to wait and try again. Such adjustments are not a sanction. They apply only for as long as, and to the extent that, the reason exists.
@@ -52,10 +55,10 @@ DRAFT for legal review. The German version is authoritative. Items in [square br
 
 **2.5 Acceptable content.** You are responsible for your files. Do not store or share content that is unlawful or that infringes the rights of others. You must not store third-party personal data, such as client or patient files, unless you are allowed to do so by law and by your professional rules.
 
-**2.6 What we can and cannot do.** We cannot read your encrypted files, file names or file types. We therefore act on specific reports and on technical account information such as account ID, upload times, sizes and how our limits behave (for example repeatedly rejected requests). We do not scan your files.
+**2.6 What we can and cannot do.** We cannot read your encrypted files, file names or file types. We therefore act on specific reports and on technical account information such as account ID, upload times and sizes. In addition, automatic rate limits cap the number of requests in a short time. They react to the number of requests, not to the content of your files. We do not scan your files.
 
 **2.7 Measures.** If you break this policy, we will usually proceed in steps: a message with a reasonable period to fix the problem, then a limit on use, then suspension, then termination. In serious cases, such as unlawful content, security attacks or abuse of other users, we may act immediately. When we end your access, we will give you a chance to download your files where the law and the situation allow it [CONFIRM: aligns with Terms 15.8].
 
-**2.8 Reports, appeals and contact.** To report abuse or ask about a measure, write to abuse@idroot.org. Please say what you saw and, if possible, give the account or time. If a measure is taken against your account, you can appeal at support.idroot.org/appeal [CONFIRM: address]; a person reviews it. We review reports and will tell the reporter and the account holder what we decide where appropriate.
+**2.8 Reports and contact.** To report abuse or ask about a measure, write to abuse@idroot.org. Please say what you saw and, if possible, give the account or time. We review reports and will tell the reporter and the account holder what we decide where appropriate.
 
 **2.9 Changes.** We may update these policies. We will post the new version with a date and, for material changes, inform users by email.
