@@ -1,6 +1,6 @@
 # idroot.org - Public Digital Identity for AT Protocol
 
-idroot.org provides verified handles for the AT Protocol (Bluesky and other apps) using government-issued ID verification via Didit.
+idroot.org provides verified handles for the AT Protocol (Bluesky and other apps) using government-issued ID verification via Didit. IDroot Authenticator is a separate, free, open source 2FA app for Android by the same maintainer (Sebastian Fleckenstein).
 
 ## Support for multiple languages:
 - English (EN)
@@ -9,9 +9,557 @@ idroot.org provides verified handles for the AT Protocol (Bluesky and other apps
 - Portuguese (PT)
 - Japanese (JA)
 
+The pages exist in all five languages (/en/, /de/, /es/, /pt/, /ja/ and /authenticator/<lang>/). This file contains the English texts. German texts are authoritative; the other languages are courtesy translations.
+
 ## Key links:
 - [Index](https://idroot.org/en/index.html)
+- [Service Status](https://idroot.org/en/status.html)
 - [Legal Notice](https://idroot.org/en/legal.html)
 - [Privacy Policy](https://idroot.org/en/privacy-policy.html)
 - [Terms of Service](https://idroot.org/en/terms.html)
 - [Developers & Businesses](https://idroot.org/en/developers.html)
+- [IDroot Authenticator](https://idroot.org/authenticator/en/)
+- [IDroot Authenticator source code](https://github.com/arcanis2k3/Authenticator)
+
+# Full page texts (English)
+
+## IDroot Authenticator
+URL: https://idroot.org/authenticator/en/
+
+Android app
+
+### IDroot Authenticator
+
+A free, open source 2FA app for Android. One-time codes and short notes stay on your device, in an encrypted vault.
+
+**Early access:** ready to use today, fully open source, and not in the Google Play Store yet. The app creates no account and has no internet permission.
+
+#### Features
+
+- Vault encrypted with AES-256-GCM, unlocked by password (scrypt) or biometrics.
+- HOTP and TOTP codes, compatible with Google Authenticator.
+- Add entries by QR code, image, or manually. Import from 2FAS, Authy, andOTP, FreeOTP, Google Authenticator, Microsoft Authenticator, Steam and others.
+- Secure notes in the same vault, for example Wi-Fi passwords.
+- Screen capture prevention, tap to reveal, light, dark and AMOLED themes.
+- Encrypted or plaintext export, and automatic backups to a location you choose.
+
+#### Open source, open to review
+
+The full source code is public under the GPL-3.0 license. Read it, build it yourself, or check what the app can do before you install it. IDroot Authenticator is a fork of Aegis Authenticator. It requests no internet permission, so it cannot send your vault anywhere.
+
+[Source code on GitHub](https://github.com/arcanis2k3/Authenticator) · [All releases](https://github.com/arcanis2k3/Authenticator/releases)
+
+#### Download
+
+The current signed build is 3.5.4-idroot. This is an early-access release: complete and ready to use, but not on the Play Store or F-Droid yet. Google Play signs with a different key, so switching to a store version later may require reinstalling. Export your vault first.
+
+[Download from GitHub](https://github.com/arcanis2k3/Authenticator/releases/tag/v3.5.4-idroot)
+
+Application id: `org.idroot.authenticator`
+
+GitHub release signing certificate SHA-256
+
+`5E:4A:D4:D4:84:AF:36:C8:66:B5:9C:FF:4A:54:09:8E:CC:7E:30:05:64:E4:E7:3F:B9:B8:14:9C:1A:20:63:2C`
+
+#### About
+
+IDroot Authenticator is a fork of Aegis Authenticator and keeps its vault format, so Aegis backups still import. It is licensed under GPL-3.0 and is not affiliated with Beem Development. It is maintained by Sebastian Fleckenstein.
+
+[Privacy policy](https://idroot.org/authenticator/en/privacy) · [Terms of use](https://idroot.org/authenticator/en/terms) · [Source code](https://github.com/arcanis2k3/Authenticator) · [All releases](https://github.com/arcanis2k3/Authenticator/releases)
+
+## IDroot Authenticator: Privacy Policy
+URL: https://idroot.org/authenticator/en/privacy
+
+IDroot Authenticator
+
+### Privacy Policy
+
+Last updated: 27 November 2026 · Governing law: Federal Republic of Germany · **The [German version](https://idroot.org/authenticator/de/privacy) of this policy is authoritative.**
+
+This policy covers only the Android app **IDroot Authenticator** (`org.idroot.authenticator`). It does not cover verified handles, the dashboard, or identity checks on idroot.org. That service has its own [privacy policy](https://idroot.org/en/privacy-policy.html).
+
+#### Plain language
+
+The app generates one-time codes and can keep short notes on the device. It has no account, no advertising, and no analytics. The vault is not sent to IDroot. The app has no internet permission, so it cannot upload the vault by itself. Data leaves the device only if you export it, copy it, share it, or turn on an Android backup. This policy is stored in the app and does not need a network connection to read.
+
+#### 1. Controller
+
+**Sebastian Fleckenstein**
+
+Erthalstr. 6
+
+97816 Lohr am Main, Germany
+
+Email: [contact@idroot.org](mailto:contact@idroot.org)
+
+The app is operated by a private individual. No data protection officer is appointed. Questions about this policy go to the address above.
+
+#### 2. What the controller does not receive
+
+IDroot Authenticator is a fork of Aegis and runs without a user account. The controller does not receive:
+
+- vault contents, secrets, one-time codes, or the vault password
+- biometric samples
+- camera images
+- an advertising or analytics identifier
+- crash reports
+
+There is no IDroot server for this app. No legal basis for a transfer to the controller is needed, because that transfer does not happen.
+
+#### 3. Data that stays on the device
+
+This data is created locally and stays there unless you send it somewhere yourself:
+
+- **Vault** with account names, issuers, secrets, settings, and short notes: generates one-time codes and keeps notes such as Wi-Fi passwords. Encrypted with a password (AES-256-GCM, scrypt). Without a password it is not encrypted, which the app advises against.
+- **Biometric unlock**: the system unlocks a key in the Android Keystore. The app does not store a fingerprint or face image.
+- **Camera or a picked image**: reads a QR code once. No video stream is stored or sent.
+- **Clipboard**: only when you copy a code or a note, or start an import from the clipboard.
+- **Exports and automatic backups**: only to a location you choose through the system. A notes export contains notes and no codes. A code export contains no notes.
+- **Local audit log**: records actions inside the app. It stays in the app database.
+- **Lock notice**: a local notification, if you use one. It does not contact a server.
+
+Android device-to-device transfer is always possible. Android cloud backup is off and includes the vault only if you enable it for an encrypted vault. The device's backup provider then processes the file, not IDroot. An encrypted vault is only as safe as its password.
+
+#### 4. Permissions
+
+- **Camera**, not required: scan QR codes.
+- **Biometrics**: optional unlock through Android.
+- **Vibration**: feedback on the device.
+- **Boot completed**: refresh the quick-settings tile. Nothing is sent.
+
+The app does not request an internet permission.
+
+#### 5. Other parties
+
+- **Android, the device maker, and any cloud-backup transport you use**, once you allow a system or cloud backup.
+- **GitHub**, when you download the source, these texts, or an APK from GitHub. GitHub's own privacy policy applies.
+- **idroot.org**, when you open the website in a browser. The website policy applies, not this one.
+- **Icon packs** you import remain local files.
+
+The app does not sell data and does not show ads.
+
+#### 6. Retention and deletion
+
+The controller does not store the vault. Deleting it means deleting the vault in the app, deleting export files wherever you saved them, and uninstalling the app. System backups also have to be removed with the device provider. The controller cannot reset a forgotten vault password.
+
+#### 7. Your rights
+
+Where the GDPR applies to processing by the controller, you have the rights of access, rectification, erasure, restriction, portability, and objection, and the right to withdraw consent. The controller cannot fulfil those rights for vault data it does not hold. You may lodge a complaint with a supervisory authority. For the controller's residence that is the Bavarian state office for data protection supervision (Bayerisches Landesamt für Datenschutzaufsicht).
+
+#### 8. Children
+
+The app is not directed at children. It does not ask for an age, because it creates no account.
+
+#### 9. Changes
+
+The current text is in the [app repository](https://github.com/arcanis2k3/Authenticator/blob/master/docs/legal/privacy.en.md). Continuing to use the app after a change means you have noticed it. The website policy for handles can change separately.
+
+## IDroot Authenticator: Terms of Use
+URL: https://idroot.org/authenticator/en/terms
+
+IDroot Authenticator
+
+### Terms of Use
+
+Last updated: 27 November 2026 · Governing law: Federal Republic of Germany · **The [German version](https://idroot.org/authenticator/de/terms) of these terms is authoritative.**
+
+#### Plain language
+
+IDroot Authenticator is a free app for one-time codes and short notes. It is not the handle service and it is not an account. You keep the vault. If you lose the password or the backup, you lose the codes and the notes. There is no promise that the app is error-free or will stay available. These terms are stored in the app and do not need a network connection to read.
+
+#### 1. Operator
+
+**Sebastian Fleckenstein**
+
+Erthalstr. 6
+
+97816 Lohr am Main, Germany
+
+Email: [contact@idroot.org](mailto:contact@idroot.org)
+
+The app is offered by a private individual, not a company, voluntarily and without a fee. This is not the contract for verified handles on idroot.org. The [website terms](https://idroot.org/en/terms.html) cover that service.
+
+#### 2. The app
+
+IDroot Authenticator generates HOTP and TOTP codes on an Android device. It is a fork of Aegis Authenticator by Beem Development, signed separately, and not affiliated with Beem Development. The source code is under the GNU General Public License version 3. The [license](https://github.com/arcanis2k3/Authenticator/blob/master/LICENSE) controls where it is mandatory.
+
+The app creates no account, asks for no identity check, and does not contact an IDroot server. Short notes stay in the same vault. A notes export contains no codes, and a code export contains no notes.
+
+#### 3. Your responsibility
+
+You decide whether the vault is encrypted with a password. Without a password it is not encrypted. The operator cannot recover a forgotten password and cannot unlock accounts you hold with other services.
+
+Backups, exports, and the device clock are yours to keep. A wrong clock produces wrong codes. A plaintext export can be read by anyone who reaches the file or the clipboard. Device-to-device transfer can take the vault with it. Android cloud backup does that only if you turn it on.
+
+You use the app only for accounts you are allowed to control. You do not use it to break into accounts that are not yours, and you do not distribute a changed build that looks as if it came from the operator or from Beem Development unless you say that it is a fork.
+
+#### 4. No warranty of quality
+
+The app is provided as it is. There is no promise of availability, fitness for a particular service, or error-free codes. Services where you use the codes may change their process or lock the account. The GitHub download may disappear.
+
+#### 5. Liability
+
+Claims for intent and gross negligence, for injury to life, body, or health, under the German Product Liability Act, and for a guarantee that was actually given are not limited.
+
+For slight negligence the operator is liable only for breach of an essential duty and only for foreseeable damage typical of this kind of app. Otherwise liability is excluded. The GPL's liability terms still apply where they do not fall below mandatory law.
+
+#### 6. Changes and law
+
+The current text is in the [app repository](https://github.com/arcanis2k3/Authenticator/blob/master/docs/legal/terms.en.md). Consumers keep the mandatory rules of the country where they usually live. Otherwise the law of the Federal Republic of Germany applies, without the UN Convention on Contracts for the International Sale of Goods. If the user is a merchant, a public-law entity, or a public special fund, the courts at the operator's residence have jurisdiction.
+
+## idroot.org: Legal Notice
+URL: https://idroot.org/en/legal.html
+
+Legal
+
+### Legal Notice
+
+Last updated: May 3, 2026 · GDPR compliant · Governing law: Federal Republic of Germany · **The German version of this Legal Notice is authoritative. In case of discrepancy between language versions, the German version shall prevail.**
+
+#### Responsible for Content
+
+**Sebastian Fleckenstein**
+
+Erthalstr. 6.
+
+97816 Lohr am Main, Germany
+
+Email: [contact@idroot.org](mailto:contact@idroot.org)
+
+This service is operated by a private individual.
+
+## idroot.org: Privacy Policy
+URL: https://idroot.org/en/privacy-policy.html
+
+Legal
+
+### Privacy Policy
+
+Last updated: June 02, 2026 · GDPR compliant · Governing law: Federal Republic of Germany · **The German version of this Privacy Policy is authoritative. In case of discrepancy between language versions, the German version shall prevail.**
+
+**Plain-language summary:** We collect the data necessary to run this service and ensure its security. We do not sell your data. We do not run advertising. While identity verification is processed by Didit, we store certain identification details in our secure server logs for security reasons. You can also opt-in to store your verified details for public profile use. You can request deletion of your data at any time.
+
+#### 1. Controller
+
+**Sebastian Fleckenstein**
+
+Erthalstr. 6.
+
+97816 Lohr am Main, Germany
+
+Email: [contact@idroot.org](mailto:contact@idroot.org)
+
+This service is operated by a private individual. No Data Protection Officer (DPO) is required or appointed. For all data protection enquiries, please use the contact above.
+
+#### 2. Applicable law
+
+Processing is governed by Regulation (EU) 2016/679 (GDPR), the Bundesdatenschutzgesetz (BDSG), and the Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG).
+
+#### 3. Data we collect and why
+
+##### 3.1 Handle registration and account creation
+
+When you register a handle, a user account is created on the idroot.org platform. The following data is collected and stored:
+
+Data | Purpose | Legal basis (GDPR) | Retention
+AT Protocol DID | Link handle to your verified identity; provision DNS TXT record | Art. 6(1)(b) — contract | Duration of account + 30 days
+Chosen username / handle | Reserve and provision your handle | Art. 6(1)(b) — contract | Duration of account + 30 days
+Didit verification status & timestamp | Confirm a real, unique person owns the handle; prevent duplicate registrations | Art. 6(1)(b) — contract; Art. 6(1)(f) — legitimate interest | Duration of account + 30 days
+Date and record of acceptance of Terms of Service | Legal compliance; documentation of contractual consent | Art. 6(1)(c) — legal obligation; Art. 6(1)(b) — contract | Duration of account + 30 days
+Email address | Notifications about changes to Terms of Service and Privacy Policy; monthly newsletter (only with explicit consent) | Art. 6(1)(b) — contract (account notifications); Art. 6(1)(a) — consent (newsletter) | Duration of account + 30 days
+Verified Real Name & Address (Opt-in) | Display on public profile; allow other providers to verify your identity without re-verification | Art. 6(1)(a) — consent | Until consent is withdrawn
+
+##### 3.1.1 AT Protocol authentication and session
+
+To link your AT Protocol account with idroot.org, an authenticated session with your AT Protocol PDS (Personal Data Server) is established. This can be done via one of the following methods:
+
+- **Password / App Password:** Used exclusively to create the AT Protocol session and not stored afterwards.
+- **OAuth:** Access is via the `atproto` scope whenever possible, which is limited to authentication and reading basic profile data. If this function is not implemented by your provider, we request full access.
+
+The following data is processed as part of the authentication:
+
+Data | Purpose | Legal basis (GDPR) | Retention
+Password / App Password | Creation of the AT Protocol session | Art. 6(1)(b) — contract | Not stored after session creation
+Access Token / Refresh Token | Maintaining the authenticated session | Art. 6(1)(b) — contract | Duration of the active session
+Email address (via AT Protocol `getSession`) | Transmitted by the AT Protocol PDS during the authentication process and stored for account notifications (see 3.1) | Art. 6(1)(b) — contract | Duration of account + 30 days
+
+We only request the data necessary for authentication and account creation. We do not perform any actions (e.g. posts, follows) on your behalf without you explicitly triggering them in the application.
+
+User account data is stored on the idroot.org backend, hosted on IONOS SE infrastructure in Germany (see § 6.3). Account management is available at dashboard.idroot.org.
+
+**We do not store identity document images, facial scan data, or any other biometric data.** This is processed exclusively by Didit.
+
+##### 3.2 Server logs
+
+Server logs are generated on infrastructure hosted by IONOS SE (see § 6.3). This server automatically records IP address, timestamp, HTTP method, URL, response code, and user agent for each request.
+
+In addition, for security reasons, we record identification details provided during the verification process, including **Full Name, Address, and ID Document Number**.
+
+**Legal basis:** Art. 6(1)(f) GDPR — legitimate interest in system security and legal compliance (§ 100 TKG). Retained for **90 days**, then automatically deleted.
+
+##### 3.3 Web analytics
+
+We use **Cloudflare Web Analytics** — cookieless, no personal identifiers, no cross-site tracking. Only anonymised aggregate data (page views, country-level, referrers). **Legal basis:** Art. 6(1)(f) GDPR — legitimate interest. No consent banner required.
+
+#### 4. What we do not collect
+
+We do not collect or store images of identity documents or biometric data; track users across websites; use advertising cookies or third-party marketing trackers; sell, rent, or share personal data commercially; or profile users or make automated decisions with legal effects.
+
+#### 5. Cookies
+
+idroot.org does not set tracking or analytics cookies. Cloudflare may set strictly necessary technical cookies as part of its CDN/security infrastructure; these do not require consent under applicable law.
+
+#### 6. Data Processors and Third Parties
+
+##### 6.1 Didit (identity verification)
+
+**Didit**
+
+C/ Nàpols 227, Barcelona, Spain
+
+Contact: [hello@didit.me](mailto:hello@didit.me)
+
+Privacy policy: [didit.me/en/terms/privacy-policy/](https://didit.me/en/terms/privacy-policy/)
+
+Didit acts as a **data processor** under a Data Processing Agreement (Art. 28 GDPR). When you verify your identity, your ID document and biometric (facial scan) data are processed by Didit. We receive only a pass/fail outcome and a timestamp. Didit stores verification data by default in the EU (AWS infrastructure). Didit is ISO 27001 certified and GDPR-compliant.
+
+Data processed by Didit may be transferred outside the EEA. Such transfers are governed by Standard Contractual Clauses (Art. 46(2)(c) GDPR) and/or applicable adequacy decisions.
+
+##### 6.2 Cloudflare (DNS, CDN, security, analytics)
+
+**Cloudflare, Inc.**
+
+101 Townsend St, San Francisco, CA 94107, USA
+
+EU representative and German contact point:
+
+**Cloudflare Germany GmbH**
+
+Rosental 7, c/o Mindspace, 80331 München, Germany
+
+Privacy policy: [cloudflare.com/privacypolicy/](https://cloudflare.com/privacypolicy/)
+
+All web traffic passes through Cloudflare's network. Cloudflare provides DNS, CDN, DDoS protection, and cookieless web analytics. Cloudflare is certified under the EU-US Data Privacy Framework (DPF) and processes personal data (including IP addresses and technical access data) as a data processor under a Data Processing Addendum (DPA). Transfers to the US are made under the EU-US DPF and Standard Contractual Clauses per Art. 46(2)(c) GDPR.
+
+We use Cloudflare Web Analytics, which is cookieless and collects only anonymised aggregate data (page views, country-level, referrers). No personal identifiers are collected via analytics. No consent banner is required for this use. **Legal basis:** Art. 6(1)(f) GDPR — legitimate interest in secure and performant website operation.
+
+Cloudflare may set strictly necessary technical cookies as part of its CDN and security infrastructure. These do not require consent under applicable law (§ 25(2) TDDDG).
+
+##### 6.3 Backend hosting (IONOS SE)
+
+**IONOS SE**
+
+Elgendorfer Straße 57, 56410 Montabaur, Germany
+
+HRB 24498, Amtsgericht Montabaur
+
+Data Protection Officer: [datenschutz@ionos.de](mailto:datenschutz@ionos.de)
+
+The idroot.org backend — including all user account data (DID, handle, verification status, terms acceptance record, optional email) — is hosted on servers operated by IONOS SE in Germany. IONOS SE acts as a **data processor** under an order processing agreement (Art. 28 GDPR). No personal data from the backend is transferred outside the EEA in the course of hosting.
+
+**Legal basis:** Art. 6(1)(b) GDPR — processing necessary for the performance of the contract (handle provisioning and account management); Art. 6(1)(f) GDPR — legitimate interest in secure and reliable infrastructure operation.
+
+##### 6.4 AT Protocol network
+
+When you activate your handle, a public DNS TXT record is created associating your username with your DID. This is public by design — it is how AT Protocol handle resolution works and is not a disclosure of personal data by idroot.org beyond what is inherent to the protocol.
+
+#### 7. International data transfers
+
+Where data is transferred outside the EEA (Cloudflare infrastructure in the US), transfers are made under the EU-US Data Privacy Framework and Standard Contractual Clauses per Art. 46(2)(c) GDPR.
+
+#### 8. Your GDPR rights
+
+Contact [contact@idroot.org](mailto:contact@idroot.org) to exercise any of the following rights. We respond within one month (Art. 12(3) GDPR).
+
+- **Access (Art. 15):** Request confirmation of processing and a copy of your data.
+- **Rectification (Art. 16):** Request correction of inaccurate data.
+- **Erasure (Art. 17):** Request deletion of your data. This will also delete your handle and DNS record.
+- **Restriction (Art. 18):** Request restricted processing in certain circumstances.
+- **Portability (Art. 20):** Request your data in a structured, machine-readable format where processing is based on
+- **Object (Art. 21):** Object to processing based on legitimate interest.
+- **Withdraw consent (Art. 7(3)):** Withdraw consent at any time without affecting the lawfulness of prior processing.
+- **Lodge a complaint (Art. 77):** You may complain to the [BfDI](https://www.bfdi.bund.de) (German Federal Commissioner for Data Protection) or the supervisory authority in your EU member state.
+
+#### 9. Data security
+
+We implement TLS encryption in transit, access controls, server-side encryption at rest, and automated log deletion. In the event of a breach likely to risk your rights, we will notify the competent supervisory authority within 72 hours and affected individuals where required (Art. 33–34 GDPR).
+
+#### 10. Children
+
+Identity verification requires a government-issued ID and users must meet the applicable minimum age. We do not knowingly collect data from children below this threshold and will delete such data if discovered.
+
+#### 11. Changes to this Privacy Policy
+
+We may update this Privacy Policy at any time. Changes will be posted here with an updated date. Where changes are material, we will make reasonable efforts to notify users who have provided an email address.
+
+#### 12. Contact
+
+**Sebastian Fleckenstein**
+
+Erthalstr. 6.
+
+97816 Lohr am Main, Germany
+
+Email: [contact@idroot.org](mailto:contact@idroot.org)
+
+## idroot.org: Terms of Service
+URL: https://idroot.org/en/terms.html
+
+Legal
+
+### Terms of Service
+
+Last updated: May 31, 2026 · Governing law: Federal Republic of Germany · **The German version of these Terms is authoritative. In case of discrepancy between language versions, the German version shall prevail.**
+
+**Plain-language summary:** idroot.org is a community-funded service run by a private individual. It provides verified AT Protocol handles. There are no guarantees of uptime, permanence, or continuity. Use it at your own risk, and please be a decent human being.
+
+#### 1. Operator
+
+**Sebastian Fleckenstein**
+
+Erthalstr. 6.
+
+97816 Lohr am Main, Germany
+
+Email: [contact@idroot.org](mailto:contact@idroot.org)
+
+This Service is operated by a private individual, not a company. It is provided as a community project on a voluntary, non-commercial basis, funded by voluntary donations.
+
+#### 2. Description of the Service
+
+idroot.org provides verified AT Protocol handles in the format **@username.idroot.org** to users who have successfully completed identity verification.
+
+The Service works as follows:
+
+- **Identity verification.** The user completes identity verification via Didit. Upon a successful outcome, a user account is created on the idroot.org platform (powered by the Bapu backend, operated by the same controller).
+- **Handle assignment.** The verified handle is assigned immediately and permanently linked to the user's AT Protocol DID. There is no time-limited reservation window — the handle is yours upon verification.
+- **Activation.** The user may activate the handle directly via the idroot.org dashboard (dashboard.idroot.org) or by updating their AT Protocol profile settings (e.g. Bluesky Settings → Change handle) to point to the issued handle.
+- **Account management.** A user account at dashboard.idroot.org is required to manage your handle. Through the dashboard, you may change your handle to a different available username, or release your handle entirely.
+
+The Service specifically: verifies user identity via Didit; provisions a DNS TXT record linking your username to your AT Protocol DID; creates and maintains a user account for handle management; and confirms handle activation by verifying your AT Protocol profile has been updated.
+
+#### 3. Eligibility
+
+You must meet the minimum age required by your jurisdiction to enter into a binding agreement and to submit to identity verification. In all cases you must be at least 16 years of age. You must be able to complete identity verification with a valid government-issued photo ID and must not be located in a jurisdiction where use of this Service is prohibited by law.
+
+#### 4. Handle Assignment and Activation
+
+Upon successful identity verification, your chosen handle is assigned immediately. The DNS TXT record is provisioned without delay. You may activate the handle via dashboard.idroot.org or directly through your AT Protocol client (e.g. Bluesky Settings → Change handle). There is no time-limited reservation window.
+
+You may change your active handle to a different available username at any time through dashboard.idroot.org, subject to availability. You may also release your handle at any time; released handles become available to other verified users.
+
+#### 5. Acceptable use
+
+You agree not to use the Service to impersonate any person, organisation, or brand; register handles that are defamatory, obscene, hateful, or unlawful; circumvent or manipulate the identity verification process; register handles on behalf of third parties without their consent; claim handles in bulk or automated fashion; or violate the laws of Germany or your country of residence.
+
+#### 6. One handle per verified identity
+
+Each verified identity is entitled to one active handle at a time. Attempting to register multiple handles through repeated or fraudulent verification is prohibited and may result in permanent suspension.
+
+#### 7. Suspension and termination
+
+**Important:** The operator reserves the right to suspend, revoke, or delete any handle at any time, with or without prior notice, and without stating a reason. You have no legal entitlement to permanent retention of a handle. Handles are provisioned on a best-effort, goodwill basis.
+
+#### 8. No guarantee of service continuity
+
+The Service is provided **"as is"** and **"as available"** without warranty of any kind. The operator does not guarantee continuous or error-free operation, indefinite availability, preservation of handles if the Service is discontinued, or any specific level of DNS uptime. If the Service is to be discontinued, the operator will make reasonable efforts to provide advance notice but is under no legal obligation to do so.
+
+#### 9. Donations
+
+The Service is funded by voluntary donations. Donations confer no rights, entitlements, priority, or guarantees of any kind. A donation does not constitute a contract for services. Donations are non-refundable.
+
+#### 10. Third-Party Services
+
+The Service integrates with the following third-party services:
+
+**Didit** (C/ Nàpols 227, Barcelona, Spain; hello@didit.me) — identity verification. Didit processes your identity document and biometric data as a data processor under a Data Processing Agreement. The operator receives only a pass/fail verification outcome.
+
+**Cloudflare, Inc.** (101 Townsend St, San Francisco, CA 94107, USA; EU representative: Cloudflare Germany GmbH, Rosental 7, c/o Mindspace, 80331 München, Germany) — DNS, CDN, DDoS protection, and web analytics. All web traffic passes through Cloudflare's network.
+
+**IONOS SE** (Elgendorfer Straße 57, 56410 Montabaur, Germany; HRB 24498, Amtsgericht Montabaur) — server hosting for the idroot.org backend. User account data and handle records are stored on IONOS-hosted infrastructure.
+
+The operator is not responsible for the availability, conduct, or data practices of these third-party services. Each provider's own terms and privacy policies apply to their respective processing activities.
+
+#### 11. Limitation of liability
+
+To the maximum extent permitted by applicable law, the operator shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of or inability to use the Service, including loss of a handle, loss of followers, or disruption to your AT Protocol identity.
+
+#### 12. Governing law and jurisdiction
+
+These Terms are governed by the laws of the **Federal Republic of Germany**. Any disputes shall be subject to the exclusive jurisdiction of the competent courts in Germany. EU consumers may also bring proceedings in their country of residence under applicable EU consumer protection law.
+
+#### 13. Changes to these Terms
+
+The operator may modify these Terms at any time. Changes will be posted on this page with an updated date. Continued use of the Service after changes are posted constitutes acceptance.
+
+#### 14. Contact / Impressum
+
+**Sebastian Fleckenstein**
+
+Erthalstr. 6.
+
+97816 Lohr am Main, Germany
+
+Email: [contact@idroot.org](mailto:contact@idroot.org)
+
+Responsible for content pursuant to § 18 Abs. 2 MStV: **Sebastian Fleckenstein**, address as above.
+
+## idroot.org: Developers & Businesses
+URL: https://idroot.org/en/developers.html
+
+Partners & Developers
+
+### Developers & Businesses
+
+**Coming Soon:** We are building the infrastructure to allow third-party developers and businesses to leverage idroot.org's identity verification system.
+
+#### Upcoming APIs
+
+We are developing a suite of REST APIs that will allow you to:
+
+- Verify if a specific handle is ID-verified.
+- Retrieve public profile information for opted-in users.
+- Integrate our identity verification flow directly into your application.
+
+#### OAuth Server
+
+Our upcoming OAuth 2.0 / OpenID Connect (OIDC) server will enable a "Login with idroot.org" feature. This will allow your users to:
+
+- Prove their identity to your service without sharing sensitive documents.
+- Grant your application access to their verified identity status.
+- Seamlessly connect their AT Protocol identity with your platform.
+
+#### Why partner with idroot.org?
+
+By integrating with idroot.org, you can reduce fraud, ensure your users are real people, and build trust in your community—all while respecting user privacy.
+
+**Interested?** If you are a developer or business interested in early access to our APIs or OAuth server, please reach out to us via the [feedback form](https://idroot.org/en/feedback.html).
+
+## idroot.org: Service Status
+URL: https://idroot.org/en/status.html
+
+System
+
+### Service Status
+
+##### All Systems Operational
+
+The IDroot infrastructure and services are running smoothly. Alpha testing concluded successfully on September 18, 2026.
+
+**Status Update:** The first Alpha test phase of IDroot was completed successfully on **18 September 2026**. All core systems are operational as we prepare for the IDroot Identity Hub Closed Beta.
+
+#### Incident History
+
+September 18, 2026
+
+**Milestone:** The initial Alpha test phase has officially concluded with all test objectives successfully met. Development of the Identity Hub is underway.
+
+June 1, 2026
+
+**Resolved:** OAuth login delays and handle provisioning issues have been fully resolved.
+
+May 31, 2026
+
+**Resolved:** Intermittent authentication failures reported by users using specific AT Protocol PDS providers. Monitoring remains in place.
+
+Last generated: 2026-12-14
