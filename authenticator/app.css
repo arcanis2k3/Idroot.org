@@ -1,0 +1,27 @@
+.legal-container a.btn-primary,
+.legal-container a.btn-primary:hover {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.7rem 1.5rem;
+}
+.legal-container .cert-box {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  margin: 0 0 1rem;
+}
+.legal-container .cert-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-faint);
+  margin-bottom: 0.4rem;
+}
+.legal-container .cert-box code {
+  display: block;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
