@@ -293,6 +293,171 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/ja/legal.html"/>
   </url>
   <url>
+    <loc>https://idroot.org/authenticator/en/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/de/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/es/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/pt/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/ja/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/en/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/de/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/es/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/pt/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/ja/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/privacy"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/en/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/terms"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/de/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/terms"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/es/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/terms"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/pt/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/terms"/>
+  </url>
+  <url>
+    <loc>https://idroot.org/authenticator/ja/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://idroot.org/authenticator/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://idroot.org/authenticator/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://idroot.org/authenticator/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://idroot.org/authenticator/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://idroot.org/authenticator/ja/terms"/>
+  </url>
+  <url>
     <loc>https://idroot.org/.well-known/security.txt</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
