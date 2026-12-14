@@ -28,10 +28,14 @@
 </nav>
 <div class="legal-container">
 <div class="doc-label">Android-App</div>
-<div class="doc-h1">IDroot Authenticator</div>
+<div class="doc-h1"><img src="/authenticator/icon.png" alt="" width="48" height="48" style="vertical-align:middle;border-radius:12px;margin-right:12px" />IDroot Authenticator</div>
 <p class="doc-p">Eine kostenlose Open-Source-2FA-App für Android. Einmalcodes und kurze Notizen bleiben auf deinem Gerät, in einem verschlüsselten Tresor.</p>
 <div class="highlight-box">
-<strong>Getrennt vom Handle-Dienst:</strong> Die App legt kein Konto an und hat keine Internetberechtigung.
+<strong>Früher Zugang:</strong> schon heute einsatzbereit, vollständig Open Source und noch nicht im Google Play Store. Die App legt kein Konto an und hat keine Internetberechtigung.
+</div>
+<div class="app-shots" style="display:flex;gap:16px;flex-wrap:wrap;margin:24px 0">
+<img src="/authenticator/screenshot-main.png" alt="Hauptbildschirm von IDroot Authenticator mit Einmalcodes" loading="lazy" style="max-width:260px;width:100%;height:auto;border-radius:16px" />
+<img src="/authenticator/screenshot-settings.png" alt="Einstellungen von IDroot Authenticator" loading="lazy" style="max-width:260px;width:100%;height:auto;border-radius:16px" />
 </div>
 <div class="doc-h2">Funktionen</div>
 <ul class="doc-p">
@@ -42,8 +46,11 @@
 <li>Schutz vor Bildschirmaufnahmen, Antippen zum Anzeigen, helles, dunkles und AMOLED-Design.</li>
 <li>Verschlüsselter oder unverschlüsselter Export und automatische Backups an einen Ort deiner Wahl.</li>
 </ul>
+<div class="doc-h2">Open Source, offen zur Prüfung</div>
+<p class="doc-p">Der gesamte Quellcode ist öffentlich und steht unter der GPL-3.0-Lizenz. Lies ihn, baue die App selbst oder prüfe vor der Installation, was sie kann. IDroot Authenticator ist ein Fork von Aegis Authenticator. Die App fordert keine Internetberechtigung an und kann deinen Tresor deshalb nirgendwohin senden.</p>
+<p class="doc-p"><a href="https://github.com/arcanis2k3/Authenticator" target="_blank" rel="noopener">Quellcode auf GitHub</a> · <a href="https://github.com/arcanis2k3/Authenticator/releases" target="_blank" rel="noopener">Alle Releases</a></p>
 <div class="doc-h2">Download</div>
-<p class="doc-p">Der aktuelle signierte Build ist 3.5.4-idroot. Die App ist noch nicht im Play Store oder bei F-Droid verfügbar.</p>
+<p class="doc-p">Der aktuelle signierte Build ist 3.5.4-idroot. Dies ist ein Release für den frühen Zugang: vollständig und einsatzbereit, aber noch nicht im Play Store oder bei F-Droid. Google Play signiert mit einem anderen Schlüssel, ein späterer Wechsel zur Store-Version kann daher eine Neuinstallation erfordern. Exportiere vorher deinen Tresor.</p>
 <!-- PLAY STORE: when the app is live, delete the "noch nicht im Play Store" sentence above and uncomment the button below.
 <p class="doc-p"><a href="https://play.google.com/store/apps/details?id=org.idroot.authenticator" class="btn-primary" target="_blank" rel="noopener">Jetzt bei Google Play</a></p>
 Also list the Play App Signing SHA-256 next to the GitHub signing fingerprint below; it differs from the GitHub release key. -->
