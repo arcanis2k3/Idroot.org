@@ -42,12 +42,14 @@ We pass the counter-notice to the person who reported. If they do not start lega
 
 **8. Other infringements and abuse.** For other unlawful content (for example personality rights or criminal content), use the same address abuse@idroot.org. Please describe what you saw, say where it can be found and explain why the content is unlawful. [CONFIRM with a specialist lawyer: details a report must contain under the Digital Services Act.]
 
-**9. Note.** This page is not legal advice. If you are unsure whether content infringes your rights, get legal advice.
+**9. Orders from courts and authorities.** Courts and authorities that order blocking, deletion or disclosure of data send the order to [ADD: address, for example legal@idroot.org]. Please state the case reference, the legal basis, the exact scope and the account or file identifier. We cannot decrypt or hand over encrypted content. What we can and cannot do is set out in the Terms, section 15.12, and in the Privacy Policy, section 13.11.
+
+**10. Note.** This page is not legal advice. If you are unsure whether content infringes your rights, get legal advice.
 
 ---
 
 ### Notes on adding this page (not for publication)
 - **Footer:** Put a link "Copyright and reports" to this page in the footer of the sign-in page and of the Drive.
-- **Terms:** Refer to this page in 15.10 or 15.4.
+- **Terms:** Sections 15.4 and 15.10 refer to this page; section 15.12 covers orders.
 - **US registration:** Registering a designated agent with the US Copyright Office is a condition of the US safe harbor. The footer notice alone is not enough. The address is public. A PO box is not accepted; a department or a service provider can be named as the agent.
-- **Technical:** Blocking an identified file or share must work without reading content (block by file identifier).
+- **Technical:** Blocking an identified file or share must work without reading content (block by file identifier). For orders, you need a way to block or delete a whole account and its files without reading content.

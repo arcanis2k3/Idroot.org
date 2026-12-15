@@ -42,12 +42,14 @@ Wir leiten die Gegendarstellung an die meldende Person weiter. Erhebt sie nicht 
 
 **8. Andere Rechtsverletzungen und Missbrauch.** Für andere rechtswidrige Inhalte (zum Beispiel Persönlichkeitsrechte oder strafbare Inhalte) nutzen Sie dieselbe Adresse abuse@idroot.org. Bitte beschreiben Sie, was Sie gesehen haben, nennen Sie, wo es zu finden ist, und begründen Sie, warum der Inhalt rechtswidrig ist. [BITTE MIT FACHANWALT KLÄREN: Angaben, die eine Meldung nach dem Digital Services Act enthalten muss.]
 
-**9. Hinweis.** Diese Seite ist keine Rechtsberatung. Bei Zweifeln, ob ein Inhalt Ihre Rechte verletzt, holen Sie sich rechtlichen Rat.
+**9. Anordnungen von Gerichten und Behörden.** Gerichte und Behörden, die eine Sperrung, Löschung oder Herausgabe von Daten anordnen, senden die Anordnung an [BITTE ERGÄNZEN: Adresse, z. B. legal@idroot.org]. Bitte nennen Sie das Aktenzeichen, die Rechtsgrundlage, den genauen Umfang und die Konto- oder Datei-Kennung. Wir können verschlüsselte Inhalte nicht entschlüsseln und nicht herausgeben. Was wir tun können und was nicht, steht in den Nutzungsbedingungen, Ziffer 15.12, und in der Datenschutzerklärung, Abschnitt 13.11.
+
+**10. Hinweis.** Diese Seite ist keine Rechtsberatung. Bei Zweifeln, ob ein Inhalt Ihre Rechte verletzt, holen Sie sich rechtlichen Rat.
 
 ---
 
 ### Hinweise zur Einbindung (nicht für die Veröffentlichung)
 - **Footer:** In den Footer der Anmeldeseite und des Drive den Link „Urheberrecht und Meldungen“ auf diese Seite setzen.
-- **Nutzungsbedingungen:** In Ziffer 15.10 oder 15.4 auf diese Seite verweisen.
+- **Nutzungsbedingungen:** Ziffern 15.4 und 15.10 verweisen auf diese Seite; Ziffer 15.12 regelt Anordnungen.
 - **US-Registrierung:** Die Eintragung eines benannten Vertreters beim U.S. Copyright Office ist Voraussetzung für den US-Haftungsausschluss (Safe Harbor). Der Footer-Hinweis allein genügt nicht. Die Anschrift ist öffentlich. Ein Postfach reicht nicht; eine Stelle oder ein Dienstleister kann als Vertreter benannt werden.
-- **Technik:** Die Sperrung einer bezeichneten Datei oder Freigabe muss ohne Lesen des Inhalts möglich sein (Datei-Kennung sperren).
+- **Technik:** Die Sperrung einer bezeichneten Datei oder Freigabe muss ohne Lesen des Inhalts möglich sein (Datei-Kennung sperren). Für Anordnungen braucht es einen Weg, ein ganzes Konto und seine Dateien zu sperren oder zu löschen, ohne Inhalte zu lesen.
