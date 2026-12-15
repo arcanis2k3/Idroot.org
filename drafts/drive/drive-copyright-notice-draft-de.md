@@ -38,18 +38,18 @@ Wer vorsätzlich falsche Angaben macht, kann auf Schadensersatz haften.
 
 Wir leiten die Gegendarstellung an die meldende Person weiter. Erhebt sie nicht innerhalb von [BITTE MIT FACHANWALT KLÄREN: Frist; nach US-Recht 10 bis 14 Werktage] Klage, stellen wir den Inhalt wieder her. Eine Person prüft jede Entscheidung.
 
-**7. Wiederholte Verletzungen.** Konten, die wiederholt gegen Urheberrechte verstößen, sperren oder kündigen wir in angemessenen Fällen nach den Nutzungsbedingungen, Ziffer 15.4 und Ziffer 7. [BITTE FESTLEGEN: Was als wiederholt gilt, zum Beispiel drei bestätigte Meldungen innerhalb von [X] Monaten.]
+**7. Wiederholte Verletzungen.** Konten, die wiederholt gegen Urheberrechte verstößen, sperren oder kündigen wir in angemessenen Fällen nach den Drive-Nutzungsbedingungen, Ziffer 5, und den Hauptbedingungen, § 7. [BITTE FESTLEGEN: Was als wiederholt gilt, zum Beispiel drei bestätigte Meldungen innerhalb von [X] Monaten.]
 
 **8. Andere Rechtsverletzungen und Missbrauch.** Für andere rechtswidrige Inhalte (zum Beispiel Persönlichkeitsrechte oder strafbare Inhalte) nutzen Sie dieselbe Adresse abuse@idroot.org. Bitte beschreiben Sie, was Sie gesehen haben, nennen Sie, wo es zu finden ist, und begründen Sie, warum der Inhalt rechtswidrig ist. [BITTE MIT FACHANWALT KLÄREN: Angaben, die eine Meldung nach dem Digital Services Act enthalten muss.]
 
-**9. Anordnungen von Gerichten und Behörden.** Gerichte und Behörden, die eine Sperrung, Löschung oder Herausgabe von Daten anordnen, senden die Anordnung an [BITTE ERGÄNZEN: Adresse, z. B. legal@idroot.org]. Bitte nennen Sie das Aktenzeichen, die Rechtsgrundlage, den genauen Umfang und die Konto- oder Datei-Kennung. Wir können verschlüsselte Inhalte nicht entschlüsseln und nicht herausgeben. Was wir tun können und was nicht, steht in den Nutzungsbedingungen, Ziffer 15.12, und in der Datenschutzerklärung, Abschnitt 13.11.
+**9. Anordnungen von Gerichten und Behörden.** Gerichte und Behörden, die eine Sperrung, Löschung oder Herausgabe von Daten anordnen, senden die Anordnung an [BITTE ERGÄNZEN: Adresse, z. B. legal@idroot.org]. Bitte nennen Sie das Aktenzeichen, die Rechtsgrundlage, den genauen Umfang und die Konto- oder Datei-Kennung. Wir können verschlüsselte Inhalte nicht entschlüsseln und nicht herausgeben. Was wir tun können und was nicht, steht in den Drive-Nutzungsbedingungen, Ziffer 12, und in der Drive-Datenschutzerklärung, Ziffer 12.
 
 **10. Hinweis.** Diese Seite ist keine Rechtsberatung. Bei Zweifeln, ob ein Inhalt Ihre Rechte verletzt, holen Sie sich rechtlichen Rat.
 
 ---
 
 ### Hinweise zur Einbindung (nicht für die Veröffentlichung)
-- **Footer:** In den Footer der Anmeldeseite und des Drive den Link „Urheberrecht und Meldungen“ auf diese Seite setzen.
-- **Nutzungsbedingungen:** Ziffern 15.4 und 15.10 verweisen auf diese Seite; Ziffer 15.12 regelt Anordnungen.
+- **Footer:** In den Footer der Anmeldeseite und des Drive den Link „Urheberrecht und Meldungen“ auf diese Seite setzen, neben den Links zu den Drive-Nutzungsbedingungen und der Drive-Datenschutzerklärung.
+- **Drive-Nutzungsbedingungen:** Ziffern 5 und 11 verweisen auf diese Seite; Ziffer 12 regelt Anordnungen.
 - **US-Registrierung:** Die Eintragung eines benannten Vertreters beim U.S. Copyright Office ist Voraussetzung für den US-Haftungsausschluss (Safe Harbor). Der Footer-Hinweis allein genügt nicht. Die Anschrift ist öffentlich. Ein Postfach reicht nicht; eine Stelle oder ein Dienstleister kann als Vertreter benannt werden.
 - **Technik:** Die Sperrung einer bezeichneten Datei oder Freigabe muss ohne Lesen des Inhalts möglich sein (Datei-Kennung sperren). Für Anordnungen braucht es einen Weg, ein ganzes Konto und seine Dateien zu sperren oder zu löschen, ohne Inhalte zu lesen.
