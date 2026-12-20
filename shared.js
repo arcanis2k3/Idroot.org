@@ -155,3 +155,63 @@ async function handleSubscribe(event) {
     btn.textContent = originalBtnText;
   }
 }
+
+
+// Informational cookie notice (necessary cookies only; no consent preferences).
+function initCookieNotice() {
+  const key = "idroot_cookie_notice_v1";
+  try {
+    if (window.localStorage.getItem(key) === "acknowledged") return;
+  } catch (_) {
+    // If storage is unavailable, show the notice for this page view.
+  }
+
+  const lang = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
+  const copy = {
+    en: ["Your privacy matters", "We use technically necessary cookies to keep idroot.org secure and make essential features work, including login, authentication and account sessions.", "We currently do not use analytics, advertising or marketing cookies.", "Cookie Policy", "Got it"],
+    de: ["Deine Privatsphäre ist uns wichtig", "Wir verwenden technisch notwendige Cookies, um idroot.org sicher zu halten und grundlegende Funktionen wie Login, Authentifizierung und Kontositzungen bereitzustellen.", "Wir verwenden derzeit keine Analyse-, Werbe- oder Marketing-Cookies.", "Cookie-Richtlinie", "Verstanden"],
+    es: ["Tu privacidad importa", "Utilizamos cookies técnicamente necesarias para mantener idroot.org seguro y ofrecer funciones esenciales como el inicio de sesión, la autenticación y las sesiones de cuenta.", "Actualmente no utilizamos cookies de análisis, publicidad ni marketing.", "Política de cookies", "Entendido"],
+    pt: ["A sua privacidade importa", "Utilizamos cookies tecnicamente necessários para manter o idroot.org seguro e oferecer funções essenciais, incluindo login, autenticação e sessões da conta.", "Atualmente não utilizamos cookies de análise, publicidade ou marketing.", "Política de Cookies", "Entendi"],
+    ja: ["プライバシーを大切にしています", "idroot.org の安全性を保ち、ログイン、認証、アカウントセッションなどの必須機能を提供するため、技術的に必要な Cookie を使用します。", "現在、分析、広告、マーケティング Cookie は使用していません。", "Cookie ポリシー", "確認しました"]
+  };
+  const t = copy[lang] || copy.en;
+  const policyLang = ["en", "de", "es", "pt", "ja"].includes(lang) ? lang : "en";
+
+  const style = document.createElement("style");
+  style.textContent = `
+    #idroot-cookie-notice{position:fixed;z-index:99999;left:20px;right:20px;bottom:20px;max-width:760px;margin:0 auto;padding:20px 22px;background:#101b2d;color:#f8fafc;border:1px solid rgba(255,255,255,.14);border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.28);font:14px/1.55 'DM Sans',Arial,sans-serif}
+    #idroot-cookie-notice .cookie-title{font-size:16px;font-weight:700;margin:0 0 6px}
+    #idroot-cookie-notice p{margin:0 0 7px;color:#d7deea}
+    #idroot-cookie-notice a{color:#9fc5ff;text-decoration:underline}
+    #idroot-cookie-notice .cookie-actions{display:flex;justify-content:flex-end;margin-top:13px}
+    #idroot-cookie-notice button{border:0;border-radius:8px;background:#fff;color:#101b2d;font-weight:700;padding:9px 18px;cursor:pointer}
+    @media(max-width:600px){#idroot-cookie-notice{left:12px;right:12px;bottom:12px;padding:16px}#idroot-cookie-notice .cookie-actions{justify-content:stretch}#idroot-cookie-notice button{width:100%}}
+  `;
+  document.head.appendChild(style);
+
+  const notice = document.createElement("aside");
+  notice.id = "idroot-cookie-notice";
+  notice.setAttribute("role", "status");
+  notice.setAttribute("aria-label", t[0]);
+  notice.innerHTML = `
+    <div class="cookie-title"></div>
+    <p class="cookie-description"></p>
+    <p class="cookie-secondary"></p>
+    <a class="cookie-policy-link" href="/${policyLang}/cookie-policy.html"></a>
+    <div class="cookie-actions"><button type="button"></button></div>
+  `;
+  notice.querySelector(".cookie-title").textContent = t[0];
+  notice.querySelector(".cookie-description").textContent = t[1];
+  notice.querySelector(".cookie-secondary").textContent = t[2];
+  notice.querySelector(".cookie-policy-link").textContent = t[3];
+  const button = notice.querySelector("button");
+  button.textContent = t[4];
+  button.addEventListener("click", () => {
+    try { window.localStorage.setItem(key, "acknowledged"); } catch (_) {}
+    notice.remove();
+    style.remove();
+  });
+  document.body.appendChild(notice);
+}
+
+document.addEventListener("DOMContentLoaded", initCookieNotice);
