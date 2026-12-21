@@ -168,6 +168,7 @@ function initCookieNotice() {
 
   const lang = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   const copy = {
+    fr: ["Votre vie privée compte", "Nous utilisons des cookies techniquement nécessaires pour sécuriser idroot.org et fournir les fonctions essentielles, notamment la connexion, l’authentification et les sessions de compte.", "Nous n’utilisons actuellement aucun cookie d’analyse, de publicité ou de marketing.", "Politique relative aux cookies", "J’ai compris"],
     en: ["Your privacy matters", "We use technically necessary cookies to keep idroot.org secure and make essential features work, including login, authentication and account sessions.", "We currently do not use analytics, advertising or marketing cookies.", "Cookie Policy", "Got it"],
     de: ["Deine Privatsphäre ist uns wichtig", "Wir verwenden technisch notwendige Cookies, um idroot.org sicher zu halten und grundlegende Funktionen wie Login, Authentifizierung und Kontositzungen bereitzustellen.", "Wir verwenden derzeit keine Analyse-, Werbe- oder Marketing-Cookies.", "Cookie-Richtlinie", "Verstanden"],
     es: ["Tu privacidad importa", "Utilizamos cookies técnicamente necesarias para mantener idroot.org seguro y ofrecer funciones esenciales como el inicio de sesión, la autenticación y las sesiones de cuenta.", "Actualmente no utilizamos cookies de análisis, publicidad ni marketing.", "Política de cookies", "Entendido"],
@@ -175,7 +176,7 @@ function initCookieNotice() {
     ja: ["プライバシーを大切にしています", "idroot.org の安全性を保ち、ログイン、認証、アカウントセッションなどの必須機能を提供するため、技術的に必要な Cookie を使用します。", "現在、分析、広告、マーケティング Cookie は使用していません。", "Cookie ポリシー", "確認しました"]
   };
   const t = copy[lang] || copy.en;
-  const policyLang = ["en", "de", "es", "pt", "ja"].includes(lang) ? lang : "en";
+  const policyLang = ["en", "de", "fr", "es", "pt", "ja"].includes(lang) ? lang : "en";
 
   const style = document.createElement("style");
   style.textContent = `
