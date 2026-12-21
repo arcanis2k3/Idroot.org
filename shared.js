@@ -17,6 +17,13 @@ function initLangSwitcher() {
 
   // Dynamically update dropdown links to preserve current page filename
   const currentPage = getCurrentPage();
+  if (!dropdown.querySelector('a[href="/fr/index.html"]')) {
+    const frLink = document.createElement("a");
+    frLink.href = "/fr/index.html";
+    frLink.textContent = "🇫🇷 Français";
+    dropdown.appendChild(frLink);
+  }
+
   const links = dropdown.querySelectorAll('a');
   links.forEach(link => {
     const href = link.getAttribute('href');
@@ -89,7 +96,7 @@ async function handleFeedbackSubmit(event) {
 // Handle automatic language redirection for feedback
 function handleFeedbackRedirect() {
   if (window.location.pathname === '/feedback' || window.location.pathname === '/feedback.html') {
-    const supported = ["en", "de", "es", "pt", "ja"];
+    const supported = ["en", "de", "fr", "es", "pt", "ja"];
     const lang = (navigator.language || navigator.userLanguage || "en")
       .slice(0, 2)
       .toLowerCase();
