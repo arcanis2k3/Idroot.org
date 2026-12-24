@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.bapu.mobile",
+      "sha256_cert_fingerprints": [
+        "REPLACE_WITH_BAPU_DEBUG_SIGNING_CERTIFICATE_SHA256"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.siegel.android",
+      "sha256_cert_fingerprints": [
+        "REPLACE_WITH_SIEGEL_DEBUG_SIGNING_CERTIFICATE_SHA256"
+      ]
+    }
+  }
+]
