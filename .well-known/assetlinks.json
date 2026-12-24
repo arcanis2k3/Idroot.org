@@ -5,21 +5,9 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "app.bapu.mobile",
-      "sha256_cert_fingerprints": [
-        "REPLACE_WITH_BAPU_DEBUG_SIGNING_CERTIFICATE_SHA256"
-      ]
-    }
-  },
-  {
-    "relation": [
-      "delegate_permission/common.get_login_creds"
-    ],
-    "target": {
-      "namespace": "android_app",
       "package_name": "org.siegel.android",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_SIEGEL_DEBUG_SIGNING_CERTIFICATE_SHA256"
+        "89:93:16:0A:11:B8:C4:A8:0E:F4:E1:11:F8:C1:E0:90:6A:BD:B8:3D:D2:FB:BB:D7:5D:9B:BE:90:93:F0:DB:26"
       ]
     }
   }
