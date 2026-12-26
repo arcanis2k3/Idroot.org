@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Feedback — idroot.org</title>
+    <title>Teile uns dein Feedback mit — idroot.org</title>
     <meta
       name="description"
       content="Feedback für idroot.org – Teile deine Gedanken und Vorschläge."
@@ -111,13 +111,12 @@
     </nav>
 
     <div class="legal-container">
-      <div class="doc-label">Closed Beta-Test</div>
-      <div class="doc-h1">Closed Beta-Zugang anfragen</div>
-      <p class="doc-p">
-        Bewirb dich für den Zugang zum kommenden IDroot Identity Hub Closed Beta-Test oder sende uns deine Fragen und Feedback.
-      </p>
+      <div class="doc-label">Feedback</div>
+      <div class="doc-h1">Teile uns dein Feedback mit</div>
+      <p class="doc-p">Teile uns deine Rückmeldung mit, melde einen Fehler oder schlage eine Funktion vor. Für Kontoprobleme oder Unterstützung nutze bitte Hilfe & Kontakt.</p>
 
-      <form id="feedback-form" onsubmit="handleFeedbackSubmit(event)">
+      <form id="feedback-form" data-form-type="feedback" onsubmit="handleFeedbackSubmit(event)">
+        <input type="hidden" name="form_type" value="feedback" />
         <div class="form-group">
           <label for="name">Name (Optional)</label>
           <input type="text" id="name" name="name" placeholder="Dein Name" />
@@ -137,8 +136,7 @@
         <div class="form-group">
           <label for="category">Kategorie</label>
           <select id="category" name="category">
-            <option value="Closed Beta Access Request" selected>Closed Beta-Zugang anfragen</option>
-            <option value="Allgemeines Feedback">Allgemeines Feedback</option>
+            <option value="Allgemeines Feedback" selected>Allgemeines Feedback</option>
             <option value="Fehlerbericht">Fehlerbericht</option>
             <option value="Funktionswunsch">Funktionswunsch</option>
             <option value="Sonstiges">Sonstiges</option>
@@ -159,11 +157,9 @@
           type="submit"
           class="btn-primary"
           data-loading-text="Wird gesendet..."
-          data-success-text="Vielen Dank! Deine Anfrage für den Closed Beta-Zugang ist bei uns eingegangen."
+          data-success-text="Vielen Dank! Dein Feedback ist bei uns eingegangen."
           data-error-text="Etwas ist schiefgelaufen. Bitte versuche es später erneut."
-        >
-          Closed Beta-Zugang anfragen
-        </button>
+        >Feedback senden</button>
       </form>
 
       <div id="form-status"></div>
