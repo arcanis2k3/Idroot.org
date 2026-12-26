@@ -82,7 +82,7 @@
     <div class="footer-links-row" id="footer-links">
       <a href="https://atproto.com" target="_blank" rel="noopener noreferrer">AT Protocol</a><span class="sep">·</span>
       <a href="https://bapu.app" target="_blank" rel="noopener noreferrer">Bapu.app</a><span class="sep">·</span>
-      <a href="/en/feedback.html" data-footer-key="beta">Request Beta Access</a><span class="sep">·</span>
+      <a href="/en/beta-access.html" data-footer-key="beta">Request Beta Access</a><span class="sep">·</span>
       <a href="/en/developers.html" data-footer-key="developers">Developers</a><span class="sep">·</span>
       <a href="/en/feedback.html" data-footer-key="feedback">Feedback</a><span class="sep">·</span>
       <a href="/en/legal.html" data-footer-key="legal">Legal Notice</a><span class="sep">·</span>
@@ -142,7 +142,7 @@
       document.getElementById("hint").textContent=t.hint;
       document.getElementById("contact-link").href=t.help;
       var f=footerCopy[lang==="de"?"de":"en"];
-      document.querySelectorAll("[data-footer-key]").forEach(function(a){var key=a.getAttribute("data-footer-key");a.textContent=f[key];a.href=(lang==="de"?"/de/":"/en/")+(lang==="de"&&(key==="beta"||key==="feedback")?"hilfe-und-kontakt.html":({beta:"feedback.html",developers:"developers.html",feedback:"feedback.html",legal:"legal.html",privacy:"privacy-policy.html",cookies:"cookie-policy.html",status:"status.html",terms:"terms.html"}[key]));});
+      document.querySelectorAll("[data-footer-key]").forEach(function(a){var key=a.getAttribute("data-footer-key");a.textContent=f[key];a.href=(lang==="de"?"/de/":"/en/")+(lang==="de"&&(key==="beta"||key==="feedback")?"hilfe-und-kontakt.html":({beta:"beta-access.html",developers:"developers.html",feedback:"feedback.html",legal:"legal.html",privacy:"privacy-policy.html",cookies:"cookie-policy.html",status:"status.html",terms:"terms.html"}[key]));});
       document.getElementById("footer-footnote").textContent=f.footnote;
       document.getElementById("langBtn").innerHTML="🌐 "+f.locale+' <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9l-7 7-7-7" /></svg>';
     })();
