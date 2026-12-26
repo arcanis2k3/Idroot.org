@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Request Closed Beta Access — idroot.org</title>
+    <title>Send us your feedback — idroot.org</title>
     <meta
       name="description"
       content="Request access for the next IDroot Identity Hub closed beta test."
@@ -99,7 +99,7 @@
       <ul class="nav-links">
 
           <li>
-            <a href="/en/feedback.html" class="btn-primary">
+            <a href="/en/beta-access.html" class="btn-primary">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
                 <circle cx="12" cy="7" r="4" />
@@ -111,13 +111,12 @@
     </nav>
 
     <div class="legal-container">
-      <div class="doc-label">Closed Beta Test</div>
-      <div class="doc-h1">Request Closed Beta Access</div>
-      <p class="doc-p">
-        Apply for access to the upcoming IDroot Identity Hub closed beta test, or send us your questions and feedback.
-      </p>
+      <div class="doc-label">Feedback</div>
+      <div class="doc-h1">Send us your feedback</div>
+      <p class="doc-p">Share feedback, report a problem, or suggest a feature. For account or access support, use Help & Contact.</p>
 
-      <form id="feedback-form" onsubmit="handleFeedbackSubmit(event)">
+      <form id="feedback-form" data-form-type="feedback" onsubmit="handleFeedbackSubmit(event)">
+        <input type="hidden" name="form_type" value="feedback" />
         <div class="form-group">
           <label for="name">Name (Optional)</label>
           <input type="text" id="name" name="name" placeholder="Your name" />
@@ -137,10 +136,9 @@
         <div class="form-group">
           <label for="category">Category</label>
           <select id="category" name="category">
-            <option value="Closed Beta Access Request" selected>Closed Beta Access Request</option>
-            <option value="General Feedback">General Feedback</option>
-            <option value="Bug Report">Bug Report</option>
-            <option value="Feature Request">Feature Request</option>
+            <option value="General Feedback" selected>General feedback</option>
+            <option value="Bug Report">Bug report</option>
+            <option value="Feature Request">Feature request</option>
             <option value="Other">Other</option>
           </select>
         </div>
@@ -159,11 +157,9 @@
           type="submit"
           class="btn-primary"
           data-loading-text="Submitting..."
-          data-success-text="Thank you! Your request for closed beta access has been received."
+          data-success-text="Thank you! Your feedback has been received."
           data-error-text="Something went wrong. Please try again later."
-        >
-          Request Closed Beta Access
-        </button>
+        >Send feedback</button>
       </form>
 
       <div id="form-status"></div>
@@ -184,7 +180,7 @@
           <img src="/bapu-icon-512.png" alt="Bapu.app">
           <span>Bapu.app</span>
         </a>
-        <a href="/en/feedback.html" class="quick-nav-btn">
+        <a href="/en/beta-access.html" class="quick-nav-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           <span>Request Closed Beta</span>
         </a>
