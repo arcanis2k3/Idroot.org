@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#f7fafd">
   <title>404 — Page not found | idroot.org</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/shared.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -35,8 +36,15 @@
     .secondary{border:1px solid var(--line);background:#fff;color:var(--ink-soft,#3d5166)}
     .secondary:hover{border-color:#bddeff;background:#fafdff}
     .hint{margin-top:30px;color:#8499aa;font-size:.8rem}
-    footer{padding:22px 20px 28px;text-align:center;border-top:1px solid rgba(221,234,245,.8);color:#8499aa;font-size:.78rem}
-    footer a{color:#607b91;text-decoration:none}footer a:hover{color:var(--blue)}
+    footer{width:min(100%,740px);margin:0 auto;margin-top:auto;padding:2.5rem 2rem;text-align:center;border-top:1px solid rgba(221,234,245,.8)}
+    .footer-links-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:7px 10px}
+    .footer-links-row a,.footer-socials a{color:#607b91;text-decoration:none}
+    .footer-links-row a:hover,.footer-socials a:hover{color:var(--blue)}
+    .footer-socials{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:18px}
+    .footer-socials a{display:inline-flex;align-items:center}
+    .footer-socials .protected-badge img{height:28px;width:auto}
+    .footer-footnote{margin-top:14px;color:#8499aa;font-size:.72rem}
+    .footer-copyright{margin-top:8px;color:#8499aa;font-size:.72rem}
     @media(max-width:520px){main{padding:48px 0}.art{width:min(88%,330px);margin-bottom:25px}.description{font-size:.97rem}.actions{flex-direction:column}.button{width:min(100%,290px)}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
   </style>
@@ -70,7 +78,48 @@
       <p class="hint" id="hint">No worries — your account and data are not affected.</p>
     </section>
   </main>
-  <footer>© <span id="year">2026</span> idroot.org <span aria-hidden="true">·</span> <a id="footer-home" href="/">idroot.org</a></footer>
+  <footer>
+    <div class="footer-links-row" id="footer-links">
+      <a href="https://atproto.com" target="_blank" rel="noopener noreferrer">AT Protocol</a><span class="sep">·</span>
+      <a href="https://bapu.app" target="_blank" rel="noopener noreferrer">Bapu.app</a><span class="sep">·</span>
+      <a href="/en/feedback.html" data-footer-key="beta">Request Beta Access</a><span class="sep">·</span>
+      <a href="/en/developers.html" data-footer-key="developers">Developers</a><span class="sep">·</span>
+      <a href="/en/feedback.html" data-footer-key="feedback">Feedback</a><span class="sep">·</span>
+      <a href="/en/legal.html" data-footer-key="legal">Legal Notice</a><span class="sep">·</span>
+      <a href="/en/privacy-policy.html" data-footer-key="privacy">Privacy Policy</a><span class="sep">·</span>
+      <a href="/en/cookie-policy.html" data-footer-key="cookies">Cookie Policy</a><span class="sep">·</span>
+      <a href="/en/status.html" data-footer-key="status">Status</a><span class="sep">·</span>
+      <a href="/en/terms.html" data-footer-key="terms">Terms of Service</a>
+    </div>
+    <div class="lang-switcher">
+      <button class="lang-btn" id="langBtn" type="button">🌐 EN
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9l-7 7-7-7" /></svg>
+      </button>
+      <div class="lang-dropdown" id="langDropdown">
+        <a href="/en/index.html">🇬🇧 English</a>
+        <a href="/de/index.html">🇩🇪 Deutsch</a>
+        <a href="/es/index.html">🇪🇸 Español</a>
+        <a href="/pt/index.html">🇧🇷 Português</a>
+        <a href="/ja/index.html">🇯🇵 日本語</a>
+      </div>
+    </div>
+    <div class="footer-socials">
+      <a href="https://github.com/arcanis2k3" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+      </a>
+      <a href="https://x.com/nao_seb" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://bsky.app/profile/f90.idroot.org" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266 1.056 1.956c-.365.498-.567 1.13-.544 1.776.223 5.483.945 9.043 2.012 11.238.868 1.782 2.657 3.393 4.966 3.931-1.393.186-2.923.364-4.664.125-1.042-.143-1.637.643-1.282 1.55C2.932 24.238 8.016 23.518 12 19.34c3.984 4.178 9.068 4.898 10.456 1.214.355-.907-.24-1.693-1.282-1.55-1.741.239-3.271.061-4.664-.125 2.31-.538 4.098-2.15 4.966-3.931 1.067-2.195 1.789-5.755 2.012-11.238.023-.646-.179-1.278-.544-1.776-.505-.69-1.51-1.012-4.146.849-2.752 1.942-5.711 5.881-6.798 7.995z"/></svg>
+      </a>
+      <span class="sep">|</span>
+      <a href="https://www.cloudflare.com/" target="_blank" rel="noopener noreferrer" class="protected-badge"><img src="/BDES-5287_ProtectedByCloudflareBadge_web_badges_5.png" alt="Protected by Cloudflare"></a>
+    </div>
+    <div class="footer-footnote" id="footer-footnote">*¹ Service is limited to availability.</div>
+    <div class="footer-copyright">© 2026 Sebastian Fleckenstein</div>
+  </footer>
+  <script src="/shared.js"></script>
   <script>
     (function(){
       var copy={
@@ -81,6 +130,7 @@
         fr:{eyebrow:"Erreur 404 · Page introuvable",title:'Cette page semble <span>hors carte.</span>',description:"L’adresse est peut-être incorrecte ou la page a été déplacée. Retrouvons un endroit familier.",home:"Retour à idroot.org",contact:"Obtenir de l’aide",hint:"Pas d’inquiétude : votre compte et vos données ne sont pas affectés.",lang:"fr",help:"/fr/feedback.html"},
         ja:{eyebrow:"エラー 404 · ページが見つかりません",title:'このページは<span>地図の外</span>にあるようです。',description:"URLが間違っているか、ページが移動した可能性があります。ホームに戻りましょう。",home:"idroot.org に戻る",contact:"お問い合わせ",hint:"ご安心ください。アカウントやデータには影響ありません。",lang:"ja",help:"/ja/feedback.html"}
       };
+      var footerCopy={de:{beta:"Beta-Zugang anfragen",developers:"Entwickler",feedback:"Feedback",legal:"Impressum",privacy:"Datenschutz",cookies:"Cookie-Richtlinie",status:"Status",terms:"Nutzungsbedingungen",footnote:"*¹ Dienst unterliegt der Verfügbarkeit.",locale:"DE"},en:{beta:"Request Beta Access",developers:"Developers",feedback:"Feedback",legal:"Legal Notice",privacy:"Privacy Policy",cookies:"Cookie Policy",status:"Status",terms:"Terms of Service",footnote:"*¹ Service is limited to availability.",locale:"EN"}};
       var preferred=(navigator.language||"en").slice(0,2).toLowerCase();
       var lang=copy[preferred]?preferred:"en",t=copy[lang];
       document.documentElement.lang=t.lang;
@@ -91,7 +141,10 @@
       document.getElementById("contact-label").textContent=t.contact;
       document.getElementById("hint").textContent=t.hint;
       document.getElementById("contact-link").href=t.help;
-      document.getElementById("year").textContent=new Date().getFullYear();
+      var f=footerCopy[lang==="de"?"de":"en"];
+      document.querySelectorAll("[data-footer-key]").forEach(function(a){var key=a.getAttribute("data-footer-key");a.textContent=f[key];a.href=(lang==="de"?"/de/":"/en/")+({beta:"feedback.html",developers:"developers.html",feedback:"feedback.html",legal:"legal.html",privacy:"privacy-policy.html",cookies:"cookie-policy.html",status:"status.html",terms:"terms.html"}[key]);});
+      document.getElementById("footer-footnote").textContent=f.footnote;
+      document.getElementById("langBtn").innerHTML="🌐 "+f.locale+' <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9l-7 7-7-7" /></svg>';
     })();
   </script>
 </body>
