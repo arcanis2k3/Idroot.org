@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Solicitar acesso à Beta Fechada — idroot.org</title>
+    <title>Envie seu feedback — idroot.org</title>
     <meta
       name="description"
       content="Solicite acesso para o próximo teste beta fechado do IDroot Identity Hub."
@@ -99,7 +99,7 @@
       <ul class="nav-links">
 
           <li>
-            <a href="/pt/feedback.html" class="btn-primary">
+            <a href="/pt/beta-access.html" class="btn-primary">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
                 <circle cx="12" cy="7" r="4" />
@@ -111,13 +111,12 @@
     </nav>
 
     <div class="legal-container">
-      <div class="doc-label">Beta Fechada</div>
-      <div class="doc-h1">Solicitar acesso à Beta Fechada</div>
-      <p class="doc-p">
-        Solicite acesso ao próximo teste beta fechado do IDroot Identity Hub ou envie suas dúvidas e comentários.
-      </p>
+      <div class="doc-label">Feedback</div>
+      <div class="doc-h1">Envie seu feedback</div>
+      <p class="doc-p">Compartilhe seus comentários, relate um problema ou sugira um recurso. Para obter ajuda com sua conta ou acesso, use Ajuda e contato.</p>
 
-      <form id="feedback-form" onsubmit="handleFeedbackSubmit(event)">
+      <form id="feedback-form" data-form-type="feedback" onsubmit="handleFeedbackSubmit(event)">
+        <input type="hidden" name="form_type" value="feedback" />
         <div class="form-group">
           <label for="name">Nome (Opcional)</label>
           <input type="text" id="name" name="name" placeholder="Seu nome" />
@@ -137,9 +136,9 @@
         <div class="form-group">
           <label for="category">Categoria</label>
           <select id="category" name="category">
-            <option value="Closed Beta Access Request" selected>Solicitação de acesso à Beta Fechada</option>
-            <option value="Relato de bug">Relato de bug</option>
-            <option value="Solicitação de recurso">Solicitação de recurso</option>
+            <option value="Feedback geral" selected>Feedback geral</option>
+            <option value="Relato de erro">Relato de erro</option>
+            <option value="Sugestão de recurso">Sugestão de recurso</option>
             <option value="Outro">Outro</option>
           </select>
         </div>
@@ -158,11 +157,9 @@
           type="submit"
           class="btn-primary"
           data-loading-text="Enviando..."
-          data-success-text="Obrigado! Sua solicitação de acesso à beta fechada foi recebida."
+          data-success-text="Obrigado! Recebemos seu feedback."
           data-error-text="Algo deu errado. Por favor, tente novamente mais tarde."
-        >
-          Solicitar acesso à Beta Fechada
-        </button>
+        >Enviar feedback</button>
       </form>
 
       <div id="form-status"></div>
