@@ -59,6 +59,9 @@ async function handleFeedbackSubmit(event) {
 
   const formData = new FormData(form);
   const data = Object.fromEntries(formData.entries());
+  // Keep the shared endpoint while preserving the purpose and origin of each page.
+  data.form_type = form.dataset.formType || data.form_type || 'feedback';
+  data.source_page = window.location.pathname;
 
   // Disable form
   btn.disabled = true;

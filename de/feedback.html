@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Feedback — idroot.org</title>
+    <title>Teile uns dein Feedback mit — idroot.org</title>
     <meta
       name="description"
       content="Feedback für idroot.org – Teile deine Gedanken und Vorschläge."
@@ -99,7 +99,7 @@
       <ul class="nav-links">
 
           <li>
-            <a href="/de/hilfe-und-kontakt.html" class="btn-primary">
+            <a href="/de/beta-access.html" class="btn-primary">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
                 <circle cx="12" cy="7" r="4" />
@@ -111,13 +111,12 @@
     </nav>
 
     <div class="legal-container">
-      <div class="doc-label">Closed Beta-Test</div>
-      <div class="doc-h1">Closed Beta-Zugang anfragen</div>
-      <p class="doc-p">
-        Bewirb dich für den Zugang zum kommenden IDroot Identity Hub Closed Beta-Test oder sende uns deine Fragen und Feedback.
-      </p>
+      <div class="doc-label">Feedback</div>
+      <div class="doc-h1">Teile uns dein Feedback mit</div>
+      <p class="doc-p">Teile uns deine Rückmeldung mit, melde einen Fehler oder schlage eine Funktion vor. Für Kontoprobleme oder Unterstützung nutze bitte Hilfe & Kontakt.</p>
 
-      <form id="feedback-form" onsubmit="handleFeedbackSubmit(event)">
+      <form id="feedback-form" data-form-type="feedback" onsubmit="handleFeedbackSubmit(event)">
+        <input type="hidden" name="form_type" value="feedback" />
         <div class="form-group">
           <label for="name">Name (Optional)</label>
           <input type="text" id="name" name="name" placeholder="Dein Name" />
@@ -137,8 +136,7 @@
         <div class="form-group">
           <label for="category">Kategorie</label>
           <select id="category" name="category">
-            <option value="Closed Beta Access Request" selected>Closed Beta-Zugang anfragen</option>
-            <option value="Allgemeines Feedback">Allgemeines Feedback</option>
+            <option value="Allgemeines Feedback" selected>Allgemeines Feedback</option>
             <option value="Fehlerbericht">Fehlerbericht</option>
             <option value="Funktionswunsch">Funktionswunsch</option>
             <option value="Sonstiges">Sonstiges</option>
@@ -159,11 +157,9 @@
           type="submit"
           class="btn-primary"
           data-loading-text="Wird gesendet..."
-          data-success-text="Vielen Dank! Deine Anfrage für den Closed Beta-Zugang ist bei uns eingegangen."
+          data-success-text="Vielen Dank! Dein Feedback ist bei uns eingegangen."
           data-error-text="Etwas ist schiefgelaufen. Bitte versuche es später erneut."
-        >
-          Closed Beta-Zugang anfragen
-        </button>
+        >Feedback senden</button>
       </form>
 
       <div id="form-status"></div>
@@ -184,7 +180,7 @@
           <img src="/bapu-icon-512.png" alt="Bapu.app">
           <span>Bapu.app</span>
         </a>
-        <a href="/de/hilfe-und-kontakt.html" class="quick-nav-btn">
+        <a href="/de/beta-access.html" class="quick-nav-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           <span>Closed Beta anfragen</span>
         </a>
@@ -192,7 +188,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
           <span>Entwickler &<br>Unternehmen</span>
         </a>
-        <a href="/de/hilfe-und-kontakt.html" class="quick-nav-btn">
+        <a href="/hilfe-und-kontakt.html" class="quick-nav-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><line x1="9" y1="9" x2="15" y2="9"></line><line x1="9" y1="13" x2="13" y2="13"></line></svg>
           <span>Hilfe & Kontakt</span>
         </a>
@@ -269,12 +265,12 @@
         >
 
         <span class="sep">·</span>
-        <a href="/de/hilfe-und-kontakt.html">Beta-Zugang anfragen</a>
+        <a href="/de/beta-access.html">Beta-Zugang anfragen</a>
         <span class="sep">·</span>
 
         <a href="/de/status.html">Status</a>
         <span class="sep">·</span>
-        <a href="/de/hilfe-und-kontakt.html">Hilfe & Kontakt</a>
+        <a href="/hilfe-und-kontakt.html">Hilfe & Kontakt</a>
         <span class="sep">·</span>
       </div>
       <div
